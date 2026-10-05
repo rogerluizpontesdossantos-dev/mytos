@@ -1,0 +1,100 @@
+{
+  "id": "artigo-fadas",
+  "slug": "de-onde-vieram-as-fadas",
+  "title": "De onde vieram as fadas?",
+  "question": "Uma pergunta que atravessou séculos — e três caminhos possíveis para respondê-la.",
+  "excerpt": "Fadas não nasceram em um lugar só. Tradição oral celta, espíritos da natureza medievais e literatura dos séculos seguintes são processos distintos sob um mesmo nome.",
+  "contentType": "investigation",
+  "categorySlug": "fadas-folclore",
+  "tags": [
+    "fadas",
+    "folclore",
+    "medieval",
+    "contos de fadas",
+    "cultura celta"
+  ],
+  "publicationDate": "2025-01-12",
+  "updatedDate": "2026-10-08",
+  "historicalPeriod": "Do século IX ao século XX",
+  "location": "Ilhas Britânicas, França, Europa continental",
+  "civilization": "Culturas celtas e regiões francas medievais",
+  "culture": "Celta, germânica, francesa medieval",
+  "editorial": true,
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "contos-de-fadas-grimm",
+    "mortos-e-mundos-paralelos",
+    "criaturas-que-o-mundo-compartilha",
+    "o-que-um-bestiario-fazia"
+  ],
+  "relatedBooks": [
+    "livro-fadas-folclore",
+    "livro-mitologia-grega"
+  ],
+  "editorialImages": [
+    {
+      "id": "fadas-rackham-anel",
+      "position": "hero"
+    },
+    {
+      "id": "fadas-rackham-gretel",
+      "position": "after:o-que-sabemos"
+    },
+    {
+      "id": "fadas-rackham-english-fairy-tales-10",
+      "position": "after:tres-hipoteses"
+    },
+    {
+      "id": "fadas-rackham-english-fairy-tales-20",
+      "position": "after:o-que-desconhecemos"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Contos de Fadas — Irmãos Grimm (Project Gutenberg)",
+      "type": "primary",
+      "author": "Jacob Grimm e Wilhelm Grimm",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5314",
+      "note": "Texto integral em domínio público, útil para comparar versões."
+    },
+    {
+      "title": "Encyclopaedia Britannica — Fairy",
+      "type": "specialized",
+      "url": "https://www.britannica.com/topic/fairy",
+      "note": "Panorama de referência sobre fadas e folclore europeu."
+    }
+  ],
+  "sections": [
+    {
+      "id": "resposta-curta",
+      "title": "A resposta curta",
+      "level": "interpretation",
+      "body": "Não há uma origem única. O que hoje chamamos de fada reúne seres que os folcloristas separaram por origem: alguns vêm de tradições orais sobre espíritos da natureza; outros são figurações literárias que se multiplicaram com a impressão e com a ilustração de livros.\r\n\r\nO nome é moderno; a ideia de espírito do bosque, não.\r\n\r\nEsta é a resposta curta, e ela é satisfeita por três processos que nunca ocorreram ao mesmo tempo nem pelo mesmo mecanismo. Um fantasma celta do século IX não é a mesma coisa que uma fada de Perrault em 1697, e nenhuma das duas é a mesma coisa que a fada de Arthur Rackham em 1917. São três momentos de uma história que se vai contar a seguir.\r\n\r\nVale acrescentar um aviso antes de começar. \"Fada\" é um nome europeu. Em línguas e em culturas muito antigas — e em várias tradições que continuam vivas hoje — os seres que cumprem funções parecidas têm outros nomes e outros estatutos. Tratar a fada como se fosse uma categoria universal é um erro de partida, e é um erro que a mitologia comparada existe para corrigir."
+    },
+    {
+      "id": "o-que-sabemos",
+      "title": "O que sabemos",
+      "level": "evidence",
+      "body": "É um fato documentado que os Contos de Fadas dos irmãos Grimm, publicados em 1812 e ampliados em 1815, reuniram relatos de tradições alemãs e eslovenas colhidos por escrito ao longo do século XVIII.\r\n\r\nTambém é fato que a palavra fairy aparece em inglês a partir do século XVI, e que a ilustração de Arthur Rackham, em 1917, contribuiu para fixar o aspecto que conhecemos hoje: asas, vestido e varinha.\r\n\r\nEste último ponto merece mais do que costuma ter. Uma criatura que existe há séculos num texto e que só ganha corpo visual no século XX atravessa quatrocentos anos sem ter corpo. A ilustração não ilustra a fada: **constrói-a**. E o que constrói também se torna o que se procura confirmar — um ciclo em que a imagem redesenha o texto e o texto passa a depender da imagem.\r\n\r\nVale reter, portanto, duas coisas ao mesmo tempo: que a fada Rackham é uma invenção visual datada, e que essa invenção é inseparável da figura que conhecemos. Não é possível perguntar \"qual é a verdadeira\" aqui, porque as duas perguntas não têm a mesma data."
+    },
+    {
+      "id": "tres-hipoteses",
+      "title": "Três leituras possíveis",
+      "level": "hypothesis",
+      "body": "A primeira hipótese situa as fadas nas tradições orais das ilhas Britânicas, em que espíritos da natureza apareciam ligados a lavouras, a florestas e a limites de propriedade. A segunda propõe uma convenção literária nascida de textos medievais, entre eles o Lorelei, reciclados depois pelos compiladores de contos. A terceira lê o fenómeno como uma fusão entre folclore oral e tradição erudita, sem que nenhuma dessas hipóteses exclua as outras.\r\n\r\nSão três explicações de naturezas diferentes. A primeira é uma hipótese de origem oral; a segunda é uma hipótese de produção literária; a terceira é uma descrição de como as duas se cruzaram.\r\n\r\nVale notar que a terceira é a que tem mais apoio e a que menos se procura. A fusão é visível nos contos de fadas do século XVII: a fada, a varinha e o cenário de castelo são equipamento literário, enquanto a bruxa e as proibições vêm de tradições orais reelaboradas. Nenhum dos dois conjuntos se explica sozinho.\r\n\r\nO que estas três hipóteses têm em comum é que nenhuma exige que a fada fosse uma divindade. É essa a ideia que precisa ser descartada primeiro: a fada não é uma deusa menor, e tratá-la como tal é erro de antropologia."
+    },
+    {
+      "id": "o-que-desconhecemos",
+      "title": "O que permanece desconhecido",
+      "level": "speculation",
+      "body": "É impossível reconstituir com precisão como cada tradição oral se transformou em texto escrito, porque a maior parte dos registros primários se perdeu. Qualquer afirmação de que os contos de fadas vieram de um único povo, sem documento que sustente a transmissão, permanece especulação.\r\n\r\nVale acrescentar uma lacuna que costuma ser ignorada. O registo que temos é o registo de quem escreveu, e quase todos os registros primários das fadas vieram de pessoas letradas, quase todas homens, quase todas inseridas em círculos que registavam o que era digno de ser escrito. O que não se registou inclui tudo aquilo que a tradição oral considerava demasiado comum para valer a pena de nota.\r\n\r\nÉ por isso que [o método dos irmãos Grimm](/artigos/contos-de-fadas-grimm) é tão importante aqui, e também por isso que ele tem um limite. Os Grimm declararam as origens dos seus contos, e essa transparência é rara. A maioria dos compiladores não o fez, e o acervo do folclore europeu continua a ter lacunas que nenhum trabalho posterior consegue preencher por completo.\r\n\r\nO que MYTOS pode afirmar é negativo e útil: **não há um povo de origem das fadas.** Há um processo, com várias origens, que produziu uma figura comum."
+    },
+    {
+      "id": "conclusao",
+      "title": "Conclusão: a fada é um processo, não um povo",
+      "level": "opinion",
+      "body": "A pergunta \"de onde vieram as fadas?\" não tem resposta no singular, e isso não é uma falha de informação: é a forma que o fenómeno tem.\r\n\r\nO que MYTOS sustenta é o seguinte. Não existe um povo de origem das fadas. Existe um processo, com origens independentes e irredutíveis — tradições orais sobre espíritos da natureza, uma convenção literária medieval, e a ilustração moderna que lhes deu corpo — e há um nome, simples e eficaz, que passou a designar o conjunto.\r\n\r\nO que torna isto interessante é que a figura que conhecemos hoje, com asas e varinha, é a mais recente das três. A fada de Rackham não explica a fada do folclore; é a fada do folclore, filtrada por quatro séculos de livros e por um ilustrador que fixou o que via nos livros anteriores.\r\n\r\nIsto coloca uma pergunta mais vasta, à qual o MYTOS volta sempre: quando uma figura antiga aparece hoje com um aspecto que o seu tempo não lhe dava, o que se deve investigar primeiro? A resposta é sempre a mesma — a data. E a data é sempre mais interessante do que a origem.\r\n\r\nQuem quiser continuar por este caminho pode consultar a [árvore das religiões e culturas](/arvore-das-religioes), onde as relações entre tradições estão desenhadas com o mesmo cuidado que se aplica aqui."
+    }
+  ]
+}

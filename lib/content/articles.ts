@@ -1,0 +1,117 @@
+import type { Article } from "../types";
+import fadas from "../../content/demo-fadas.json";
+import grimm from "../../content/demo-grimm.json";
+import mundosMortos from "../../content/demo-mundos-mortos.json";
+import criaturas from "../../content/demo-criaturas.json";
+import prometeu from "../../content/demo-prometeu.json";
+import historicoContos from "../../content/demo-historico-contos.json";
+import quipu from "../../content/quipu.json";
+import vinland from "../../content/vinland.json";
+import antikythera from "../../content/antikythera.json";
+import bestiario from "../../content/bestiario.json";
+import moche from "../../content/moche.json";
+import hunefer from "../../content/hunefer.json";
+import gilgameshENoe from "../../content/gilgamesh-e-noe.json";
+import diluvioGilgamesh from "../../content/diluvio-gilgamesh.json";
+import saoDionisio from "../../content/sao-dionisio-o-santo-sem-cabeca.json";
+import origemReligioes from "../../content/todas-as-religioes-vieram-de-antes.json";
+import delfos from "../../content/delfos.json";
+import babel from "../../content/babel.json";
+import sardis from "../../content/sardis.json";
+
+/**
+ * Registro de conteúdo do MYTOS.
+ *
+ * CONTEÚDO DE DEMONSTRAÇÃO: todos os artigos abaixo carregam
+ * `isDemonstration: true` e são identificados como tal na interface.
+ * Nenhum fato, data, citação ou fonte foi inventado.
+ *
+ * Para publicar conteúdo real: crie um novo arquivo em /content e inclua-o
+ * no array abaixo. Nenhuma página precisa mudar.
+ */
+export const ARTICLES: Article[] = [
+  prometeu as Article,
+  criaturas as Article,
+  mundosMortos as Article,
+  historicoContos as Article,
+  grimm as Article,
+  fadas as Article,
+  // Artigos editoriais reais (sem `isDemonstration`).
+  quipu as Article,
+  vinland as Article,
+  antikythera as Article,
+  bestiario as Article,
+  moche as Article,
+  hunefer as Article,
+  gilgameshENoe as Article,
+  diluvioGilgamesh as Article,
+  saoDionisio as Article,
+  origemReligioes as Article,
+  delfos as Article,
+  babel as Article,
+  sardis as Article,
+];
+
+
+
+export function getArticles(): Article[] {
+  return ARTICLES;
+}
+
+export function getArticleBySlug(slug: string): Article | undefined {
+  return ARTICLES.find((a) => a.slug === slug);
+}
+
+export function getArticlesByCategory(slug: string): Article[] {
+  return ARTICLES.filter((a) => a.categorySlug === slug);
+}
+
+export function getRecentArticles(limit = 6): Article[] {
+  return [...ARTICLES]
+    .sort((a, b) => b.publicationDate.localeCompare(a.publicationDate))
+    .slice(0, limit);
+}
+
+export function getArticlesByType(type: string): Article[] {
+  return ARTICLES.filter((a) => a.contentType === type);
+}
+
+export function getRelatedArticles(article: Article): Article[] {
+  return (article.relatedArticles ?? [])
+    .map(getArticleBySlug)
+    .filter((a): a is Article => Boolean(a));
+}
+
+export function getArticlePath(article: Article): string {
+  return `/artigos/${article.slug}`;
+}
+
+/** Reading time estimado a partir do texto real (~200 palavras/minuto). */
+export function getReadingTime(article: Article): number {
+  if (article.readingTime) return article.readingTime;
+  const text = (article.sections ?? []).map((s) => s.body).join(" ");
+  const words = text.split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+export function formatDate(iso: string): string {
+  const date = new Date(`${iso}T12:00:00Z`);
+  if (Number.isNaN(date.getTime())) return iso;
+  return new Intl.DateTimeFormat("pt-BR", {
+    timeZone: "UTC",
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  }).format(date);
+}
+
+export function formatShortDate(iso: string): string {
+  const date = new Date(`${iso}T12:00:00Z`);
+  if (Number.isNaN(date.getTime())) return iso;
+  return new Intl.DateTimeFormat("pt-BR", {
+    timeZone: "UTC",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+  }).format(date);
+}

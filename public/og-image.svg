@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="MYTOS — a história por trás das histórias">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#1e3129"/>
+      <stop offset="60%" stop-color="#0b1310"/>
+      <stop offset="100%" stop-color="#070d0b"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g stroke="#c9a227" stroke-opacity="0.35" fill="none" stroke-width="2">
+    <path d="M600 200 760 280v160L600 520 440 440V280z"/>
+    <path d="M600 280v160M520 340l80 60 80-60"/>
+  </g>
+  <text x="600" y="580" text-anchor="middle" font-family="Georgia, serif" font-size="64" letter-spacing="22" fill="#f2ead6">MYTOS</text>
+  <text x="600" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#c9a227">A hist&#243;ria por tr&#225;s das hist&#243;rias</text>
+</svg>

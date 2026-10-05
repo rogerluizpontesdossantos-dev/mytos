@@ -1,0 +1,155 @@
+{
+  "id": "artigo-origem-religioes",
+  "slug": "todas-as-religioes-vieram-de-antes",
+  "title": "Todas as religiões vieram de algo anterior?",
+  "question": "O que a história permite dizer quando alguém afirma que todas as religiões descendem de uma única origem.",
+  "excerpt": "Em muitos casos, sim: religiões históricas surgiram em ambientes que já tinham tradições. Mas isso não prova que todas descendam de uma única religião ancestral. A história mostra uma mistura de continuidade, transformação, contacto, transmissão e desenvolvimento independente.",
+  "contentType": "investigation",
+  "categorySlug": "historia",
+  "tags": [
+    "origem da religião",
+    "arqueologia",
+    "história das religiões",
+    "comparação cultural",
+    "hipótese"
+  ],
+  "publicationDate": "2026-10-04",
+  "historicalPeriod": "Do Paleolítico à Antiguidade",
+  "location": "Eurásia, África e Américas",
+  "civilization": "Diversas",
+  "culture": "Diversas",
+  "author": "Redação MYTOS",
+  "editorial": true,
+  "relatedArticles": [
+    "gilgamesh-e-noe",
+    "o-diluvio-de-gilgamesh",
+    "como-funcionava-o-julgamento-dos-mortos",
+    "mortos-e-mundos-paralelos",
+    "criaturas-que-o-mundo-compartilha",
+    "a-historia-por-tras-dos-contos"
+  ],
+  "relatedBooks": [
+    "livro-mitologia-grega",
+    "livro-davis-morte"
+  ],
+  "editorialImages": [
+    {
+      "id": "gobekli-pilares-t",
+      "position": "after:o-que-desconhecemos"
+    }
+  ],
+  "sources": [
+    {
+      "title": "History of religion — Wikipédia",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/History_of_religion",
+      "note": "Cronologia da escrita a partir de cerca de 3200 a.C. e registo das tradições antigas."
+    },
+    {
+      "title": "Evolutionary origin of religion — Wikipédia",
+      "type": "academic",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_religion",
+      "note": "Evidência arqueológica pré-histórica, enterros e simbolismo, e o estado do debate sobre uma primeira religião."
+    },
+    {
+      "title": "Göbekli Tepe — Wikipédia",
+      "type": "museum",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+      "note": "Sítio neolítico com pilares em T, construído por volta de 9600 a.C., com escavações dirigidas por Klaus Schmidt."
+    },
+    {
+      "title": "Proto-Indo-Iranian religion — Wikipédia",
+      "type": "academic",
+      "url": "https://en.wikipedia.org/wiki/Indo-Iranian_religion",
+      "note": "Reconstrução da tradição indo-iraniana e a comparação entre o sacrificial védico e o avéstico."
+    },
+    {
+      "title": "The Oxford Handbook of Death and Dying",
+      "type": "academic",
+      "author": "Douglas J. Davies (org.)",
+      "publisher": "Oxford University Press",
+      "date": "2019",
+      "note": "Referência para o tratamento dos mortos e as representações do além em sociedades distintas."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-pergunta",
+      "title": "A pergunta que parece simples",
+      "level": "evidence",
+      "body": "A pergunta admite duas respostas diferentes, e confundi-las produz a maior parte dos mal-entendidos. A primeira é lógica: as religiões que conhecemos descendem de algo anterior? A segunda é histórica: existe uma única religião primordial de que todas descendem? A primeira tem resposta afirmativa em quase todos os casos. A segunda não tem resposta, e a evidência disponível não a sustenta."
+    },
+    {
+      "id": "o-que-significa-descender",
+      "title": "O que significa uma religião vir de outra",
+      "level": "evidence",
+      "body": "O problema começa porque a palavra descender significa coisas diferentes. Uma tradição pode descender de outra de três maneiras. A linhagem é a mais forte: o novo grupo se compreende a si mesmo como continuação do anterior, e usa os seus textos e as suas instituições. A influência é mais fraca: há contacto, e algo muda por causa dele, mas o novo grupo não se define como continuidade. E a ancestralidade comum é um caso diferente: as duas tradições ramificam de um antepassado partilhado, e nenhuma deriva da outra. Confundir ancestralidade comum com descendência direta é o erro mais comum em todo o debate."
+    },
+    {
+      "id": "antes-da-escrita",
+      "title": "O que se sabe antes da escrita",
+      "level": "evidence",
+      "body": "A história escrita da religião começa por volta de 3200 a.C., com a escrita cuneiforme na Mesopotâmia. Tudo o que vem antes é pré-histórico no sentido rigoroso: temos objetos, estruturas e imagens, mas nenhum texto que diga o que significavam. Ainda assim, os vestígios são substanciais. Os enterramentos do Paleolítico superior, em sítios como Shanidar e Sungir, mostram tratamento cuidadooso dos mortos. Göbekli Tepe, no sudoeste da Anatólia, tem pilares em T datados de cerca de 9600 a.C., sete mil anos antes de Stonehenge, e foi construído por populações que ainda não usavam cerâmica. Nenhuma escrita explica o que se fazia ali."
+    },
+    {
+      "id": "o-problema-da-definicao",
+      "title": "O problema de definir «religião»",
+      "level": "interpretation",
+      "body": "Dizer que um enterro é religioso já é uma interpretação, e não uma observação. Um esqueleto disposto com cuidado pode significar luto, ritual, ou apenas uma prática funerária sem conteúdo metafísico. O mesmo se aplica às figuras femininas do Paleolítico, cuja função continua discutida há mais de um século. A arqueologia trabalha com restos materiais, e a palavra religião é uma categoria das ciências humanas moderna. A consequência é direta: quando se procura a primeira religião, procura-se algo que a própria arqueologia não consegue nomear com segurança."
+    },
+    {
+      "id": "linhagens-documentadas",
+      "title": "Onde a linhagem é documentada",
+      "level": "evidence",
+      "body": "Existem casos em que a pergunta tem resposta clara, e esses casos mostram o que uma linhagem demonstrada parece. O mais claro é o do cristianismo. Ele surge no século I dentro do judaísmo do Segundo Templo: escreve em grego, discute a Lei judaica em termos judaicos, utiliza a escritura hebraica e apresenta-se como movimento messiânico dentro de um quadro que já existia. Não é uma religião nova paralela à judaica; é uma secessão dentro dela. O mesmo se passa com o judaísmo em relação à religião israelita: os textos do exílio e da restauração não inventam uma tradição, transformam a anterior."
+    },
+    {
+      "id": "ancestralidade-comum",
+      "title": "O caso dos indo-iranianos",
+      "level": "evidence",
+      "body": "A linguística comparada data a separação entre o indo-árya e o iraniano antigo, e a comparação entre o sacrificial védico e o sistema do avéstico revela correspondências estruturais que não são acidentais. Isso sustenta a existência de um passado indo-iraniano comum, do qual as tradições védicas e o zoroastrismo ramificam. Convém notar a diferença: as duas tradições ramificam de um antepassado comum, e nenhuma deriva da outra. O védico e o avéstico são ramos irmãos, e não um pai e um filho. A reconstituição, além disso, é inferida do texto e não observada: não existe documento algum da tradição comum anterior à separação."
+    },
+    {
+      "id": "india",
+      "title": "A Índia: ramificação e reação",
+      "level": "evidence",
+      "body": "Na Índia, o budismo e o jainismo nascem no século VI a.C. como movimentos de ascetas, dentro de um ambiente religioso dominado pelo sacrificial védico e pelas doutrinas brâhmânicas. Ambos reagem a esse ambiente em vez de derivarem dele: os primeiros textos budistas discutem e rejeitam precisamente as práticas sacrificiales e a ideia de alma da tradição brâhmânica. Reagir a uma tradição é uma relação de contexto, não de linhagem. O mesmo gesto de responder a uma tradição em vez de derivar dela é o que [o comparar entre criaturas](/artigos/criaturas-que-o-mundo-compartilha) tenta evitar, ao distinguir convergência de transmissão. O próprio budismo e o próprio jainismo discutem entre si a origem de certas doutrinas, o que mostra que a rivalidade também não é lida como linhagem."
+    },
+    {
+      "id": "influencia",
+      "title": "Influência: nem tudo é linhagem",
+      "level": "evidence",
+      "body": "Há relações reais que não são descendência. Roma adotou o panteão grego e reinterpretou-o em função própria, mantendo também rituais da Itália: é influência, com a direção Gregos para Roma, e não o contrário. A influência também pode ser indireta e parcial. O caso mais discutido é a possível influência do zoroastrismo sobre o judaísmo do Segundo Templo: alguns especialistas propuseram que o dualismo moral, a ideia de um ajuste final no fim dos tempos e a figura do sofredor justo tenham influenciado o judaísmo, num período de convivência com o império Pérsia. É uma hipótese, e não um facto. E é importante perceber porquê: mesmo os especialistas que a defendem reconhecem que o judaísmo já tinha estruturas de julgamento e expiação."
+    },
+    {
+      "id": "coincidencias",
+      "title": "O problema das coincidências",
+      "level": "interpretation",
+      "body": "A armadilha mais frequente não é ignorar as semelhanças, mas dar-lhes peso a mais. Duas tradições têm histórias de dilúvio, e isso não significa que uma copiou a outra — o [caso de Gilgamesh e Noé](/artigos/gilgamesh-e-noe) mostra exatamente onde a dependência é demonstrável e onde não é. Duas têm julgamento após a morte, e isso não significa que uma necessariamente veio da outra. Duas têm divindades parecidas, e isso não significa que tenham o mesmo deus original. A razão é simples: os problemas humanos são poucos e as soluções narrativas são ainda menos. Um aviso, um castigo e uma sobrevivência são uma estrutura previsível, e é exatamente por isso que reaparece em vários lugares sem que nenhuma cópia tenha ocorrido."
+    },
+    {
+      "id": "o-que-se-pode-colocar",
+      "title": "O que realmente se consegue colocar numa árvore",
+      "level": "interpretation",
+      "body": "Uma visualização honesta pode mostrar linhagens documentadas, influências com evidência, ancestralidade comum reconstruída e até as relações cuja natureza não se sabe. Não pode mostrar uma árvore única, porque não existe uma árvore única. O que existe são linhagens locais, ramificações, fusões, migrações, traduções e adaptações. Uma imagem que sugira que todas as religiões descem de um único nó faz três promessas que a evidência não sustenta: que a relação existe, que é de descendência, e que é antiga."
+    },
+    {
+      "id": "o-que-desconhecemos",
+      "title": "O que ainda não sabemos",
+      "level": "hypothesis",
+      "body": "As lacunas são reais e não devem ser preenchidas. Não sabemos o que se fazia em Göbekli Tepe, nem se havia um deus único ou muitos. Não sabemos como o passado indo-iraniano se organizava em detalhe, porque não existe documento que o registre. Não sabemos de que forma as religiões africanas e ameríndias se relacionaram entre si, porque o registo escrito é tardio, indireto e em parte enviesado por quem o fez. E não sabemos, e talvez nunca venhamos a saber, se houve uma prática ritual comum às duas pontas do mundo antes de qualquer escrita."
+    },
+    {
+      "id": "a-arvore",
+      "title": "Explorar a árvore das religiões e culturas",
+      "level": "interpretation",
+      "body": "O que está descrito acima está disponível como visualização interativa na árvore das religiões e culturas. Lá, cada relação aparece com o seu tipo (linhagem, influência, ancestralidade compartilhada, contemporaneidade ou desconhecida), o seu período, a evidência que a sustenta e, sobretudo, o limite do que ela prova. Os níveis de confiança estão marcados de forma explícita: documentado, forte, hipótese ou debate, desconhecido. Selecionar uma relação mostra o resumo, a evidência, o limite e as fontes. É a melhor forma de verificar o que este artigo afirma."
+    },
+    {
+      "id": "conclusao",
+      "title": "Conclusão",
+      "level": "opinion",
+      "body": "Em muitos casos, sim: religiões históricas surgiram em ambientes culturais que já possuíam tradições anteriores. O judaísmo continua a religião israelita; o cristianismo continua a ser uma secessão do judaísmo; o budismo e o jainismo nascem dentro de um ambiente indiano que já existia. Mas nada disso demonstra que todas as religiões do mundo descendam de uma única religião ancestral. A resposta que a história permite é mais modesta e mais interessante: o que vemos é uma mistura de continuidade, transformação, contacto, transmissão, ancestralidade comum e desenvolvimento independente. Uma árvore única da origem de toda a religião humana é uma construção moderna, e não um resultado da investigação."
+    }
+  ]
+}

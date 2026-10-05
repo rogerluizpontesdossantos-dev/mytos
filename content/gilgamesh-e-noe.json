@@ -1,0 +1,123 @@
+{
+  "id": "artigo-gilgamesh-noe",
+  "slug": "gilgamesh-e-noe",
+  "title": "Gilgamesh e Noé: a mesma história ou histórias diferentes?",
+  "question": "Se uma história de um grande dilúvio aparece em textos mesopotâmicos anteriores à Bíblia, isso significa que estamos diante da mesma história?",
+  "excerpt": "Gilgamesh e Noé partilham um conjunto impressionante de detalhes: um aviso a um justo, um barco com dimensões, três aves e um retorno. Mas divergem no motivo, na divindade, na forma do recipiente e na duração. Este artigo compara as duas tradições linha a linha e separa o que a cronologia e os textos permitem concluir do que só parece plausível.",
+  "contentType": "investigation",
+  "categorySlug": "misterios",
+  "tags": [
+    "Dilúvio",
+    "Gilgamesh",
+    "Génesis",
+    "Noé",
+    "Mesopotâmia"
+  ],
+  "publicationDate": "2026-10-04",
+  "editorial": true,
+  "historicalPeriod": "Segundo milénio a.C. a Antiguidade",
+  "location": "Mesopotâmia e Levante",
+  "civilization": "Acádica, babilónica e hebraica",
+  "culture": "Mesopotâmica e bíblica",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-diluvio-de-gilgamesh",
+    "mortos-e-mundos-paralelos",
+    "como-os-incas-contavam-sem-escrever"
+  ],
+  "relatedBooks": [
+    "livro-mitologia-grega"
+  ],
+  "editorialImages": [
+    {
+      "id": "tabuleta-atrahasis-ii",
+      "position": "after:o-texto-mesopotamico"
+    },
+    {
+      "id": "diluvio-manuscrito-walters",
+      "position": "after:o-texto-biblico"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Tabuleta do Dilúvio, tradução de E. A. Speiser",
+      "type": "primary",
+      "author": "E. A. Speiser",
+      "publisher": "Ancient Near Eastern Texts, Princeton University Press, 1950",
+      "url": "https://pages.uoregon.edu/sshoemak/102/texts/gilgamesh.htm",
+      "note": "Texto integral da tabuleta XI; instruções, dimensões, aves e sacrifício conferidos nesta página."
+    },
+    {
+      "title": "Génesis 6–9, Nova Tradução Revista e Atualizada",
+      "type": "primary",
+      "publisher": "Bible Gateway / National Council of Churches",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis%206%3A9-9%3A17&version=NRSVUE",
+      "note": "Motivo do dilúvio, dimensões da arca, aves e aliança; texto citado literalmente."
+    },
+    {
+      "title": "Genesis flood narrative",
+      "type": "specialized",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative",
+      "note": "Cronologia de composição do Génesis e origem mesopotâmica do motivo; conferido nesta página."
+    },
+    {
+      "title": "Noah's Ark",
+      "type": "specialized",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Noah%27s_Ark",
+      "note": "Antiguidade do motivo do dilúvio global e paralelos textuais."
+    },
+    {
+      "title": "The Flood of Noah (Genesis 7:11–24)",
+      "type": "museum",
+      "publisher": "Walters Art Museum",
+      "url": "https://commons.wikimedia.org/wiki/File:William_de_Brailes_-_The_Flood_of_Noah_(Genesis_7_-11-24)_-_Walters_W1063R_-_Full_Page.jpg",
+      "note": "Míniatura de William de Brailes, cerca de 1250, em que a arca não é representada."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-pergunta",
+      "title": "A pergunta e as duas respostas fáceis",
+      "level": "interpretation",
+      "body": "Se uma história de um grande dilúvio aparece em textos mesopotâmicos anteriores à Bíblia, isso significa que estamos diante da mesma história?\r\n\r\nA pergunta é inevitável e a resposta é difícil, precisamente porque as duas respostas fáceis estão erradas. A primeira é dizer que são a mesma história, com outro nome. A segunda é dizer que são histórias diferentes que se parecem por acaso. Nenhuma se sustenta diante dos textos.\r\n\r\nO que existe é uma situação mais interessante do que qualquer uma delas: há elementos narrativos específicos em comum, ao mesmo tempo que há diferenças profundas que nenhum modelo simples de origem comum resolve.\r\n\r\nEste artigo compara as duas tradições. Não repete a narrativa do dilúvio na Epopeia de Gilgamesh, tratada à parte, mas precisa de reproduzir o essencial para que a comparação faça sentido."
+    },
+    {
+      "id": "o-texto-mesopotamico",
+      "title": "O que diz a tabuleta",
+      "level": "evidence",
+      "body": "A tabuleta XI é uma obra escrita, copiada em argila, e é o texto mais antigo e mais concreto com que lidamos nesta história. Nela, Gilgamesh procura a imortalidade e ouve o relato de Utnapishtim, o único homem que sobreviveu. O deus Ea manda chamá-lo através da parede de uma casa de junco e dá-lhe ordens muito concretas.\r\n\r\nNa tradução de Speiser, as instruções são estas: derruba a casa, constrói um barco, larga as posses, salva a vida. O barco deve ter dimensões medidas, e a sua cobertura deve ser como o Apsu, as águas subterrâneas. Depois vêm os números, que são uma das coisas mais impressionantes de toda a passagem: um acre de piso, dezenas de cúvados de altura, seis convés e nove divisões.\r\n\r\nO que importa aqui não é o episódio em si, já tratado no artigo sobre a [tabuleta](/artigos/o-diluvio-de-gilgamesh), mas o que a comparação exige: em Gilgamesh, o dilúvio é uma daquelas decisões divinas, e a dimensão do barco é um dado técnico, especificado como se fosse um projeto de construção."
+    },
+    {
+      "id": "o-texto-biblico",
+      "title": "O que diz o Génesis",
+      "level": "evidence",
+      "body": "O texto bíblico diz coisas diferentes, e vale ouvi-lo com atenção. O motivo é moral: Deus vê que a terra está corrompida e cheia de violência, e decide destruir aquilo que criou. Encontra um homem justo, Noé, e a ele lhe confia a intenção. A arca tem dimensões especificadas: trezentos cúvados de comprimento, cinquenta de largura e trinta de altura.\r\n\r\nA forma é a de uma caixa gigante com andares, e não a de um barco redondo. A duração é muito maior: as águas subiram durante quarenta dias, e a totalidade durou cento e cinquenta.\r\n\r\nQuanto às aves, o Génesis conhece as mesmas três — o corvo, a pomba e a andorinha. Mas há um elemento que não existe em Gilgamesh, e é o mais importante de todos: a aliança. No Génesis, o episódio não termina num sacrifício, termina num pacto, e esse pacto é selado por um sinal colocado no céu."
+    },
+    {
+      "id": "as-duas-lado-a-lado",
+      "title": "As duas tradições lado a lado",
+      "level": "interpretation",
+      "body": "É tentador pôr as duas tradições lado a lado numa lista, e é esse o exercício certo. Convém fazê-lo sem suavizar nada.\r\n\r\nEm Gilgamesh: um deus entre muitos decide destruir; um homem justo é avisado; constrói um barco com dimensões medidas; a cheia dura sete dias; três aves testam o fim; há sacrifício e oferta.\r\n\r\nNo Génesis: um só Deus decide destruir por causa da violência humana; um homem justo é avisado; constrói uma caixa com andares, de dimensões medidas; a cheia dura muito mais; três aves testam o fim; há aliança e um sinal no céu.\r\n\r\nA lista de semelhanças é impressionante e ninguém a deve minimizar: o aviso a um justo, o barco, as dimensões, as aves, o teste do seu regresso, o sacrifício no final.\r\n\r\nA lista de diferenças é igualmente impressionante: o motivo é técnico ou político num texto e moral no outro; o deus é um entre muitos num, e o único no outro; o barco é um barco e é uma caixa; a duração são sete dias ou cento e cinquenta; o final é um sacrifício que os deuses comem ou uma aliança que Deus faz.\r\n\r\nNotar que quase nenhuma das diferenças é casual. Cada uma delas aponta para aquilo que o texto quer dizer."
+    },
+    {
+      "id": "cronologia-e-arqueologia",
+      "title": "A cronologia e o que a arqueologia mostra",
+      "level": "evidence",
+      "body": "A cronologia pesa a favor do modelo de dependência textual, e é o argumento mais forte a favor da hipótese de influência.\r\n\r\nO Génesis foi composto por volta do século V a.C., e a história primeva dos capítulos 1 a 11 pode ter sido acrescentada mais tarde ainda. A epopeia de Gilgamesh remonta ao início do segundo milénio a.C., e o motivo do dilúvio global começa a aparecer no período babilónio antigo, entre os séculos XX e XVI a.C. Os textos mesopotâmicos são, portanto, muito mais antigos — a diferença não é de gerações, é de mais de mil anos.\r\n\r\nMas o intervalo não prova que alguém copiou. O que prova é que havia uma tradição escrita à qual um texto mais tardio podia recorrer. A concentração de ambos os textos no Crescente Fertel dá a uma transmissão um contexto material: as duas literaturas conviveram durante séculos na mesma região, com contacto comercial e militar.\r\n\r\nO que a arqueologia não mostra é o momento da cópia. E é preciso dizê-lo com clareza, porque é aqui que a discussão costuma passar da evidência para a imaginação."
+    },
+    {
+      "id": "o-que-se-pode-afirmar",
+      "title": "O que podemos e o que não podemos afirmar",
+      "level": "interpretation",
+      "body": "Vale a pena separar com cuidado o que a comparação permite concluir do que não permite, porque quase todo o erro vem desta passagem.\r\n\r\nO que se pode afirmar com segurança: que os textos mesopotâmicos são muito mais antigos; que partilham com o Génesis um conjunto de elementos narrativos específicos, e não apenas uma ideia geral de catástrofe; e que a concentração de ambos numa região com literaturas em contacto prolongado torna a transmissão textual a explicação mais económica do que resta.\r\n\r\nO que não se pode afirmar: que Noé copiou Gilgamesh — não temos nenhum documento que mostre esse acto; que o dilúvio aconteceu como é descrito, porque uma inundação planetária é incompatível com o que a geologia e a paleontologia mostram, e há autores que preferem ler o relato como inundação local ou como narrativa simbólica; e que a semelhança entre os textos prova um contacto entre os povos que os escreveram. Um texto pode viajar sem que os povos que o escreveram se tenham encontrado."
+    },
+    {
+      "id": "o-que-fica-em-debate",
+      "title": "O que fica em debate",
+      "level": "hypothesis",
+      "body": "Fica uma última pergunta, e é aquela que a leitura comparada torna inevitável.\r\n\r\nSe Gilgamesh e Noé não são a mesma história, o que fez com que o segundo texto herrasse do primeiro tantos elementos ao ponto de ainda hoje os lermos como um eco?\r\n\r\nA resposta honesta é que não sabemos. Sabemos quando aconteceu — os textos mesopotâmicos primeiro, muito antes. Sabemos o que mudou: o motivo, o número de deuses, a forma da embarcação, a duração, o desfecho. Sabemos o que ficou: o aviso ao justo, as dimensões, as três aves, o sacrifício. O mecanismo exacto da transformação continua em aberto, e é honesto terminar assim."
+    }
+  ]
+}

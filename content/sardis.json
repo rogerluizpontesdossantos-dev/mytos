@@ -1,0 +1,107 @@
+{
+  "id": "artigo-sardis",
+  "slug": "sardis-a-cidade-que-o-ouro-fez-crescer",
+  "title": "Sardis: a cidade que o ouro fez crescer",
+  "question": "O que torna Sardis irrepetível não é ter sido grande — é ter sido grande mais de uma vez, em épocas que não têm nada a ver entre si.",
+  "excerpt": "Capital da Lídia, destruída por Ciro, refundada pelos persas, helenizada e romana. Sardis é um sítio onde a mesma cidade foi várias cidades, e onde a arqueologia pode confirmar — ou não — o que Heródoto contou.",
+  "contentType": "historical",
+  "categorySlug": "civilizacoes",
+  "tags": [
+    "Sardis",
+    "Lídia",
+    "Creso",
+    "Heródoto",
+    "Anatólia",
+    "arqueologia"
+  ],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Do século VIII a.C. ao século VII d.C.",
+  "location": "Sardis, Manisa, Turquia",
+  "civilization": "Lídia, Pérsia, Grega, Romana",
+  "culture": "Lidia, Persa, Grega e Romana",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "todas-as-religioes-vieram-de-antes",
+    "a-maquina-grega-que-ninguem-explicava",
+    "o-mapa-de-vinland"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [
+    {
+      "id": "sardis-termas-bizantinas",
+      "position": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sardis",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Sardis",
+      "note": "História do sítio por períodos, escavações e estado atual. Sustenta as datas, os responsáveis pelas escavações e a inscrição de património mundial."
+    },
+    {
+      "title": "The Archaeological Exploration of Sardis",
+      "type": "institution",
+      "url": "https://sardisexpedition.org",
+      "note": "Site da expedicao que trabalha no sitio. Sustenta a escavacao em curso, a existemca do complexo de termas e ginasio e a identificacao da refinaria de ouro lidia, que o site designa por Lydian Gold Refinery.",
+      "publisher": "Harvard Art Museums, em parceria com a Universidade de Izmir e o Departamento de Cultura da Turquia"
+    },
+    {
+      "title": "Pactolus",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Pactolus",
+      "note": "Rio que atravessa Sardis e trazia electrum na aluviao. Sustenta a afirmacao de que as primeiras moedas conhecidas foram cunhadas sob Aaliates e de que a liga natural, e nao o ouro puro, estava na base da economia lidia. Tambem sustenta a atribuicao a Herodoto da riqueza de Croeso aos sedimentos do rio."
+    },
+    {
+      "title": "Croesus",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Croesus",
+      "note": "Reinado entre 585 e 546 a.C., derrota por Ciro e fim do reino lidio. Registam Herodoto e Pausanias os presentes de Creso conservados em Delfos, e a propria fonte assinala que o seu destino final e incerto: as fontes antigas discordam entre a execucao e o servico a Ciro."
+    }
+  ],
+  "sections": [
+    {
+      "id": "herodoto",
+      "title": "Heródoto e o que a escavação confirma",
+      "level": "evidence",
+      "body": "Sardis chegou até nós por duas vias, e vale separá-las logo porque nem sempre concordam.\r\n\r\nUma é literária. Heródoto devote um livro inteiro aos lidians. Descreve ali um povo rico, um rei chamado Creso, e o encontro de Creso com Ciro, o grande potentado que ele diz ter visto em pessoa. É uma das passagens mais conhecidas da Antiguidade.\r\n\r\nA outra via é material. As escavações começaram em 1910 e 1914, tiveram nova fase em 1922, e continuam desde 1958. Passaram por elas equipas que incluem Howard Crosby Butler, G. M. A. Hanfmann, Crawford Greenewalt e Nicholas Cahill.\r\n\r\nQuando se põem as duas coisas lado a lado, o resultado não é um empate. A cidade grande que Heródoto descreve está lá. E o que está lá é, em vários pontos, maior do que ele conta.\r\n\r\nVale reter o que isto significa para a leitura de fontes antigas. Heródoto não é uma fonte fraca nem uma fonte iludida: é uma testemunha excepcional para a política do século V a.C., e é um guia pouco fiável para números. A escavação não o desmente — corrige-o.\""
+    },
+    {
+      "id": "o-ouro",
+      "title": "O ouro e a primeira moeda de ouro puro",
+      "level": "evidence",
+      "body": "As escavações trouxeram de Sardis uma coisa que não é um objeto: um conjunto industrial.\r\n\r\nExploraram-se os fundos de refinação de minério de ouro e de prata que trabalhavam no século VI a.C. ao serviço do rei Creso. O que se estabeleceu a partir deles é a existência de uma oficina de refinação em funcionamento, e não uma resposta facil para a pergunta da moeda de ouro puro — que é mais complexa do que a frase popular, e que se discute na secção sobre o Pactolo.\r\n\r\nIsto é o que torna a cidade importante para a história da tecnologia, e não apenas para a história política. Uma oficina de refinação conservada não é um achado bonito: é um sítio onde se pode ver o processo inteiro, desde o minério até à moeda, com as impressões do trabalho ainda lá.\r\n\r\nVale ligar isto ao [mecanismo de Antikythera](/artigos/a-maquina-grega-que-ninguem-explicava). Lá, um aparelho isolado obriga a perguntar quem o fez e com que meios. Aqui, o que se conserva é o inverso: um sistema inteiro, com as suas várias peças a funcionar em conjunto — e é a combinação que torna legível a escala do mundo grego."
+    },
+    {
+      "id": "as-termas",
+      "title": "As termas: mil anos depois",
+      "level": "interpretation",
+      "body": "Há uma confusão frequente em Sardis, e vale desfazê-la antes de falar do resto.\r\n\r\nAs termas e o ginásio de Sardis são do fim do século II ou início do século III da nossa era. Pertencem à cidade romana, e são de algum modo mais de mil anos posteriores a Creso.\r\n\r\nOu seja: **as estruturas mais visíveis e mais fotografadas do sítio não são as mesmas que Heródoto frequentou.** Não há aqui um erro do arqueólogo: há antes camadas diferentes, e o que está à superfície é a última.\r\n\r\nA imagem que acompanha este artigo mostra exatamente essa parte. Não mostra a Lídia de ouro — mostra a cidade romana, com o seu complexo de termas e ginásio, erguido sobre as ruínas de muito antes."
+    },
+    {
+      "id": "pactolo",
+      "title": "O Pactolo e a letra pequena da riqueza",
+      "level": "evidence",
+      "body": "A riqueza de que Heródoto fala não vem do abstracto. Vem de um rio.\r\n\r\nO Pactolo nasce no monte Tmolo, atravessa as ruínas de Sardis e vai despejar-se no Gediz, que os antigos chamavam Hermo. Na Antiguidade tinha outro nome, Chrysorrhoas, que significa exactamente isso: corre com ouro.\r\n\r\nO rio trazia electrum. Não ouro puro, mas uma liga natural de ouro e prata que já vinha separada na aluvião, e que não precisava de ser fundida para ser cunhada. E é essa liga que está na base da economia do Estado lidio.\r\n\r\nVale corrigir aqui um ponto que se repete muito: as primeiras moedas conhecidas do mundo não são de ouro puro, são de electrum, e foram cunhadas sob **Aaliates**, pai de Creso. A ideia de que os lidios descobriram a moeda de ouro puro é mais complexa do que a frase popular, e o que se conserva em Sardis — a oficina de refinação, com os fundos de trabalho — é o que permite discutir essa complexidade em vez de a repetir."
+    },
+    {
+      "id": "creso",
+      "title": "Creso, e o que Heródoto não resolve",
+      "level": "evidence",
+      "body": "Creso foi o último rei da Lídia. O que interessa do seu caso não é a riqueza, que outros reis também tiveram, mas o que demonstra sobre a diferença entre o que se sabe e o que se conta.\r\n\r\nO que é firme: reinou entre cerca de 585 e 546 a.C.; era filho de Aaliates; foi derrotado por Ciro, o Grande, depois do cerco de Sardis, e com isso acabou o reino lidio.\r\n\r\nO que é tradição: os seus presentes ficaram guardados em Delfos, como notaram Heródoto e Pausanias. E é aqui que o [artigo sobre o oráculo](/artigos/como-funcionava-o-oraculo-de-delfos) deixa de ser lateral: se dois autores antigos independentes concordam num offerte num santuário, temos confirmação cruzada de que o rei mais rico do mundo pagou ao oráculo. É a evidência mais forte a favor do peso político de Delfos.\r\n\r\nO que fica genuinamente em aberto é o fim de Creso. As fontes antigas discordam: umas dizem que foi executado, outras que entrou ao serviço de Ciro. Heródoto é uma das mais detalhadas — e é exactamente por isso que não a podemos tratar como registo."
+    },
+    {
+      "id": "conclusao",
+      "title": "Conclusão: a cidade que se refez a si mesma",
+      "level": "opinion",
+      "body": "Há uma razão administrativa por trás disto, e vale mencioná-la. Em 2025, Sardis e os túmulos lídios de Bin Tepe passaram a integrar a Lista do Património Mundial da UNESCO, com o número 1731-001.\r\n\r\nO que interessa aqui não é a distinção, e sim o que ela reconhece: **um sítio arqueológico continua vivo quando ainda é objeto de estudo**. Sardis não é uma ruína que se visite; é um sítio com equipas a trabalhar, como Antikythera.\r\n\r\nO que MYTOS sustenta é simples. Heródoto conta uma cidade, e a escavação confirma que a cidade existiu. A escavação também mostra que as termas que todo o mundo fotografa são romanas, e não lidias. E a oficina de refinação mostra que a riqueza de que o rei fala tinha um processo industrial por trás.\r\n\r\nNenhuma destas três coisas surpreende quem separou as fontes. Todas as três surpreendem quem não separou."
+    },
+    {
+      "id": "a-pergunta",
+      "title": "Por que Sardis importa",
+      "level": "opinion",
+      "body": "Sardis foi muitas vezes cidade grande. Foi capital da Lídia, e foi destruída por um rei que sobreviveu à queda. Depois voltou a ser cidade grande, sob os persas, e outra vez sob os romanos.\r\n\r\nIsto é o que a torna incomum. A maior parte dos sítios arqueológicos é uma cidade que cresceu ou que desapareceu. Sardis é um sítio onde a mesma cidade foi refundada várias vezes, em épocas que não têm nada a ver entre si.\r\n\r\nE há uma segunda razão, mais técnica. O mecanismo de Antikythera ensina que um artefacto grego notável é raridade. Sardis mostra o outro lado: uma cidade onde se conservou a maior parte de um conjunto industrial do século VI a.C., que é o que torna o seu tesouro documental."
+    }
+  ]
+}

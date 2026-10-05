@@ -1,0 +1,40 @@
+{
+  "name": "mytos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MYTOS — portal editorial de investigação cultural, histórica e narrativa.",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/generate-rss.mjs",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "validate:content": "node scripts/validate-content.mjs",
+    "check:characters": "node scripts/check-stray-characters.mjs",
+    "audit-images": "node scripts/audit-images.mjs",
+    "test": "node --test \"tests/content.test.mjs\"",
+    "test:tree": "node --experimental-strip-types --test \"tests/religion-tree.test.mjs\"",
+    "test:lore": "node --experimental-strip-types --test \"tests/lore-relations.test.mjs\"",
+    "test:lore-view": "node --experimental-strip-types --test \"tests/lore-view.test.mjs\"",
+    "test:saints": "node --experimental-strip-types --test \"tests/saints.test.mjs\"",
+    "test:fiction": "node --experimental-strip-types --test \"tests/fiction.test.mjs\"",
+    "test:build": "node --test \"tests/build.test.mjs\""
+  },
+  "dependencies": {
+    "next": "16.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.3",
+    "serve": "^14.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

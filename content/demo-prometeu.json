@@ -1,0 +1,148 @@
+{
+  "id": "artigo-prometeu",
+  "slug": "prometeu-e-o-fogo",
+  "title": "Prometeu e o fogo: o que a tradição grega registra",
+  "question": "Um gesto de resistência transformado em parâmetro moral por toda a cultura ocidental.",
+  "excerpt": "Prometeu leva o fogo aos humanos, é punido e sofre sem pausa. Mas o Prometeu de Hesíodo e o de Ésquilo não são o mesmo personagem: o primeiro é um trapaceiro que Zeus pune, e a inversão dessa leitura é o que a Europa moderna fabricou.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": [
+    "mitologia grega",
+    "prometeu",
+    "hesíodo",
+    "ésquilo",
+    "fogo"
+  ],
+  "publicationDate": "2025-02-15",
+  "historicalPeriod": "Século VIII a.C. (tradição hesiódica)",
+  "location": "Grécia antiga",
+  "civilization": "Grécia antiga",
+  "culture": "Grega",
+  "author": "Redação MYTOS",
+  "editorial": true,
+  "relatedArticles": [
+    "mortos-e-mundos-paralelos",
+    "criaturas-que-o-mundo-compartilha",
+    "gilgamesh-e-noe"
+  ],
+  "relatedBooks": [
+    "livro-mitologia-grega"
+  ],
+  "editorialImages": [
+    {
+      "id": "prometeu-fuger-o-fogo",
+      "position": "hero"
+    },
+    {
+      "id": "prometeu-rubens-acorrentado",
+      "position": "after:narrativa"
+    },
+    {
+      "id": "prometeu-jordaens-acorrentado",
+      "position": "after:versao-atica"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hesíodo — Teogonia, linhas 507-544",
+      "type": "primary",
+      "author": "Hesíodo",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "date": "1914",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=507",
+      "note": "Tradução de Hugh G. Evelyn-White. Geração de Prometeu e o peso dado ao seu astúcia."
+    },
+    {
+      "title": "Hesíodo — Teogonia, linhas 545-584",
+      "type": "primary",
+      "author": "Hesíodo",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "date": "1914",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=545",
+      "note": "A disputa das porções em Mecone, a fraude dos ossos e a primeira resposta de Zeus ao fogo roubado."
+    },
+    {
+      "title": "Hesíodo — Teogonia, linhas 585-616",
+      "type": "primary",
+      "author": "Hesíodo",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "date": "1914",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=585",
+      "note": "Pandora descrita como segundo mal e o fechamento do episódio."
+    },
+    {
+      "title": "Prometheus — Wikipédia",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Prometheus",
+      "note": "Panorama da tradição: a Titanomaquia perdida, a tradição ática de Ésquilo, a rereitura de Platão e a recepção de Shelley."
+    },
+    {
+      "title": "Mitologia Grega",
+      "type": "book",
+      "author": "Jean-Pierre Vernant",
+      "note": "Referência historiográfica para ler o mito como categoria de pensamento grego."
+    }
+  ],
+  "sections": [
+    {
+      "id": "narrativa",
+      "title": "A narrativa",
+      "level": "tradition",
+      "body": "Na tradição grega, Prometeu, filho do titã Jápeto, leva o fogo do lar dos deuses aos humanos. Punido, é acorrentado e sofre sem pausa.\r\n\r\nO foco da tradição não está na discussão sobre se Zeus tinha razão, mas no que o fogo representa para quem o recebe. E há um detalhe da versão de Hesíodo que quase nunca é mencionado: Prometeu engana Zeus primeiro, num festival, e só depois lhe rouba o fogo. A transgressão é dupla, e a segunda é consequência da primeira.\r\n\r\nA narrativa que se segue é curta e violentíssima. Jápeto oferece um animal disfarçado de boi como se fosse o próprio Zeus, o deus descobre o engano quando a carne se abre e revela os ossos por baixo; e, como segunda consequência, Pandora entra na história.\r\n\r\nVale reter esta estrutura, porque é ela que define o Prometeu hesiódico: um titã que responde com astúcia a uma situação de poder, e que é punido por isso. Nada nesta narrativa o apresenta como amigo da humanidade."
+    },
+    {
+      "id": "a-fracao-em-mecone",
+      "title": "A fraude que Zeus não perdoou",
+      "level": "evidence",
+      "body": "O episódio que explica o roubo do fogo começa antes dele. Na Teogonia, quando deuses e mortais disputaram as porções do sacrifício em Mecone, Prometeu dividiu o boi de modo enganoso: pôs a carne e as entranhas cobertas de gordura sobre o couro, e reservou para Zeus os ossos brancos arranjados com arte e escondidos sob a gordura. Zeus percebeu o engano, e o custo durou: desde então os homens queimam aos deuses os ossos brancos sobre altares perfumados (linhas 535-560). Este é o gesto fundador do mito. Um homem trapaceia numa ceia e, com isso, decide para sempre a relação entre mortais e deuses. O castigo que vem depois responde a essa fraude específica, e não a um gesto de generosidade."
+    },
+    {
+      "id": "o-fogo-e-o-preco",
+      "title": "O fogo e o preço cobrado",
+      "level": "evidence",
+      "body": "Zeus decidiu que os homens não receberiam o fogo. Prometeu, então, roubou o brilho do fogo infatigável e o escondeu em um talo oco, levando-o aos mortais que viviam sobre a terra (linhas 565-570). A resposta de Zeus foi um mal feito aos homens como preço do fogo: fez com que o deus manco formasse, de terra, a semelhança de uma jovem tímida, e Pandora nasceu vestida e coroada por Atena (linhas 570-585). Hesíodo descreve esse segundo castigo com uma comparação explícita: como as abelhas alimentam os zangões enquanto permanecem guardando a colmeia e lavram o trabalho alheio para os seus próprios ventres, assim Zeus fez das mulheres um mal para os mortais (linhas 595-600)."
+    },
+    {
+      "id": "contexto",
+      "title": "Contexto",
+      "level": "evidence",
+      "body": "O castigo é descrito em passagem, antes da história do fogo, nas linhas 521-526: Zeus atou Prometeu com vínculos indecíveis e correntes cruéis, cravou uma lança atravessada no seu meio e pôs sobre ele uma águia de longa asa, que comia seu fígado imortal. À noite o fígado crescia de novo, na mesma medida que a ave voraz o havia devorado durante o dia inteiro. A solução veio quando Heracles, o valente filho de Alcmena de tornozelo lindo, matou a ave e libertou o filho de Jápeto. Hesíodo registra que isso só ocorreu com a vontade de Zeus, que assim honrava a glória de Heracles e, ainda assim, cessou sua ira. O texto não descreve libertação definitiva: Prometeu é solto, mas a astúcia que usara contra Zeus não o salvou."
+    },
+    {
+      "id": "leitura",
+      "title": "A leitura mais comum do mito",
+      "level": "interpretation",
+      "body": "A leitura mais comum do mito — Prometeu como amigo da humanidade, roubando um bem que lhe pertencia — não é a que o texto de Hesíodo sustenta. Em Hesíodo, Prometeu é um trapaceiro que agrava a própria condição: não devolve o fogo, não se arrepende, e é punido justamente por ter blefado um deus mais velho. A questão que o texto realmente coloca é de poder: quem distribui o que os mortais recebem, e o que acontece quando alguém tenta decidir por conta própria. Pandora funciona como a contrapartida do dom: ela é a cópia do que Prometeu fingiu ser, um presente recebido sem que se compreenda o que se está recebendo."
+    },
+    {
+      "id": "versao-atica",
+      "title": "A inversão ática",
+      "level": "evidence",
+      "body": "A apresentação de Prometeu como benfeitor da humanidade é um desenvolvimento posterior, mais visível na tradição ática. A peça que leva seu nome, o Prometeu encadeado, inverte o quadro hesiódico: o titã aparece como amigo dos humanos, rouba o fogo do deus e por isso sofre, desafiando Zeus abertamente. A peça é mais tardia que Hesíodo, e a questão de sua autoria faz parte da história do texto: a tradição a atribuiu a Ésquilo, mas a descoberta de um papiro de Oxirrinco que registra o título sob um nome diferente reacendeu a discussão sobre uma possível autoria de Sófocles. O que importa aqui não é resolver essa disputa: é que a peça existe, é posterior a Hesíodo e apresenta outro Prometeu — justamente o que a Europa moderna adotou como se fosse o original."
+    },
+    {
+      "id": "o-que-mudou",
+      "title": "De Prometeu a Frankenstein",
+      "level": "interpretation",
+      "body": "Da peça ática em diante, o Prometeu grego foi se aproximando do que hoje chamamos de progresso: um defensor da humanidade que enfrenta o poder para entregar conhecimento. A consolidação vem do romantismo europeu. Shelley escreve Prometheus Unbound em 1820 com Prometeu já libertado, e Mary Shelley publica Frankenstein, ou o Prometeu moderno, em 1818.\r\n\r\nÉ nessa passagem que o fogo deixa de ser um utensílio doméstico e um item de sacrifício para significar técnica, criação e, mais tarde, a própria possibilidade de fabricar vida.\r\n\r\nO deslocamento é real e documentável. O que não é legítimo é apresentá-lo como se fosse o sentido original do mito grego — e é precisamente isso que a Europa moderna fez. Um leitor que encontra \"Prometeu\" num livro de ficção científica está a encontrar, em última análise, o Frankenstein de Mary Shelley, que por sua vez encontrou Shelley, que por sua vez encontrou a peça grega. Nenhum degrau desta cadeia é grego no sentido em que Hesíodo é grego.\r\n\r\nE há um efeito perverso nisso. Como o nome de Prometeu acabou por designar tudo o que é criação, perdeu-se a capacidade de o nome significar outra coisa. Já não é possível chamar Prometeu a alguém sem que se pense imediatamente em tecnologia. Mas o Prometeu de Hesíodo não era um inventor: era um artista trapaceiro que rouba e que mente, e a diferença entre as duas figuras é a diferença entre um mito grego e o nome de uma empresa."
+    },
+    {
+      "id": "limitacoes",
+      "title": "O que não sabemos",
+      "level": "hypothesis",
+      "body": "Existe uma tradição mais antiga de Prometeu que se perdeu: a Titanomaquia, atribuída ao ciclo épico, tinha Prometeu como protagonista. Dela sobraram apenas alusões em Platão e Aristóteles.\r\n\r\nNenhuma fonte preservou os versos dessa peça perdida, e isso impede afirmar o que o Prometeu anterior a Hesíodo fazia ou dizia. É a mesma situação que os contos de fadas enfrentam com suas origens: o documento de que dispomos é uma versão, e as versões que se perderam eram tão antigas quanto ela.\r\n\r\nConvém acrescentar o que a Titanomaquia mostra sobre o método. Quando um texto antigo refere uma obra perdida, não está a transmitir o seu conteúdo — está a transmitir a existência de um vazio. E é esse vazio que torna impossível verificar o que o Prometeu anterior a Hesíodo fazia: sabe-se que existiu, sabe-se que tinha Prometeu como figura central, e não se sabe nada do que dizia.\r\n\r\nIsto tem uma consequência prática, e liga este artigo ao [comparativo dos mundos dos mortos](/artigos/mortos-e-mundos-paralelos), onde a travessia é descrita de outra forma. Um leitor que cita a Teogonia de Hesíodo para explicar o Prometeu grego está a citar uma das várias versões conhecidas. Um leitor que explica o Prometeu grego pelo Prometeu que conhece da cultura popular está a citar a camada mais tardia de todas. Entre as duas há o texto grego, a peça ática, o romantismo e a cultura industrial do século XX."
+    },
+    {
+      "id": "o-fogo",
+      "title": "O que MYTOS destaca",
+      "level": "evidence",
+      "body": "Vale a pena perguntar o que o fogo significa, porque é aí que o texto é mais claro e a leitura popular mais vaga.\r\n\r\nNo contexto grego, o fogo domesticado é o que separa o humano do animal. Sem ele, os mortais não têm o que cozinhar, não têm luz e não têm o que usar para trabalhar o metal. É a técnica, e a técnica é exactamente aquilo que os deuses decidiram retirar. O mesmo gesto de retirar um conhecimento útil aos mortais aparece, com outro método e noutro contexto, [no julgamento dos mortos do Egito](/artigos/como-funcionava-o-julgamento-dos-mortos).\r\n\r\nIsso significa que o gesto de Prometeu não é um gesto de piedade. É um gesto de devolução de uma capacidade que pertence à condição humana. E é por isso que Hesíodo o trata como crime: Prometeu não retirou nada que fosse dos homens — devolveu-lhes algo que já tinham e que Zeus lhes tinha tirado.\r\n\r\nDaí decorre a parte mais dura da narrativa, que é o castigo. O texto descreve Prometeu acorrentado, com uma ave a devorar-lhe o fígado, e — o detalhe que confirma tudo o resto — o fígado volta a crescer-lhe todas as noites, para que o castigo não tenha fim. O objetivo da punição não é a morte. É a continuidade.\r\n\r\nÉ uma pena desenhada para durar para sempre, e uma pena que os gregos acharam mais digna do que a morte. Este é o Prometeu que a peça ática vai inverter."
+    },
+    {
+      "id": "conclusao",
+      "title": "Conclusão: onde termina o texto e começa a leitura",
+      "level": "opinion",
+      "body": "O valor do mito para o leitor não está em um veredito final, e sim na transformação do personagem ao longo do tempo.\r\n\r\nÉ esse deslocamento — de trapaceiro punido a herói civilizador, e depois a símbolo científico — que torna a história digna de investigação. Ler apenas o Prometeu de Shelley ou de Mary Shelley é ler uma camada tardia e chamar-lhe de grego.\r\n\r\nO que MYTOS propõe, então, não é uma versão corrigida do mito nem uma lista de versões. É uma distinção que o leitor pode usar em qualquer outro caso: quando um nome antigo aparece hoje com um sentido que o texto antigo não tinha, há uma pergunta a fazer antes de tudo. Em que momento o sentido mudou, e porquê? No caso de Prometeu, a resposta tem data: houve um Prometeu grego que era um trapaceiro, e houve uma inversão que o tornou benfeitor da humanidade. As duas coisas são verdadeiras em momentos diferentes, e dizer qual delas é \"o Prometeu\" sem dizer quando é deixar de ser uma resposta."
+    }
+  ]
+}

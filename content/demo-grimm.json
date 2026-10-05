@@ -1,0 +1,129 @@
+{
+  "id": "artigo-grimm",
+  "slug": "contos-de-fadas-grimm",
+  "title": "Como surgiram os Contos de Fadas dos irmãos Grimm",
+  "question": "O que aconteceu entre um relato oral e o livro que virou referência mundial.",
+  "excerpt": "A edição de 1812 não é uma coleção de histórias infantis: é um documento de germanística. Os irmãos não inventaram os contos que levam seus nomes — colecionaram-nos e, ao longo de quarenta e cinco anos, reescreveram-nos três vezes.",
+  "contentType": "literature",
+  "categorySlug": "contos-lendas",
+  "tags": [
+    "irmãos grimm",
+    "literatura",
+    "contos de fadas",
+    "germanística",
+    "folclore"
+  ],
+  "publicationDate": "2025-01-19",
+  "updatedDate": "2026-10-08",
+  "historicalPeriod": "Séculos XVIII e XIX",
+  "location": "Kassel, Göttingen e Marburg, Alemanha",
+  "civilization": "Estados alemães",
+  "culture": "Alemã",
+  "author": "Redação MYTOS",
+  "editorial": true,
+  "relatedArticles": [
+    "de-onde-vieram-as-fadas",
+    "a-historia-por-tras-dos-contos",
+    "criaturas-que-o-mundo-compartilha",
+    "o-que-um-bestiario-fazia",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [
+    "livro-fadas-folclore",
+    "livro-grimm-kinder-hausmarchen"
+  ],
+  "editorialImages": [
+    {
+      "id": "grimm-retrato-irmaos",
+      "position": "hero"
+    },
+    {
+      "id": "grimm-frontispicio-1822",
+      "position": "after:origem"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Fairy Tales of the Brothers Grimm",
+      "type": "primary",
+      "author": "Jacob Grimm e Wilhelm Grimm",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5314",
+      "note": "Edição de 1857, com tabelas comparativas de variantes de outros países."
+    },
+    {
+      "title": "Zur editorischen Leistung von Jacob und Wilhelm Grimm: einige Texte der Kinder- und Hausmärchen (1812-1857) stehen konzeptioneller Mündlichkeit näher als derzeit angenommen",
+      "type": "academic",
+      "author": "Christine Pretzl",
+      "publisher": "Brünner Beiträge zur Germanistik und Nordistik, Masaryk University",
+      "date": "2025",
+      "url": "https://doi.org/10.5817/BBGN2025-1-4",
+      "note": "Estudo universitário que defende uma proximidade dos textos à oralidade maior do que se admitia, comparando a edição de 1812 com a de 1857."
+    },
+    {
+      "title": "Kinder- und Hausmärchen, primeira edição (1812)",
+      "type": "primary",
+      "author": "Jacob Grimm e Wilhelm Grimm",
+      "publisher": "Deutsches Textarchiv",
+      "date": "1812",
+      "url": "https://www.deutschestextarchiv.de/book/show/grimm_maerchen01_1812",
+      "note": "Digitalização da primeira edição, usada como referência pela literatura acadêmica recente."
+    }
+  ],
+  "sections": [
+    {
+      "id": "origem",
+      "title": "Origem: uma coleta de fontes",
+      "level": "evidence",
+      "body": "Os irmãos Grimm publicaram o volume inicial de Kinder- und Hausmärchen em 1812, com poucos contos, e uma segunda edição bastante ampliada em 1815. As fontes foram relatos escritos a partir de coleções orais, entre eles informações de especialistas e de pessoas do círculo dos próprios irmãos.\r\n\r\nA palavra Märchen merece uma nota, porque é onde muitos mal-entendidos começam. Na convenção germanística, o termo designa um relato de origem popular e oral, não um livro infantil. A edição não se apresenta como literatura para crianças: apresenta-se como documento. Foi essa posição, e não uma intenção pedagógica, que mudou o estatuto da obra."
+    },
+    {
+      "id": "as-edicoes",
+      "title": "Oito edições em quarenta e cinco anos",
+      "level": "evidence",
+      "body": "A edição que os leitores conhecem é a última. Entre 1812 e 1857 os irmãos voltaram ao material várias vezes: a primeira edição de 1812, a segunda e bastante ampliada de 1815, a nova edição de 1819 e, por fim, a grande edição de 1857, a sétima.\r\n\r\nIsso importa porque a forma dos textos mudou ao longo do percurso, e cada revisão alterou contos específicos. Quem lê os contos como os conhece está lendo a última versão, não a original.\r\n\r\nVale a pena fixar um exemplo, porque a distância entre as edições é maior do que se imagina. Nos textos de 1812 há passagens que a edição de 1857 corrige por serem demasiado duras ou demasiado longas para o formato do livro. O mesmo conto pode ter três ou quatro formas distintas ao longo de quarenta e cinco anos, e não há uma versão que seja \"a verdadeira\": há versões, cada uma com a sua data.\r\n\r\nIsto tem uma consequência prática para quem estuda folclore. Quando um pesquisador compara duas versões de um conto, não está a encontrar um erro de um dos lados. Está a encontrar dois momentos de um mesmo trabalho de reformulação, e a diferença entre elas é ela própria um dado histórico."
+    },
+    {
+      "id": "o-metodo",
+      "title": "O método antes do encanto",
+      "level": "evidence",
+      "body": "A edição de 1857 é acompanhada por notas que comparam variantes do mesmo conto em outros países. É esse aparato, e não a aparência de livro infantil, que torna a obra uma fonte primária para a história do folclore europeu.\r\n\r\nO volume abre com um índice que classifica cada relato por tema e por origem, e a coleção foi acompanhada por um segundo volume de lendas, que não são contos infantis e ficam separados dos contos de fadas e bruxas.\r\n\r\nEsta distinção tem mais consequência do que parece. A separação entre Märchen e Sage — conto e lenda — é uma decisão de classificação, e diz que os dois conjuntos têm estatutos diferentes. O conto é um relato de circulação, feito para circular e ser recontado, sem mecanismo de verificação. A lenda está presa a um lugar, a um nome, a um acontecimento que a tradição situa no tempo. Por isso os irmãos não os misturam: misturá-los seria fingir que um e outro têm o mesmo valor probatório, e não têm.\r\n\r\nA mesma lógica explica por que o aparato comparativo importa mais do que os contos individuais. O que torna a obra útil à ciência não é o enredo do conto, é a nota que diz: isto aparece também noutro país, com esta diferença."
+    },
+    {
+      "id": "a-questao-da-oralidade",
+      "title": "O que significa dizer que um conto era oral",
+      "level": "evidence",
+      "body": "A crença comum era que os irmãos apenas fixassem em texto um material popular, sem intervir nele. Um estudo publicado em 2025 na revista da Universidade Masaryk contestou essa separação.\r\n\r\nOs textos de procedência oral contêm, desde a primeira edição de 1812, marcadores da fala que permaneceram sem alteração até 1857. E os textos de origem literária, ao contrário do que se supunha, foram aproximados dos registos vernaculários ao longo do trabalho dos irmãos. A conclusão é que os textos de 1812 a 1857 estão mais próximos da oralidade do que se admitia.\r\n\r\nA consequência é incomodativa para a forma habitual de falar sobre a obra. Se os textos são mais orais do que se pensava, então a pergunta \"os irmãos alteraram os contos?\" tem uma resposta mais simples do que parecia: alteraram-nos, e em direção à oralidade. Não adulteraram um documento para o tornar mais literário; reescreveram para o tornar mais fiel a uma voz que já não se podia ouvir.\r\n\r\nIsto não transforma os Grimm em transcritores. Continua a haver edição, escolha e reordenação. Mas a edição passa a ser vista como uma aproximação declarada, e não como uma adulteração escondida — que é uma descrição diferente, e mais honesta, do que a que circulava antes."
+    },
+    {
+      "id": "o-que-nao-inventaram",
+      "title": "O que eles não inventaram",
+      "level": "interpretation",
+      "body": "Os irmãos não inventaram os contos que levam seus nomes. Inventaram, isso sim, o método para registá-los: reunir variantes, indicar a origem de cada relato e comparar versões como evidência, e não como ruído.\r\n\r\nEssa prática transformou histórias coletadas em um conjunto com origem documentada, e é por isso que a obra é uma das fontes mais importantes para a história do folclore europeu.\r\n\r\nVale acrescentar o que esse método fez por quem viesse depois. Um acervo de contos sem origem declarada é um conjunto de histórias bonitas. Um acervo com origem declarada é um corpus, e um corpus pode ser comparado e indexado. Todo o sistema de tipos que se seguiu — o de Aarne e Thompson — só foi possível porque os Grimm registaram de onde vinham os seus contos.\r\n\r\nOu seja: os irmãos não preservaram uma tradição. Construíram a condição para que a tradição pudesse ser estudada. É uma diferença de grau que parece pequena e não é."
+    },
+    {
+      "id": "o-que-mudou",
+      "title": "O que mudou ao longo das edições",
+      "level": "interpretation",
+      "body": "Ao reescrever os relatos, os irmãos substituíram por expressões mais simples e cadenciosas o que era difícil ou arcaico. Contos que apareciam em forma seca, sem o final feliz que hoje associamos ao género, foram reescritos para ter desfecho. Ao mesmo tempo, acrescentaram marcas de oralidade para dar ao relato o sabor de algo dito em voz alta.\r\n\r\nO resultado é um texto que parece falado sem ser uma transcrição fiel.\r\n\r\nIsto explica uma coisa que costuma confundir quem lê as edições lado a lado: o texto de 1857 pode ser ao mesmo tempo mais simples e mais oral do que o de 1812. Não é uma contradição. Simplificar a sintaxe e aproximar o registo da fala são operações que vão na mesma direção, e é isso que torna o trabalho dos irmãos mais interessante do que uma simples compilação.\r\n\r\nHá uma assimetria, porém, que convém registar. A simplificação operou sempre em favor de uma sensibilidade da época. Contos em que a morte é o desfecho foram suavizados; contos em que o castigo era severo foi mitigado. A edição de 1857 reflecte o leitor para quem foi escrita, e esse leitor não era o mesmo de 1812."
+    },
+    {
+      "id": "significado",
+      "title": "O que significou na cultura",
+      "level": "interpretation",
+      "body": "Ler os Grimm apenas como livros para dormir perde o essencial.\r\n\r\nO valor histórico está em mostrar como uma tradição oral se torna documento escrito e como esse documento pode se tornar, anos depois, o único acesso que temos àquele mundo. Os irmãos não preservaram uma tradição intacta: reconstruíram o que já era frágil e o atualizaram para a leitura de seu tempo, e é por isso que a edição de 1857 é a que sobreviveu.\r\n\r\nA consequência para quem estuda folclore é direta. [O artigo sobre a história dos contos](/artigos/a-historia-por-tras-dos-contos) mostra que essa cadeia de registos tem uma data em cada elo; o que os Grimm acrescentam é o primeiro elo documentado de uma cadeia que continua aberta.\r\n\r\nE há um efeito que vai para além da ciência. Ao registarem que estes contos vinham de pessoas concretas, os irmãos deram-lhes um endereço. Um conto que vem de alguém identificável não é uma invenção; é um depoimento. E a diferença entre essas duas coisas é a diferença entre o MYTOS e uma fábrica de histórias."
+    },
+    {
+      "id": "o-que-nao-sabemos",
+      "title": "O que não sabemos",
+      "level": "hypothesis",
+      "body": "Os contos que conhecemos hoje são a versão de 1857, reescrita ao longo de quarenta e cinco anos. Não sabemos quantos contos foram recolhidos e não entraram no volume, nem em quantos casos a tradição oral foi registrada de forma tão imprecisa que o texto perdeu o essencial.\r\n\r\nNão sabemos, sobretudo, o que se perdeu quando a tradição oral deixou de ser praticada. Os irmãos registaram o que ouviram de um conjunto de pessoas. O que essas pessoas sabiam e não contaram ficou fora. E o que não é contado não aparece em nenhuma variante, o que faz com que a ausência de uma história nunca possa ser lida como prova de que ela não existia.\r\n\r\nÉ uma limitação do método, não um defeito dele. E é a razão pela qual [comparar contos entre culturas](/artigos/criaturas-que-o-mundo-compartilha) continua a ser um trabalho de hipótese e não de prova: quando dois relatos coincidem, o que se prova é que o motivo sobreviveu ao registo, não que ele nasceu num único sítio."
+    },
+    {
+      "id": "conclusao",
+      "title": "O que MYTOS sustenta",
+      "level": "opinion",
+      "body": "O que MYTOS sustenta é isto: os irmãos Grimm não inventaram os contos que levam seus nomes, mas construíram o aparato que permite dizer de onde cada um vem. Reunir variantes, declarar a origem e comparar versões como evidência — e não como ruído — é um método, e foi esse método que transformou um conjunto de histórias num objeto de estudo.\r\n\r\nO leitor que procura um conto para dormir vai encontrar aqui uma edição datada, reescrita ao longo de quarenta e cinco anos, com um aparato comparativo que nenhuma coleção de histórias tem. O leitor que procura entender como uma tradição oral se torna documento encontra algo mais raro: um registo honesto do ponto em que a história oral deixou de estar viva e passou a estar escrita.\r\n\r\nSão duas leituras diferentes do mesmo objeto. As duas são legítimas. A segunda é a que sustenta o resto deste acervo."
+    }
+  ]
+}

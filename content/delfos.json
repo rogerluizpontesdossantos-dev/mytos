@@ -1,0 +1,99 @@
+{
+  "id": "artigo-delfos",
+  "slug": "como-funcionava-o-oraculo-de-delfos",
+  "title": "Como funcionava o oráculo de Delfos?",
+  "question": "Um santuário onde reis e cidades iam decidir o que fazer — e o que se sabe sobre como lá se respondia.",
+  "excerpt": "Durante quase um milénio, Delfos foi o lugar onde a Grécia antiga ia perguntar. O que sabemos do rito vem de textos, de inscrições e de escavações. O que não sabemos — incluindo a explicação mais repetida sobre a Pítia — é tão importante de registar como o resto.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "Delfos",
+    "Apolo",
+    "Pítia",
+    "oráculos",
+    "religião grega",
+    "arqueologia"
+  ],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Século VIII a.C. ao século IV d.C.",
+  "location": "Delfos, Grécia continental",
+  "civilization": "Grécia antiga",
+  "culture": "Grega",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "prometeu-e-o-fogo",
+    "todas-as-religioes-vieram-de-antes",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [
+    {
+      "id": "delfos-kylix-kodros",
+      "position": "hero"
+    },
+    {
+      "id": "delfos-leutemann-1885",
+      "position": "after:conclusao"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pythia",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Pythia",
+      "note": "Descricao do santuario, do rito e do debate cientifico sobre as emanacoes. Cita o trabalho de campo de Fernand Courby e as leituras de John Broad e de Jan de Boer."
+    },
+    {
+      "title": "Oracle of Delphi",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Oracle_of_Delphi",
+      "note": "Ficha do oraculo que reune o rito, a Pítia, o omphalos e o debate sobre as emanacoes. Cita Courby (escavacao francesa), Broad, Holland (1933) e as analises de gases de de Boer e colaboradores."
+    },
+    {
+      "title": "The Oracle of Apollo",
+      "type": "book",
+      "author": "John M. Broad",
+      "note": "Estudo de referencia sobre Delfos. Sustenta a leitura da planta do adito, da descida de cinco degraus e da existencia de canais com agua corrida sob o tripe."
+    },
+    {
+      "title": "Oracle of Delphi, red-figure kylix, 440-430 BC (ficha do arquivo)",
+      "type": "primary",
+      "url": "https://commons.wikimedia.org/wiki/File:Oracle_of_Delphi,_red-figure_kylix,_440-430_BC,_Kodros_Painter,_Berlin_F_2538,_141666.jpg",
+      "note": "Ficha do kylix tacklesico usado como imagem principal do artigo. Mostra um rei de manto puxado sobre a cabeca diante da Pítia, sentada sobre o tripe, e datado de cerca de 440-430 a.C."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-rito",
+      "title": "O rito da consulta",
+      "level": "evidence",
+      "body": "O que os textos antigos descrevem é um procedimento com etapas fixas.\r\n\r\nO suplicante subia a Via Sacra até ao templo, fazia uma purificação e apresentava a sua questão. As fontes romanas tardias, que são as que conhecemos melhor, mencionam um sorteio: a ordem das perguntas era decidida por sorte, e havia um tempo limitado para cada uma.\r\n\r\nA Pítia — a sacerdotisa — era a figura central. Sentava-se sobre um tripé, no âdito, a câmara mais interna do templo. Ao seu lado, o ómphalos, uma pedra que os textos antigos tratam como o centro do mundo.\r\n\r\nVale notar o que isto não é. **Não há um sistema de escrita, não há um registo de consultas, e não há um arquivo de respostas.** Depois de respondida uma pergunta, o rito terminava.\r\n\r\nO que sobreviveu são inscrições votivas — textos de quem consultou o oráculo e de quem ficou satisfeito, entre eles os presentes que um rei da Lídia deixou ali, contados [aqui](/artigos/sardis-a-cidade-que-o-ouro-fez-crescer) — e três ou quatro relatos literários. Convém ter isto presente ao ler o resto do artigo: conhecemos Delfos pela parte que ficou escrita, e essa parte é sobretudo escrita por quem tinha motivo para elogiar."
+    },
+    {
+      "id": "arqueologia",
+      "title": "O que a escavação mostra",
+      "level": "evidence",
+      "body": "Há aqui um dado arqueológico que merece mais atenção do que costuma ter.\r\n\r\nA escavação francesa registada por Fernand Courby mostrou que o âdito **não ficava ao centro do templo**, como seria de esperar num edifício grego normal. Fica no lado sudoeste e quebra a simetria do conjunto.\r\n\r\nIsto é um detalhe de planta, e é um detalhe importante. Um edifício simétrico diz ao visitante onde ir. Um edifício em que a parte mais importante está encravada e deslocada diz outra coisa: diz que aquela câmara era um segredo, e que o caminho para lá era o próprio rito.\r\n\r\nA leitura de John Broad, a partir da escavação, é que tanto o suplicante como a Pítia desciam cinco degraus até uma divisão pequena, com tecto baixo. Não é a descrição de um palco. É a descrição de uma câmara onde a voz tem de se aproximar do ouvido.\r\n\r\nSob o lugar onde a Pítia se sentava havia uma pedra com um orifício quadrado, alargado para cima, exatamente por baixo das ranhuras triangulares do tripé. Em volta havia canais. E essas ranhuras estavam cobertas de travertino, o que prova que ali correu água durante muito tempo.\r\n\r\nIsto é evidência, não interpretação. Alguém pôs água ali, durante séculos, e ficou mineral. O que a água fez é que é matéria de debate."
+    },
+    {
+      "id": "vapores",
+      "title": "Os vapores: o que se mediu e o que não sustenta",
+      "level": "hypothesis",
+      "body": "A explicação mais repetida sobre a Pítia é que ela respirava emanações que a deixavam alterada. É uma boa hipótese, foi testada, e **o teste não a sustenta na forma forte em que é contada**.\r\n\r\nO argumento em favor tem uma base real. Fissuras na rocha, um canal de água, uma câmara baixa e confinada: são condições que podem acumular gás. Investigadores mediram gases no solo da região e encontraram metano e etano. Uma das pesquisadoras mais conhecidas da hipótese, Jan de Boer, chegou a falar de um \"profeta dos gases\".\r\n\r\nO problema é o detalhe. As análises também mediram etileno, e foi precisamente o etileno que apareceu como o candidato mais potente. Mas quando se mediu, a concentração estava abaixo do limiar de efeito. Além disso, a nascente que os pesquisadores usaram — a fonte de Kerna, junto à crista — tinha sido reencaminhada para abastecer a cidade, e a água estava parada num depósito.\r\n\r\nOu seja: **o que se mediu não era a concentração que existia dentro do âdito durante a consulta.**"
+    },
+    {
+      "id": "conclusao",
+      "title": "O que MYTOS sustenta",
+      "level": "opinion",
+      "body": "O que fica, depois de separar o que é facto do que é hipótese, é mais interessante do que a versão popular.\r\n\r\nÉ facto que Delfos foi uma instituição central durante quase um milénio, que o rito tinha etapas fixas, que a câmara mais importante estava deliberadamente escondida, e que havia água a correr por baixo dela durante séculos.\r\n\r\nÉ hipótese, e uma hipótese testada que não passou no teste, que essa água produzisse emanações.\r\n\r\nE é tradição, muito posterior e muito literária, a ideia da Pítia com o rosto coberto a falar em êxtase. A gravura que ilustra essa leitura é de 1885, e a tradição grega mais antiga descreve a sacerdotisa de outro modo. Essa imagem diz mais sobre o século dezanove do que sobre Delfos.\r\n\r\nIsto não retirou nada a Delfos. Retirou-lhe uma explicação fácil e deixou no lugar uma pergunta que continua aberta — e que, ao contrário da maioria das perguntas sobre a Antiguidade, tem um edifício inteiro para a responder."
+    },
+    {
+      "id": "a-pergunta",
+      "title": "A pergunta que este artigo responde",
+      "level": "opinion",
+      "body": "Durante quase um milénio, Delfos foi o lugar onde a Grécia ia perguntar. Não era um oráculo entre muitos: era o oráculo, e a forma como se consultava impunha-se a todo o resto do mundo grego.\r\n\r\nA pergunta que este artigo responde não é \"o que é que a Pítia dizia\". É mais difícil e mais útil: **como é que um lugar sem escrita produzia respostas que reis e cidades aceitavam seguir?**\r\n\r\nA resposta tem três partes, e as três vêm de fontes diferentes. Uma vem dos textos antigos, que descrevem o rito. Uma vem da arqueologia, que mostra o edifício. E uma vem da geologia, que alimenta uma explicação que continua em discussão. Vale separá-las logo, porque é a separação que impede de tratar as três como se fossem do mesmo tipo."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

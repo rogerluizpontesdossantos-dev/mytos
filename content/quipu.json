@@ -1,0 +1,114 @@
+{
+  "id": "artigo-quipu",
+  "slug": "como-os-incas-contavam-sem-escrever",
+  "title": "Como os incas contavam sem escrever?",
+  "question": "Um império inteiro, sem uma única letra — como se governava assim?",
+  "excerpt": "O quipu não era um ábaco nem um registro decorativo: era um sistema de informação em nós e cordas, capaz de administrar um território do tamanho da Europa. Ler um exemplar ainda é problema para os especialistas.",
+  "contentType": "artifact",
+  "categorySlug": "artefatos",
+  "tags": [
+    "inca",
+    "quipu",
+    "escrita",
+    "administração",
+    "ande"
+  ],
+  "publicationDate": "2026-10-02",
+  "editorial": true,
+  "historicalPeriod": "c. 1400–1533",
+  "location": "Cordilheira dos Andes, Peru e Bolívia",
+  "civilization": "Império inca",
+  "culture": "Quêchua",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-que-um-bestiario-fazia",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [
+    "livro-quipu-urton"
+  ],
+  "editorialImages": [
+    {
+      "id": "quipu-locke-prato",
+      "position": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Khipu — Wikipedia",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Khipu",
+      "note": "Panorama dos quipus que cita a literatura academica primaria: Ascher e Ascher sobre a estrutura do codigo, Hyland (2017) sobre a capacidade inscritiva, Niles sobre o contexto analitico e Nordenskiold (1925). Sustenta as datas, o sistema decimal e a descricao do debate em curso."
+    },
+    {
+      "title": "Urton, Gary — Inka History and Khipu",
+      "type": "book",
+      "author": "Gary Urton",
+      "publisher": "Cambridge University Press",
+      "note": "Estudo de referencia sobre o sistema dos quipus. Sustenta a leitura decimal e a organizacao em camadas. A URL permanece pendente: o dominio da Cambridge devolveu HTTP 429 durante a verificacao e nenhuma URL foi inventada.",
+      "date": "2003"
+    },
+    {
+      "title": "Brokaw, Galen — A History of the Khipu",
+      "type": "book",
+      "author": "Galen Brokaw",
+      "publisher": "Cambridge University Press",
+      "note": "Historia documental dos quipus, do uso pre-inca ao uso colonial. Referencia bibliografica confirmada; URL nao verificada.",
+      "date": "2010"
+    },
+    {
+      "title": "Hyland, Sabine — Writing with Twisted Cords",
+      "type": "academic",
+      "author": "Sabine Hyland",
+      "publisher": "Current Anthropology",
+      "date": "2017",
+      "url": "https://doi.org/10.1086/691682",
+      "note": "Artigo academico que defende que a capacidade do khipu vai alem da aritmetica. E a posicao oposta a de Urton, e o que torna o debate interessante: as duas partes concordam sobre os factos fisicos."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-e",
+      "title": "O que é um quipu",
+      "level": "evidence",
+      "body": "Um quipu (khipu em quêchua) é um conjunto de cordões de fibra vegetal, normalmente pendurados de um cordão principal. Cada cordão pendente pode ter outros, e assim por diante: é uma estrutura em árvore, com ramos que se fecham em direcções.\r\n\r\nVale descrevê-lo com cuidado, porque a imagem popular — cordas com nós — não transmite o que importa. O que importa é que um quipu não é um registo num bloco. É um registo em camadas: cordões principais, cordões secundários, cordões que se ligam a outros noutro ponto.\r\n\r\nAs fibras eram de algodão ou de pelo de alpaca ou de lhama. As cores não eram decorativas: eram parte da informação, como a cor de um código de barras. Os nós vinham em tipos distintos — longo, simples, com voltas — e a posição de um cordão na sequência também contava.\r\n\r\nCada uma destas decisões é um acto de design. Um registo que guarda números tem de decidir muitas coisas que os livros impressos não precisam de pensar: como se separa uma entrada da seguinte, como se marca uma quantidade, o que acontece quando um valor muda. Os incas tiveram de responder a tudo isso usando corda."
+    },
+    {
+      "id": "dezimal",
+      "title": "Um sistema posicional decimal",
+      "level": "evidence",
+      "body": "Cordões sem nó valem zero, e nós valem potências de dez: o nó simples vale um, o nó longo com uma volta vale dez, com duas vale cem. Dispostos em colunas de posição — unidades, dezenas, centenas — os quipus formam um sistema posicional decimal. É esse cálculo, e não a simples contagem de cordões, que explica como o império administrou tribute em escala monumental."
+    },
+    {
+      "id": "imperio",
+      "title": "Administrar um império sem papel",
+      "level": "interpretation",
+      "body": "O império inca tinha uma rede de estradas, uma estrutura administrativa centralizada e a obrigação de pagar tributo. Os quipus registravam principalmente o censo populacional, o armazenamento de mantimentos e a própria conta do tributo.\r\n\r\nGuardadores especializados, os quipucamayocs, recebiam os registos nos centros administrativos e repartiam ordens. Isto não era um arquivo: era o mecanismo de um Estado que tinha de saber, a qualquer momento, quanto arroz tinha guardado, quantas pessoas tinha num vale e o que cada comunidade devia.\r\n\r\nVale notar o que a ausência de escrita não significa aqui. Não significa ausência de memória administrativa. Significa que a memória administrativa era transportada por um meio que não escreve letras — e que por isso precisa de ser lido por quem conhece o código, e não por quem sabe ler."
+    },
+    {
+      "id": "debate",
+      "title": "Só números, ou mais do que números?",
+      "level": "hypothesis",
+      "body": "Há exemplares com camadas de cordões sobre cordões de cor diferente, exibindo sinais de remoção parcial. Para alguns pesquisadores isso indica que os incas usavam os quipus também como listas — registos de pessoas, de tributos, de algo que não era apenas quantidade.\r\n\r\nE é aqui que está o debate mais interessante, e que divide a comunidade. Uma posição, firmada por Gary Urton, sustenta que o sistema é decimal e que praticamente tudo o que se consegue ler é número.\r\n\r\nA posição contrária foi defendida por Sabine Hyland, que afirmou que o sistema tem capacidade para registar mais do que aritmética. No seu trabalho, a cor e o arranjo dos cordões codificam categorias e relações — do mesmo modo que uma lista de nomes codifica identidades.\r\n\r\nO que torna este debate mais interessante do que simples é que os dois lados concordam sobre os factos físicos. Concordam sobre o número de cordões, sobre a posição dos nós, sobre a ordem decimal. Discordam sobre o que essa estrutura significa."
+    },
+    {
+      "id": "limite",
+      "title": "O que ainda não sabemos",
+      "level": "speculation",
+      "body": "Cerca de mil e seiscentos quipus foram encontrados até hoje. Não há nenhum decifrado de forma completa e irrefutável.\r\n\r\nLer um exemplar exige reconstruir do avesso: desfazer o nó que foi apertado para guardar o número. É um trabalho de que poucos especialistas são capazes, e é por isso que a afirmação \"sabemos ler quipus\" seria ir além do que a evidência sustenta."
+    },
+    {
+      "id": "projecto",
+      "title": "O MIT Khipu Database Project",
+      "level": "evidence",
+      "body": "Existe um projecto académico que cataloga em base de dados os exemplares conhecidos de quipu, e consultá-lo muda a forma de pensar sobre este acervo.\r\n\r\nEnquanto cada quipu era estudado isoladamente, a pergunta \"isto é número ou é texto?\" parecia não ter resposta. Uma vez catalogados muitos exemplares lado a lado, com as suas posições de cordões e as suas cores, surgem padrões que antes não se percebiam.\r\n\r\nÉ a mudança de costumes habitual em arqueologia: passar do exemplar para o conjunto. O que não se via num único quipu vê-se quando se comparam centenas, e é por isso que o debate avançou mais nas últimas décadas do que em todo o século anterior."
+    },
+    {
+      "id": "conclusao",
+      "title": "Por que isso importa",
+      "level": "opinion",
+      "body": "O quipu é um lembrete de que a escrita não é a única tecnologia da informação, e de que uma pode ser mais durável que a outra. Quando os espanhóis entraram no Cusco por volta de 1533, destruíram as contas que não conseguiam ler. A civilização continua em grande parte opaca não por falta de dado, mas porque ninguém sabe decifrar a estrutura que sobrou.\r\n\r\nVale ligar esta história a outra, que está noutro artigo deste acervo: [as cerâmicas Moche](/artigos/o-que-as-ceramicas-moche-revelam) são o caso inverso. Lá, a ausência de escrita não ocultou o que a cerâmica dizia; aqui, a ausência de escrita tornou ilegível aquilo que a corda guardava. Duas soluções para o mesmo problema — como um império guarda a memória — e dois resultados opostos."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

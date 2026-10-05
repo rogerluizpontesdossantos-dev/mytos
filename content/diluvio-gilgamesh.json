@@ -1,0 +1,124 @@
+{
+  "id": "artigo-diluvio-gilgamesh",
+  "slug": "o-diluvio-de-gilgamesh",
+  "title": "O Dilúvio de Gilgamesh: o que a tabuleta realmente diz",
+  "question": "Uma tabuleta de argila preserva um barco com medidas, seis dias de chuva e três aves. Quanto disso é testemunho e quanto é construção literária?",
+  "excerpt": "A tabuleta XI da Epopeia de Gilgamesh descreve a construção de um barco com dimensões calculadas, uma cheia de seis dias e três aves enviadas à procura de terra. Este artigo parte do manuscrito conservado no British Museum e separa o que a fonte afirma do que dela se conclui por interpretação.",
+  "contentType": "investigation",
+  "categorySlug": "civilizacoes",
+  "tags": [
+    "Dilúvio",
+    "Gilgamesh",
+    "Mesopotâmia",
+    "Textos antigos"
+  ],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Terceiro e segundo milénios a.C.",
+  "location": "Mesopotâmia; manuscrito conservado em Londres",
+  "civilization": "Babilónica",
+  "culture": "Mesopotâmica",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "como-funcionava-o-julgamento-dos-mortos"
+  ],
+  "relatedBooks": [
+    "livro-mitologia-grega"
+  ],
+  "editorialImages": [
+    {
+      "id": "diluvio-tabuleta-gilgamesh",
+      "position": "hero"
+    },
+    {
+      "id": "tabuleta-atrahasis",
+      "position": "after:atrahasis"
+    }
+  ],
+  "sources": [
+    {
+      "title": "A Tabuleta do Dilúvio, tradução de E. A. Speiser",
+      "type": "primary",
+      "author": "E. A. Speiser",
+      "publisher": "Ancient Near Eastern Texts, Princeton University Press, 1950",
+      "url": "https://pages.uoregon.edu/sshoemak/102/texts/gilgamesh.htm",
+      "note": "Texto integral da tabuleta XI."
+    },
+    {
+      "title": "Tabuleta do Dilúvio, registo K.3375",
+      "type": "museum",
+      "publisher": "British Museum",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg",
+      "note": "Objeto em argila neo-assíria do século VII a.C."
+    },
+    {
+      "title": "The Evolution of the Gilgamesh Epic",
+      "type": "book",
+      "author": "Jeffrey H. Tigay",
+      "publisher": "University of Pennsylvania Press, 1982",
+      "note": "Estudo da formação do texto ao longo do tempo."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-tabuleta",
+      "title": "A tabuleta que preservou a história",
+      "level": "evidence",
+      "body": "A história de que falamos está inscrita num objeto que ainda existe. A ficha do British Museum identifica-o pela referência K.3375 e descreve uma tabuleta de argila neo-assíria, com cerca de catorze centímetros e meio de comprimento, procedente da biblioteca do rei Asurbanipal, em Nineveh, no século VII a.C. O objeto prova que o texto foi copiado nessa altura. Não prova que o episódio narrado tenha sucedido."
+    },
+    {
+      "id": "utnapishtim",
+      "title": "Utnapishtim recebe o aviso",
+      "level": "evidence",
+      "body": "Gilgamesh procura a imortalidade e, no caminho, ouve a história de um homem que sobreviveu ao dilúvio. Chama-se Utnapishtim. O deus Ea manda chamá-lo através de uma parede de barro e dá-lhe ordens muito concretas. A fonte escreve: Tear down this house, build a ship. O verbo traduzido é explícito: derruba a casa. Não é uma figura de estilo, mas o arranque de um trabalho pesado de construção."
+    },
+    {
+      "id": "o-barco",
+      "title": "O barco não é apenas uma arca",
+      "level": "evidence",
+      "body": "A parte mais surpreendente do texto é a precisão. A fonte manda dar ao barco forma quadrada, com o comprimento igual à largura. Depois descreve a obra como quem relata um registo de obra: a estrutura montada ao quinto dia, o pavimento de um acre, paredes de dez dúzias de codos, seis tábuas no convés, e a quantidade de piche e de alcatrão gasta no vedado. São números de oficina, não de mito. Ainda assim, nada disto indica um barco que tenha existido."
+    },
+    {
+      "id": "a-tempestade",
+      "title": "Seis dias e seis noites",
+      "level": "evidence",
+      "body": "A fonte mede o tempo com uma exatidão que não é a de um relato oral. Depois de um dia de vento, quando já não se distingue ninguém do seu vizinho, os deuses fogem para o céu. A duração é literal: seis dias e seis noites de vento, findando no sétimo dia. Nem sete dias, nem um período vago."
+    },
+    {
+      "id": "as-aves",
+      "title": "A pomba, a andorinha e o corvo",
+      "level": "evidence",
+      "body": "Quando a água baixa, Utnapishtim envia aves. A primeira é uma pomba, que regressa sem ter encontrado terra. A segunda é uma andorinha, que regressa pelo mesmo motivo. A terceira é um corvo, que não volta, porque já pousou em chão firme. É a diferença entre as duas que voltam e a que fica que dá sentido à sequência: só o corvo traz a notícia de que a terra reapareceu. A fonte descreve o momento em que o sobrevivente abre a escotilha e a luz lhe cai no rosto."
+    },
+    {
+      "id": "atrahasis",
+      "title": "O que existe antes de Gilgamesh",
+      "level": "evidence",
+      "body": "O relato não começa com Gilgamesh, como mostra [a comparação com o relato bíblico](/artigos/gilgamesh-e-noe). Antes dele, a Mesopotâmia já contava a história do dilúvio. A versão mais antiga que se conserva por extenso é a epopeia de Atrahasis, escrita em acádico e datada do século XVIII a.C., com formas anteriores ainda do período de Ur III. O dilúvio é o desfecho de uma criação: os deuses superiores, insatisfeitos com o trabalho dos homens, decidem eliminá-los."
+    },
+    {
+      "id": "a-relacao",
+      "title": "Gilgamesh não é a primeira versão",
+      "level": "interpretation",
+      "body": "Atrahasis e a tabuleta XI não contam a mesma história. Em Atrahasis, o deus que avisa o homem é Ea, que age por iniciativa própria e em desobediência aos deuses superiores. Em Gilgamesh, o mesmo deus repete uma decisão já tomada e apresenta as aves como um recurso, e não como um plano. A tabuleta XI funciona ainda como explicação dada a Gilgamesh, com um efeito dramático que Atrahasis não tem. São versões do mesmo tema em contextos diferentes, o que não é o mesmo que serem cópias uma da outra."
+    },
+    {
+      "id": "a-tradicao-biblica",
+      "title": "E a tradição bíblica?",
+      "level": "interpretation",
+      "body": "A narrativa de Génesis descreve um dilúvio, uma embarcação, aves enviadas e um descanso após as águas. A semelhança de estrutura é real e não é casual. Ao mesmo tempo, as diferenças são profundas: em Génesis o motivo do dilúvio é a maldade da humanidade, a embarcação é de madeira e as dimensões não são dadas, e o episódio termina com uma aliança explícita. A tradição israelita vive em contacto cultural permanente com a Mesopotâmia, o que torna plausível que conhecesse estes relatos. Isso é diferente de dizer que Génesis copiou um texto, e diferente ainda de dizer que Gilgamesh prova ou desmente Génesis."
+    },
+    {
+      "id": "o-que-sabemos",
+      "title": "O que a tabuleta realmente prova",
+      "level": "opinion",
+      "body": "Convém separar quatro coisas. A evidência é o que está no objeto: uma cópia do século VII a.C. de um texto que descreve um barco, uma cheia de seis dias e três aves. A tradição é o que a narrativa conta: um mundo punido pelos deuses e um homem que sobrevive por prudência. A interpretação é o que os estudiosos concluem: que estes relatos circulavam muito antes e que Gilgamesh reescreve uma história mais antiga. A incerteza é o que fica de fora: nada disto data um acontecimento real, e nada disto prova que a água subiu um metro em algum lugar."
+    },
+    {
+      "id": "o-que-permanece",
+      "title": "O que permanece sem resposta",
+      "level": "opinion",
+      "body": "Fica por explicar de onde veio a primeira ideia. A tabuleta mostra que a história existia e que era detalhada; não mostra onde nasceu. Os estudiosos discutem se houve um evento geológico real por trás, se a inundação do Persico abriu o episódio, ou se a tradição se formou apenas por acumulação. Nenhuma dessas hipóteses está demonstrada. O que não sofre dúvida é o valor do documento: permite-nos ler um trecho antigo e completo sobre o que significa sobreviver a uma catástrofe."
+    }
+  ]
+}

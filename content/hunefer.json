@@ -1,0 +1,127 @@
+{
+  "id": "artigo-hunefer",
+  "slug": "como-funcionava-o-julgamento-dos-mortos",
+  "title": "Como funcionava o julgamento dos mortos no Egito?",
+  "question": "O que um egípcio tinha de provar para entrar no além?",
+  "excerpt": "O Livro dos Mortos de Hunefer é um dos documentos mais bem preservados do Egito antigo. Nele, o coração do morto é pesado contra uma pena. O que está escrito no papiro é diferente do que a versão popular sugere — e vale separar os dois.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "Egito",
+    "Livro dos Mortos",
+    "Osíris",
+    "Maat",
+    "Hunefer"
+  ],
+  "publicationDate": "2026-10-07",
+  "editorial": true,
+  "historicalPeriod": "c. 1275 a.C., Reino Novo",
+  "location": "Egito; hoje no British Museum, Londres",
+  "civilization": "Egito do Novo Reino",
+  "culture": "Egípcia",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "mortos-e-mundos-paralelos",
+    "prometeu-e-o-fogo"
+  ],
+  "relatedBooks": [
+    "livro-egito-budge"
+  ],
+  "editorialImages": [
+    {
+      "id": "hunefer-folha-julgamento",
+      "position": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Book of the Dead of Hunefer, sheet 3 (EA9901)",
+      "type": "museum",
+      "publisher": "British Museum",
+      "url": "https://commons.wikimedia.org/wiki/File:Book_of_the_Dead_of_Hunefer_sheet_3.jpg",
+      "note": "Ficha do arquivo no Wikimedia Commons com a referencia do British Museum (EA9901), as dimensoes do papiro e a identificacao da folha do julgamento. Licenca: dominio publico."
+    },
+    {
+      "title": "The Book of the Dead (Budge, tradução do papiro de Ani)",
+      "type": "primary",
+      "author": "E. A. Wallis Budge",
+      "note": "Tradução do texto do Livro dos Mortos com as fórmulas do julgamento."
+    },
+    {
+      "title": "Egypt — The Metropolitan Museum of Art",
+      "type": "museum",
+      "publisher": "Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search?q=ancient%20egypt",
+      "note": "Panorama institucional da civilizacao egipcia e da sua religiao, usado como contexto geral."
+    },
+    {
+      "title": "Hunefer",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Hunefer",
+      "note": "Identifica os cargos que Hunefer exercia e descreve a sequencia das tres cenas: Anubis conduz o morto, Thoth regista o resultado e Horus apresenta o morto diante de Osiris."
+    },
+    {
+      "title": "Ancient Egyptian afterlife beliefs",
+      "type": "academic",
+      "url": "https://en.wikipedia.org/wiki/Weighing_of_the_heart",
+      "note": "Sintese da pesagem do coracao que referencia as edicoes primarias de Budge (1901) e de Coogan (2013). Sustenta a descricao do papel de cada divindade e o criterio do equilibrio."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-documento",
+      "title": "O que é o Livro dos Mortos",
+      "level": "evidence",
+      "body": "O que chamamos de Livro dos Mortos não é um livro único, mas um conjunto de papiros escritos para acompanhar um morto específico, com instruções e magias para a viagem ao além — o conjunto de textos funerários mais desenvolvido do Egito Antigo, e um dos casos mais documentados de que dispomos quando se pretende comparar [o que cada cultura faz com a morte](/artigos/mortos-e-mundos-paralelos). Cada pessoa recebia um exemplar próprio: comprava o papiro já escrito ao escriba e ainda assim acrescentava o seu nome e os seus dados. Por isso cada exemplar é diferente."
+    },
+    {
+      "id": "hunefer",
+      "title": "Quem era Hunefer",
+      "level": "evidence",
+      "body": "Hunefer foi um escriba e alto funcionário do tempo de Seti I, por volta de 1275 a.C. Tinha os títulos de escriba das ofertas divinas, chefe do gado real e administrador do faraó. Seu papiro, preservado no British Museum com a referência EA9901, mede cerca de cinco metros e meio de comprimento e é um dos exemplares mais completos que sobreviveram. É um documento real de uma pessoa real, e não um mito genérico."
+    },
+    {
+      "id": "a-cena",
+      "title": "A cena do julgamento",
+      "level": "evidence",
+      "body": "A folha reproduz uma sequência: Anúbis conduz o morto até a balança, onde o coração é comparado com a pena de Maat. Thoth, o escriba dos deuses, registra o resultado. Ao lado, uma criatura aguarda os que falham. Do outro lado, um grupo de divindades observa, e Osíris, de quem o julgamento depende, preside num trono.\r\n\r\nVale nomear as figuras, porque cada uma ocupa uma função distinta e a cena perde-se quando todas são chamadas \"deuses\".\r\n\r\n**Anúbis**, com cabeça de chacal, conduz o morto até à balança. É o guia do rito, e é ele quem a opera. Não julga: pesa.\r\n\r\n**Thoth**, com cabeça de ibis, é o escriba dos deuses. Regista o resultado da pesagem. Também não julga: escreve. É a figura que transforma um acto físico num registo oficial.\r\n\r\n**Ammit** é a criatura que aguarda. O papiro mostra-a como uma hiena, um leão e um hipopótamo ao mesmo tempo. Espera, não age: só executa se a pesagem falhar. É a criatura que sustenta a cena sem ocupar o centro dela — o mesmo papel que o guardião cumpre em muitas outras tradições, e que [o artigo sobre criaturas](/artigos/criaturas-que-o-mundo-compartilha) compara entre culturas. O nome significa \"devoradora de mortos\".\r\n\r\n**Osíris** preside. Sentado num trono, com a coroa do Alto e do Baixo Egito, é a autoridade de quem o julgamento decide. A cena termina com o morto diante dele.\r\n\r\nA distinção importa: há um operador, uma testemunha, um executor e um juiz. O que a versão popular chama de \"tribunal\" tem, no papiro, uma estrutura bem precisa — e bem diferente de um tribunal humano."
+    },
+    {
+      "id": "maat",
+      "title": "O que está sendo pesado",
+      "level": "interpretation",
+      "body": "Maat era mais do que uma deusa: era a ideia de ordem, equilíbrio e verdade que sustentava o cosmos. A pena contra a qual o coração é pesado representa esse ideal. A cena é moral em sentido literal: o julgamento não verifica o que o morto tinha, mas o que o coração dele pesava.\r\n\r\nVale desenvolver o que está em jogo quando se diz \"o coração\". Para os egípcios, o coração não era apenas o órgão que bate. Era o lugar onde viviam as intenções, os desejos e as decisões. Um corpo mumificado não tem coração, e o que substitui o coração é uma peça de pedra — precisamente para que o coração, que é o que pesa, não se perca.\r\n\r\nIsto explica por que o julgamento funciona como funciona. Se a prova fosse o comportamento, bastaria medir os actos. Mas o que se pesa não é o registo do que se fez: é aquilo de onde o fazer brota. É por isso que a balança pesa o interior e não a vida.\r\n\r\nE explica também porque a pena funciona. Ma'at não é uma medida fixa nem uma lei escrita: é o estado do mundo quando as coisas estão como devem estar. A pena é esse estado convertido em peso."
+    },
+    {
+      "id": "coracao",
+      "title": "O que há dentro do coração",
+      "level": "evidence",
+      "body": "Para que o coração permaneça equilibrado, o morto diz espontaneamente uma confissão negativa: uma lista de atos que ele não praticou. É uma confissão formal, feita segundo um modelo fixo, e não um arrependimento pessoal.\r\n\r\nA confissão tem uma forma notavelmente estável ao longo de mil anos de textos egípcios. O morto declara, uma a uma, coisas que não fez: não matou, não roubou, não blasfemou, não mentiu, não tirou a comida das oferendas aos deuses. Os estudiosos designam este conjunto pelo nome de \"confissões negativas\".\r\n\r\nE é aqui que a leitura moderna costuma escorregar. Dizer que \"ele confessou\" sugere um acto moral pessoal. O que o texto documenta é um acto ritual: o morto recita uma fórmula que tem por função colocar o coração em equilíbrio. A diferença parece pequena e não é — uma é biografia, a outra é liturgia.\r\n\r\nO documento não oferece nenhum indício sobre o que essas pessoas pensavam. Um escriba que copiava o papiro do patrão não precisava de acreditar na lista para a copiar. Isso não torna o ritual falso: torna-o ritual, e não confissão."
+    },
+    {
+      "id": "depois",
+      "title": "O que vem depois",
+      "level": "interpretation",
+      "body": "Se o coração for leve demais, a criatura que aguarda ao lado o destrói. Se for aprovado, o morto é apresentado diante de Osíris. Viver importava justamente porque era essa prova que esperava do outro lado.\r\n\r\nVale ser preciso quanto ao critério, porque a versão popular diz \"pesado demais\" e o texto é mais subtil. O que os textos egípcios descrevem não é apenas que o coração possa ser pesado a mais. É que falte o equilíbrio.\r\n\r\nE depois do julgamento há o que os egípcios chamam de \"seguir Osíris\": a vida no campo de juncos, onde o morto deixa de trabalhar e de passar fome. A recompensa não é um prémio. É a continuação da condição humana, num sítio melhor mas não essencialmente distinto do que ela deixou."
+    },
+    {
+      "id": "o-que-e",
+      "title": "Julgamento, rito ou tribunal?",
+      "level": "interpretation",
+      "body": "O que o papiro descreve é um rito, não um tribunal.\r\n\r\nIsso não torna a cena menos significativa. Um rito que obriga cada egípcio a responder, diante do próprio coração, pelo modo como viveu é uma forma de tornar quotidiana a responsabilidade. Mas é preciso não lhe pedir o que o texto não diz: não há apresentação de provas, não há defesa, não há recurso. O morto não é ouvido. A balança pronuncia o resultado.\r\n\r\nE há uma assimetria que importa. O Livro dos Mortos não é um código moral actualizado. É um texto de magia e de viagem, e o objectivo declarado dele é levar o morto a um lugar. O julgamento é um obstáculo, não o ponto final.\r\n\r\nO morto não quer ser justo para entrar no além. Quer que o coração pese o certo para que a viagem continue. É esta a diferença entre o que o papiro mostra e o que a cultura popular fez dele."
+    },
+    {
+      "id": "documento",
+      "title": "O documento e a versão popular",
+      "level": "opinion",
+      "body": "Vale separar o que se vê no papiro do que a versão popular acrescenta. O documento mostra uma sequência clara: a balança, o registro, a apresentação diante de Osíris. A imagem de um tribunal sobrenatural com provas separadas é, em boa parte, elaboração moderna. Este artigo descreve a cena como ela está escrita."
+    },
+    {
+      "id": "conclusao",
+      "title": "O que o julgamento ensina",
+      "level": "opinion",
+      "body": "O julgamento dos mortos não é sobre medo, mas sobre responsabilidade. O universo exige que, ao morrer, a pessoa prove como viveu — e o procedimento para isso é a própria vida. O Livro dos Mortos transforma a moral em processo: o morto só existe bem depois de aliviar o próprio peso."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "artigo-sao-dionisio-cefaloforo",
+  "slug": "sao-dionisio-o-santo-sem-cabeca",
+  "title": "São Dionísio e o santo que caminhava com a própria cabeça",
+  "question": "O que a documentação diz de um bispo decapitado em Paris — e quando é que passou a carregar a própria cabeça?",
+  "excerpt": "Dionísio é lembrado como o bispo que leva a própria cabeça nas mãos. Mas o martírio pertence a documentos antigos; a caminhada com a cabeça pertence a uma fase muito posterior da tradição. Este artigo separa os dois momentos e pergunta o que a iconografia, as relíquias e as disputas por restos sagrados acrescentaram a um relato de origem incerta.",
+  "contentType": "investigation",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "Hagiografia",
+    "Idade Média",
+    "Relíquias",
+    "Paris",
+    "Iconografia"
+  ],
+  "publicationDate": "2026-10-04",
+  "editorial": true,
+  "historicalPeriod": "Séculos III a XVII",
+  "location": "Paris e a França medieval",
+  "civilization": "Gaulo-romana e medieval",
+  "culture": "Franca",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-que-um-bestiario-fazia",
+    "como-funcionava-o-julgamento-dos-mortos",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [
+    {
+      "id": "dionisio-santo-decapitado",
+      "position": "after:quando-a-cabeca"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Denis of Paris",
+      "type": "specialized",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Denis_of_Paris",
+      "note": "Hagiografia, martírio, veneração, transferência das relíquias por Suger e iconografia."
+    },
+    {
+      "title": "Cephalophore",
+      "type": "specialized",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cephalophore",
+      "note": "Origem do termo (Marcel Hébert, 1914), contagem de Émile Nourry, exemplos de cefaloforia e hipótese sobre furta sacra."
+    },
+    {
+      "title": "Saint Dionysius Beheaded",
+      "type": "museum",
+      "publisher": "Museo de Arte Colonial, Bogotá",
+      "url": "https://commons.wikimedia.org/wiki/File:Saint_Dionysius_Beheaded_-_c._17th-century.jpg",
+      "note": "Pintura a óleo, século XVII, 76 × 45 cm, autor não identificado; obra em domínio público."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-pergunta",
+      "title": "Um bispo decapitado que continua a andar",
+      "level": "evidence",
+      "body": "Se pedirmos a alguém que desenhe São Dionísio, é provável que desenhe um bispo sem cabeça a segurar a própria cabeça nas mãos. Essa cena está tão associada ao santo que raramente paramos para perguntar se ela pertence ao relato original. Mas a decapitação e a caminhada não têm a mesma idade nas fontes. O martírio é antigo e está atestado por textos da Igreja primitiva. A caminhada com a cabeça é um acrescento tardio, uma leitura que se consolidou na Europa medieval e que a pintura do século XVII já mostra como se fosse inevitável. Separar essas duas camadas não é ceticismo gratuito: é a única forma de perceber o que se sabia e o que foi acrescentado depois."
+    },
+    {
+      "id": "fontes-antigas",
+      "title": "Quem foi Dionísio nas fontes mais antigas",
+      "level": "evidence",
+      "body": "A hagiografia descreve Dionísio como bispo de Paris, hoje Lutetia, no século III, e nesse ponto as fontes não deixam dúvida sobre a cidade. Ao lado dele aparecem dois companheiros, Rústico e Eleutério. As fontes narram que a pregação dos três foi tão eficaz em converter pessoas que os sacerdotes paganos ficaram alarmados com a perda de seguidores e, por instância deles, o governador romano mandou arrestar os missionários. É este o núcleo do relato, e é um núcleo sobre conversão, não sobre iconografia. Nada nesta parte menciona a cabeça."
+    },
+    {
+      "id": "martirio",
+      "title": "O martírio e a decapitação",
+      "level": "evidence",
+      "body": "Depois de uma prisão prolongada, Dionísio e dois clérigos seus foram executados por decapitação no ponto mais alto de Paris, o monte que hoje se chama Montmartre. O nome atual do local é frequentemente explicado a partir do martírio, como se fosse derivado do latim Mons Martyrum, o monte dos mártires, embora a etimologia seja discutida. Quanto ao local, a tradição é antiga e coerente. Quanto ao modo da execução, o relato é constante. Quanto ao que acontece imediatamente depois, é que a história começa a crescer."
+    },
+    {
+      "id": "veneracao",
+      "title": "O que aconteceu com os corpos",
+      "level": "evidence",
+      "body": "A veneração começou pouco depois da morte do santo. Os corpos dos três mártires foram sepultados no local do martírio, onde se começou a construir a basílica que receberia o nome do bispo. O detalhe é importante: a história deixa de ser a de um morto e passa a ser a de um lugar. Segundo a tradição, a construção foi iniciada por Santa Genoveva, auxiliada pelos habitantes de Paris."
+    },
+    {
+      "id": "quando-a-cabeca",
+      "title": "Quando é que ele passou a carregar a cabeça?",
+      "level": "interpretation",
+      "body": "O martírio está nas fontes antigas. A caminhada com a cabeça, não. Nas representações mais antigas o bispo aparece inteiro. A cena em que caminha decapitado, sustentando a própria cabeça, é um desdobramento posterior, ligado à lógica do milagre: se o corpo foi separado da cabeça, a tradição procura unir o que foi separado."
+    },
+    {
+      "id": "cefaloforo",
+      "title": "O que é um santo cefalóforo",
+      "level": "tradition",
+      "body": "Cefalóforo é o termo técnico para quem transporta a própria cabeça. O detalhe é raro na iconografia cristã e tanto mais notável por isso. Comparem-se as duas cenas que o acervo documenta com detalhe: [o julgamento egípcio, onde o coração é pesado e registado](/artigos/como-funcionava-o-julgamento-dos-mortos), e [o bestiário, onde cada criatura tem uma lição moral](/artigos/o-que-um-bestiario-fazia). Dionísio deu o nome à categoria. A cena não é uma metáfora de modéstia nem uma brincadeira: é uma afirmação sobre o milagre, sobre a ideia de que a santidade sobrevive à destruição do corpo."
+    },
+    {
+      "id": "reliquias",
+      "title": "Relíquias e disputa por restos sagrados",
+      "level": "tradition",
+      "body": "Um mártiro decapitado levanta um problema prático: o corpo fica dividido em duas partes, e as duas importam. Na tradição católica medieval os restos de um santo não eram um detalhe, mas a razão de ser de basílicas e de peregrinações. Isso significa que o que interessa é o destino físico dos restos de Dionísio."
+    },
+    {
+      "id": "a-cabeca-disputa",
+      "title": "A disputa em torno da cabeça",
+      "level": "evidence",
+      "body": "O abade Suger removeu as relíquias de Dionísio, Rústico e Eleutério da cripta e transferiu-as para baixo do altar-mor da basílica de Saint-Denis, que reconstruiu entre 1140 e 1144. É um gesto documental e fica longe da iconografia do cefalóforo: aqui uma decisão institucional organiza o culto em torno de restos físicos. A cabeça, justamente a parte do corpo que a tradição depois tornaria icónica, não tem papel neste relato."
+    },
+    {
+      "id": "iconografia",
+      "title": "O problema do artista",
+      "level": "interpretation",
+      "body": "Representar Dionísio decapitado levantava um desafio concreto a quem pintava. O halo tinha de ir algures: uns colocam o halo onde a cabeça deveria estar, outros fazem o santo carregar o halo juntamente com a cabeça. Mais difícil do que o halo é a questão de quanto da cabeça mostrar. A cena resolve-se com um objeto que o espectador reconhece de imediato. É uma imagem bem feita a serviço de uma crença, não um relato."
+    },
+    {
+      "id": "outros-cefaloforos",
+      "title": "Não era um caso isolado",
+      "level": "evidence",
+      "body": "Dionísio é o mais conhecido, mas está longe de ser único. O folclorista Émile Nourry contou 134 exemplos de cefaloforia apenas na literatura hagiográfica francesa. A cena tem variantes. Nicácio, de Reims, foi decapitado enquanto lia o salmo 119 e a sua cabeça caída no chão continuou o salmo. Em Justo, de Beauvais, o pai e o irmão encontraram o cadáver sentado com a cabeça no colo. Em Afrodísio, de Alexandria, o santo apanhou a própria cabeça e levou-a até a capela que acabara de consagrar."
+    },
+    {
+      "id": "furta-sacra",
+      "title": "Uma hipótese sobre o roubo de relíquias",
+      "level": "hypothesis",
+      "body": "Há uma interpretação académica em circulação. Como os restos de santos eram roubados com frequência na Europa medieval, histórias em que o santo indica com clareza o próprio local de sepultamento podem ter sido criadas para desencorajar esses furtos. Isto é uma hipótese, não um facto documentado. E explica algumas das histórias, não todas: a caminhada de sete milhas de Montmartre até ao sepultamento encaixa bem. O mesmo argumento não explica, por si só, uma cabeça que fala."
+    },
+    {
+      "id": "nomes-dos-companheiros",
+      "title": "O que sabemos e o que não sabemos",
+      "level": "evidence",
+      "body": "Convém dizer o que a documentação permite afirmar. Podemos afirmar que a tradição fixou cedo um bispo de Paris, morto por decapitação, acompanhado por dois outros. Podemos afirmar que o culto foi imediato. Não podemos afirmar que os nomes desses dois companheiros sejam históricos: a tradição deu-lhes os nomes Rústico e Eleutério e atribuiu-lhes cargos que parecem ser uma construção posterior."
+    },
+    {
+      "id": "tradicao-vs-historia",
+      "title": "Tradição hagiográfica e história",
+      "level": "interpretation",
+      "body": "O que é tradição hagiográfica e o que é história? A tradição hagiográfica é um género com regras próprias: pretende edificar o leitor, exaltar a virtude do santo e muitas vezes corrigir o mundo para o tornar coerente. A história pergunta outra coisa: o que é possível demonstrar. A caminhada com a cabeça pertence ao primeiro registo. O martírio pode pertencer ao segundo, com reservas sobre nomes e datas. Misturar os dois registos é o erro que transforma um mártir do século III num super-herói medieval."
+    },
+    {
+      "id": "porque-sobreviveram",
+      "title": "Por que sobreviveram",
+      "level": "interpretation",
+      "body": "Por que histórias deste tipo sobreviveram? Porque resolvem uma necessidade prática e emocional ao mesmo tempo. Respondem ao medo do corpo destruído, dão a um mártir um papel que nenhum outro tinha e oferecem ao viajante um destino."
+    },
+    {
+      "id": "pergunta-final",
+      "title": "A pergunta que fica",
+      "level": "opinion",
+      "body": "Fica a pergunta que a tradição não resolve: se houve mesmo um bispo de Paris martirizado em Montmartre, e de que forma os seus restos chegou até à basílica de Saint-Denis. A tradição responde com uma caminhada. A arqueologia ainda não respondeu."
+    }
+  ]
+}

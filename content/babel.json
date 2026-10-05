@@ -1,0 +1,121 @@
+{
+  "id": "artigo-babel",
+  "slug": "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz",
+  "title": "A Torre de Babel: o que o texto diz e o que a arqueologia não diz",
+  "question": "Existe algum edifício em Babilónia que corresponda à Torre de Babel? A resposta honesta obriga a separar três coisas que a leitura popular junta.",
+  "excerpt": "Génesis 11 é um mito de origem sobre as línguas. Etemenanki é um zigurate descrito por fontes antigas que hoje não existe. Ligar os dois é uma hipótese académica séria — e continua a ser uma hipótese, com problemas de engenharia por resolver.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "Torre de Babel",
+    "Génesis",
+    "Babilónia",
+    "zigurates",
+    "Etemenanki",
+    "Mesopotâmia"
+  ],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Mitologia; Império Neo-Babilónico, século VI a.C.",
+  "location": "Babilónia, Mesopotâmia",
+  "civilization": "Mesopotâmia; Israel",
+  "culture": "Mesopotâmica e hebraica",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "todas-as-religioes-vieram-de-antes",
+    "gilgamesh-e-noe",
+    "o-diluvio-de-gilgamesh",
+    "como-funcionava-o-oraculo-de-delfos"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [
+    {
+      "id": "babel-bruegel-viena",
+      "position": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tower of Babel",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Tower_of_Babel",
+      "note": "Síntese do relato de Génesis, das propostas de identificação e das leituras acadêmicas divergentes sobre o sentido do texto. Cita Hiebert (2007), Coogan (2009), Sherman (2013) e Gnuse (2020)."
+    },
+    {
+      "title": "Ziggurat",
+      "type": "academic",
+      "url": "https://en.wikipedia.org/wiki/Ziggurat",
+      "note": "Ficha do zigurate: definicao, distribuicao e datacao entre 2200 e 500 a.C., e os exemplares que sobreviveram em Ur, Chogha Zanbil e Aqar Quf. Sustenta a seccao sobre o que existia de facto."
+    },
+    {
+      "title": "Etemenanki",
+      "type": "academic",
+      "url": "https://en.wikipedia.org/wiki/Etemenanki",
+      "note": "Ficha do zigurate de Babilonia dedicado a Marduk. Sustenta a descricao por Herodoto, Diodoro e Estrabao, a data proposta por Andrew R. George entre 1500 e 1000 a.C., a reconstrucao de Nabucodonosor II e a destruicao de 689 a.C."
+    },
+    {
+      "title": "Hiebert, Theodore — The Tower of Babel and the Origin of the World's Cultures",
+      "type": "academic",
+      "author": "Theodore Hiebert",
+      "publisher": "Journal of Biblical Literature",
+      "date": "2007",
+      "url": "https://doi.org/10.2307/27638419",
+      "note": "Estudo academico que sustenta que o texto de Genesis 11 nao fala de ambicao humana contra Deus. E a leitura que contraria a tradicao do orgulho, e que este artigo usa."
+    },
+    {
+      "title": "Gnuse, Robert Karl — Hellenism and the Primary History",
+      "type": "academic",
+      "author": "Robert Karl Gnuse",
+      "publisher": "Routledge",
+      "date": "2020",
+      "note": "Demonstra a impressao de fontes gregas nos livros de Genesis e Reis. Sustenta a afirmacao de que o relato foi escrito por quem conhecia a Mesopotamia."
+    },
+    {
+      "title": "van de Mieroop, Marc — Reading Babylon",
+      "type": "academic",
+      "author": "Marc van de Mieroop",
+      "publisher": "American Journal of Archaeology",
+      "date": "2003",
+      "url": "https://doi.org/10.3764/aja.107.2.257",
+      "note": "Referencia academica citada a proposito da proposta de ligacao entre Etemenanki e o relato biblico."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-texto",
+      "title": "O que o texto diz, segundo quem o leu",
+      "level": "evidence",
+      "body": "Há uma pergunta que a leitura popular não faz: **o que é que o texto de Génesis 11 está realmente a dizer?** E a resposta não é óbvia, porque os especialistas discordam.\r\n\r\nA leitura mais comum é a do orgulho. A humanidade desafia Deus, e Deus pune-a. É a leitura que a tradição cristã e a iconografia transmitiram, e é a que Bruegel pinta.\r\n\r\nTheodore Hiebert publicou em 2007, no Journal of Biblical Literature, um estudo do texto que chega à conclusão oposta. Sustenta que nem o narrador, nem as personagens, nem Deus falam de uma ambição humana dirigida contra Deus, e escreve que não há nada desse género no texto.\r\n\r\nArie van der Kooij, no mesmo ano, vai mais longe noutra direção: sustenta que a história não é sobre pecado e castigo, e sim uma explicação da ordem do mundo, escrita segundo o modo mesopotâmico de pensar."
+    },
+    {
+      "id": "os-zigurates",
+      "title": "O que existia mesmo",
+      "level": "evidence",
+      "body": "Um zigurate é uma estrutura de degraus em terra batida, construída na Mesopotâmia e no Irão entre cerca de 2200 e 500 a.C. A crença sumeriana era que os deuses habitavam o templo no topo, e por isso só sacerdotes e pessoas de muito respeito entravam lá em cima.\r\n\r\nVários sobreviveram. O de Ur, erguido por Ur-Nammu por volta de 2100 a.C., tem a fachada e a escadaria parcialmente reconstruídas. O de Chogha Zanbil, no Irão, data de cerca de 1300 a.C. E há o de Aqar Quf, perto de Bagdade.\r\n\r\nVale reter a palavra: **zigurate**. É o termo técnico, e é a distinção entre o que existia e o que a história mudou de nome. A palavra \"Babel\" entrou na discussão porque é o nome do lugar, e não porque os textos antigos usassem essa palavra para um destes edifícios."
+    },
+    {
+      "id": "etemenanki",
+      "title": "Etemenanki: o edificio que desapareceu",
+      "level": "evidence",
+      "body": "Etemenanki era um zigurate de Babilónia dedicado ao deus Marduk. O nome significa \"templo da fundação do céu e da terra\". Está hoje em ruínas, a cerca de noventa quilómetros a sul de Bagdade.\r\n\r\nÉ aqui que a história fica interessante, porque **o edifício desapareceu mas as descrições ficaram**. Heródoto descreve-o no século V a.C.; Diodoro e Estrabão também. Sobreviveram ainda textos cuneiformes que descrevem a sua construção.\r\n\r\nQuando foi erguido é que é discutido. Andrew R. George, a principal autoridade no assunto, sustenta que foi construído entre 1500 e 1000 a.C., a partir de uma referência ao zigurate no épico da criação mesopotâmico, o *Enûma Eliš*.\r\n\r\nNabucodonosor II reconstruiu-o no século VI a.C. Babilónia foi destruída em 689 a.C., e a cidade nunca recuperou a dimensão que tinha atingido sob ele."
+    },
+    {
+      "id": "conclusao",
+      "title": "O que MYTOS sustenta, e o que nao sustenta",
+      "level": "opinion",
+      "body": "O que fica, depois desta separação, é mais interessante do que a certeza.\r\n\r\nÉ facto que houve zigurates, que houve um em Babilónia dedicado a Marduk, e que as fontes antigas o descrevem com detalhe. É facto também que o texto de Génesis foi escrito por gente que conhecia a Mesopotâmia, e que existem outros textos mesopotâmicos com temas próximos — como o dilúvio que [o artigo Gilgamesh e Noé](/artigos/gilgamesh-e-noe) analisa.\r\n\r\nNão é facto que existisse um edifício que correspondesse à torre do texto. É uma proposta, com discussão aberta, e com pelo menos um problema de engenharia por resolver.\r\n\r\nE há ainda uma coisa que este caso mostra sobre como se estuda o passado. O [artigo sobre as origens da religião](/artigos/todas-as-religioes-vieram-de-antes) insiste que um texto e um edifício não são a mesma coisa. A Torre de Babel é o exemplo limpo desse princípio: temos o texto, temos o edifício, e a ligacao entre eles continua a ser uma leitura — não um achado.\r\n\r\nA pintura de Bruegel, de 1563, é a imagem que ficou. Mostra a torre ainda em obras, cheia de andaimes, com operários a carregar tijolos. O texto bíblico fala num projeto desfeito.\r\n\r\nVale reter a diferença. Bruegel pinta em 1563, e a torre que ele mostra é uma obra humana em curso, feita por gente que trabalha. O texto fala de um projeto interrompido por intervenção divina. São duas coisas diferentes, e a imagem deixou de ser uma cena e passou a ser o assunto."
+    },
+    {
+      "id": "a-identificacao",
+      "title": "A identificacao e o que a arqueologia permite",
+      "level": "opinion",
+      "body": "Aqui é preciso separar com cuidado três coisas que a leitura popular junta numa só.\r\n\r\n**O que é facto.** Havia zigurates. Havia Etemenanki, em Babilónia. As fontes antigas descrevem-no. As ruínas existem, e ninguém as identificou de forma conclusiva como a torre do Génesis.\r\n\r\n**O que é proposta académica.** Vários estudiosos consideraram Etemenanki a inspiração provável do relato bíblico. É uma proposta séria, com autores identificados e com suporte documentado. Não é uma certeza.\r\n\r\n**O que é hipótese mais frágil.** As dimensões. As descrições antigas dão ao Etemenanki uma altura que, quando transcrita na planta, choca com a lei da estática. Quem estuda a questão aponta esse problema: uma torre daquela altura, feita de tijolo cru, não se sustenta.\r\n\r\nVale reter o que este impasse significa. Não significa que a Babel não existiu. Significa que **mesmo um investigador com as fontes na mão não consegue responder**."
+    },
+    {
+      "id": "a-pergunta",
+      "title": "Génesis 11 e um mito de origem",
+      "level": "opinion",
+      "body": "Génesis 11 conta uma história curta. Uma humanidade inteira, com uma só língua, migra para a planície de Sinar. Aí decide construir uma cidade e uma torre que chegue ao céu. Deus vê o que estão a fazer e interfere, confundindo a sua fala. Perde-se a compreensão mútua, o projeto é abandonado, e a humanidade dispersa-se.\r\n\r\nÉ um **mito de origem**, e é bom lê-lo como tal. Explica por que existem línguas diferentes e culturas diferentes, tal como outros mitos explicam o curso do sol ou a origem do mar.\r\n\r\nVale reter a origem deste texto, porque ela explica quase tudo o que se segue. Robert Karl Gnuse mostrou em 2020, num livro sobre as fontes gregas em Génesis e Reis, que os livros bíblicos marcam essa impressão de forma reconhecível. Quer dizer: o relato foi escrito por gente que conhecia a Mesopotâmia."
+    }
+  ]
+}

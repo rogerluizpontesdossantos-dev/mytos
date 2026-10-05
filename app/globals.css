@@ -1,0 +1,747 @@
+@import "tailwindcss";
+
+/* =========================================================
+   MYTOS — identidade visual
+   Conceito: uma biblioteca antiga encontrada dentro de uma
+   floresta misteriosa. Pergaminho, tinta, verde profundo,
+   luz de lamparina. Sem efeitos pesados, sem WebGL.
+   ========================================================= */
+
+@theme {
+  --color-ink-950: #070d0b;
+  --color-ink-900: #0b1310;
+  --color-ink-850: #101a16;
+  --color-ink-800: #16241e;
+  --color-ink-700: #1e3129;
+  --color-ink-600: #2b4136;
+
+  --color-moss-500: #4a7a5e;
+  --color-moss-400: #6b9c7c;
+  --color-moss-300: #8fb89c;
+
+  --color-gold-500: #b8912f;
+  --color-gold-400: #c9a227;
+  --color-gold-300: #dfc268;
+  --color-gold-200: #eddb9e;
+
+  --color-parch-100: #f2ead6;
+  --color-parch-200: #e3d7bb;
+  --color-parch-300: #c9bb9b;
+
+  --font-display: var(--font-cinzel), Georgia, serif;
+  --font-body: var(--font-spectral), Georgia, serif;
+}
+
+:root {
+  --ring: rgba(201, 162, 39, 0.55);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+body {
+  background-color: var(--color-ink-950);
+  color: var(--color-parch-200);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(201, 162, 39, 0.28);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+/* ---------- Camadas de atmosfera (leve, sem JS) ---------- */
+
+.atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Brilho de lanterna vinda do alto */
+.atmosphere::before {
+  content: "";
+  position: absolute;
+  inset: -20% -10% auto -10%;
+  height: 80vh;
+  background:
+    radial-gradient(60% 55% at 50% 0%, rgba(201, 162, 39, 0.14), transparent 70%),
+    radial-gradient(40% 40% at 78% 12%, rgba(107, 156, 124, 0.1), transparent 70%);
+}
+
+/* Névoa lenta em duas camadas */
+.fog {
+  position: absolute;
+  inset: -30% 0;
+  background-image:
+    radial-gradient(50% 40% at 20% 60%, rgba(143, 184, 156, 0.07), transparent 60%),
+    radial-gradient(45% 35% at 75% 40%, rgba(201, 162, 39, 0.05), transparent 60%);
+  filter: blur(28px);
+  animation: drift 42s ease-in-out infinite alternate;
+}
+
+.fog-slow {
+  position: absolute;
+  inset: -30% 0;
+  background-image: radial-gradient(55% 45% at 60% 70%, rgba(74, 122, 94, 0.1), transparent 65%);
+  filter: blur(40px);
+  animation: drift 68s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-3%, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(3%, -2%, 0) scale(1.08);
+  }
+}
+
+/* Poeira luminosa — partículas CSS puras */
+.motes {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 24%, rgba(237, 219, 158, 0.5), transparent 60%),
+    radial-gradient(1.5px 1.5px at 32% 62%, rgba(237, 219, 158, 0.35), transparent 60%),
+    radial-gradient(1.5px 1.5px at 58% 18%, rgba(237, 219, 158, 0.4), transparent 60%),
+    radial-gradient(1.5px 1.5px at 76% 72%, rgba(237, 219, 158, 0.3), transparent 60%),
+    radial-gradient(1.5px 1.5px at 88% 40%, rgba(237, 219, 158, 0.35), transparent 60%),
+    radial-gradient(1.5px 1.5px at 45% 88%, rgba(237, 219, 158, 0.25), transparent 60%);
+  animation: motes 30s linear infinite;
+}
+
+@keyframes motes {
+  from {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.55;
+  }
+
+  to {
+    transform: translate3d(-2%, -8%, 0);
+    opacity: 0.9;
+  }
+}
+
+/* Textura de pergaminho sutil via gradiente (sem imagem) */
+.grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.16;
+  background-image: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 3px);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--color-parch-100);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+}
+
+/* =========================================================
+   FLORESTA ANTIGA - fundo cinematografico do MYTOS
+   Camadas: imagem -> veu escuro -> trama (Woven Cloth
+   adaptado) -> vinheta. Tudo decorativo, atras do conteudo.
+   ========================================================= */
+
+.forest {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+}
+
+/* Camada de tela inteira, atras do conteudo (artigos). */
+.forest-fixed {
+  position: fixed;
+  z-index: -1;
+}
+
+/* ---------- CAMADA 1: a fotografia ---------- */
+
+.forest-image {
+  position: absolute;
+  inset: 0;
+  transition: opacity 400ms ease;
+}
+
+.forest-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.forest-image img {
+  width: 100%;
+  height: 100%;
+  /* `cover` + escala leve: a floresta sempre preenche o quadro. */
+  object-fit: cover;
+  object-position: center 42%;
+  transform: scale(1.04);
+  filter: saturate(0.72) contrast(1.06) brightness(0.82);
+}
+
+/* No Hero a foto de maior resolucao substitui a versao reduzida. */
+.forest-hero .forest-image img {
+  object-position: center 45%;
+}
+
+/* ---------- CAMADA 2: veu verde profundo / preto esverdeado ---------- */
+
+.forest-veil {
+  position: absolute;
+  inset: 0;
+  background:
+    /* verde floresta muito escuro por cima da foto */
+    linear-gradient(180deg, rgba(7, 13, 11, 0.72), rgba(7, 13, 11, 0.9)),
+    /* preto esverdeado + sepia nas bordas */
+    radial-gradient(120% 90% at 50% 45%, rgba(11, 19, 16, 0.55), rgba(7, 13, 11, 0.97) 78%),
+    /* luz de vela / ambar muito discreto vinda de cima */
+    radial-gradient(60% 45% at 50% 8%, rgba(184, 145, 47, 0.12), transparent 70%);
+  mix-blend-mode: multiply;
+}
+
+/* ---------- CAMADA 3: trama atmosferica (Woven Cloth adaptado) ---------- */
+
+.forest-weave {
+  position: absolute;
+  inset: -8%;
+  mix-blend-mode: soft-light;
+}
+
+.weave {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.weave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  /* Empurra a trama para longe: nevoa e ar, nunca "tecido visivel". */
+  filter: blur(7px);
+  /* Profundidade: some nas bordas e mantem um miolo suave. */
+  -webkit-mask-image: radial-gradient(110% 95% at 50% 50%, #000 30%, transparent 88%);
+  mask-image: radial-gradient(110% 95% at 50% 50%, #000 30%, transparent 88%);
+}
+
+.weave-thread {
+  fill: none;
+  stroke-linecap: round;
+  /* Movimento organico lento: apenas transform (compositor), sem layout. */
+  animation: weave-sway var(--weave-duration, 80s) ease-in-out infinite alternate;
+  animation-delay: var(--weave-delay, 0s);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes weave-sway {
+  from {
+    transform: translate3d(-0.6%, -0.4%, 0) rotate(-0.2deg);
+  }
+
+  to {
+    transform: translate3d(0.7%, 0.5%, 0) rotate(0.2deg);
+  }
+}
+
+/* Tons verdes, oliva, sepia e ambar escuro. Nunca vermelho. */
+.wt-moss {
+  stroke: rgba(107, 156, 124, 0.55);
+}
+
+.wt-olive {
+  stroke: rgba(122, 132, 88, 0.45);
+}
+
+.wt-sepia {
+  stroke: rgba(201, 187, 155, 0.32);
+}
+
+.wt-amber {
+  stroke: rgba(184, 145, 47, 0.34);
+}
+
+.wt-deep {
+  stroke: rgba(43, 65, 54, 0.72);
+}
+
+/* ---------- CAMADA 4: vinheta para legibilidade ---------- */
+
+.forest-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(78% 62% at 50% 44%, rgba(7, 13, 11, 0.3), transparent 76%),
+    linear-gradient(180deg, rgba(7, 13, 11, 0.5), transparent 42%, rgba(7, 13, 11, 0.72));
+}
+
+/* Artigos: a floresta quase some, leitura tem prioridade. */
+.forest-reading .forest-image img {
+  filter: saturate(0.6) contrast(1.02) brightness(0.6) blur(1px);
+}
+
+.forest-reading .weave svg {
+  filter: blur(9px);
+}
+
+/* =========================================================
+   FLOATING PATHS - caminhos organicos do MYTOS
+   Interpretacao abstrata de rotas antigas, raizes, linhas de
+   mapa e ligacoes entre historias. SVG estatico + CSS puro.
+   ========================================================= */
+
+.paths {
+  position: absolute;
+  inset: -6%;
+  width: 112%;
+  height: 112%;
+  opacity: 0.3;
+  pointer-events: none;
+  /* Recorta a composicao perto do topo para nao competir com o header */
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 45%, #000 55%, transparent 92%);
+  mask-image: radial-gradient(120% 90% at 50% 45%, #000 55%, transparent 92%);
+}
+
+.paths svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+/* Cada trilho recebe um movimento proprio, lento e dessincronizado */
+.path-trail {
+  fill: none;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  animation: trail-drift var(--trail-duration, 60s) ease-in-out infinite alternate;
+  animation-delay: var(--trail-delay, 0s);
+}
+
+@keyframes trail-drift {
+  from {
+    transform: translate3d(-0.8%, -0.5%, 0) rotate(-0.25deg);
+  }
+
+  to {
+    transform: translate3d(0.9%, 0.6%, 0) rotate(0.25deg);
+  }
+}
+
+/* Camadas de cor: verde floresta, oliva, sepia, ambar escuro */
+.t-moss {
+  stroke: rgba(107, 156, 124, 0.5);
+}
+
+.t-olive {
+  stroke: rgba(122, 132, 88, 0.42);
+}
+
+.t-sepia {
+  stroke: rgba(201, 187, 155, 0.3);
+}
+
+.t-amber {
+  stroke: rgba(184, 145, 47, 0.34);
+}
+
+.t-deep {
+  stroke: rgba(43, 65, 54, 0.7);
+}
+
+/* Hero: mesma linguagem, apenas com mais presenca e profundidade */
+.paths-hero {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  opacity: 0.44;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(85% 100% at 30% 50%, #000 30%, transparent 88%);
+  mask-image: radial-gradient(85% 100% at 30% 50%, #000 30%, transparent 88%);
+}
+
+.paths-hero svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+/* Veu que devolve contraste ao texto sobre o fundo */
+.veil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(75% 60% at 50% 42%, rgba(7, 13, 11, 0.34), transparent 78%),
+    linear-gradient(180deg, rgba(7, 13, 11, 0.22), transparent 45%);
+}
+
+/* ---------- Componentes utilitarios ---------- */
+
+.shell {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .shell {
+    padding-inline: 2rem;
+  }
+}
+
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--color-gold-300);
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201, 162, 39, 0.5), transparent);
+  border: 0;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, rgba(22, 36, 30, 0.86), rgba(11, 19, 16, 0.92));
+  border: 1px solid rgba(201, 162, 39, 0.16);
+  border-radius: 14px;
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(201, 162, 39, 0.4);
+    box-shadow: 0 18px 40px -24px rgba(0, 0, 0, 0.9);
+  }
+}
+
+.card:focus-within {
+  border-color: rgba(201, 162, 39, 0.5);
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid rgba(201, 162, 39, 0.3);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: var(--font-display);
+  color: var(--color-gold-300);
+}
+
+.link-underline {
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 162, 39, 0.45);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 200ms ease;
+}
+
+.link-underline:hover {
+  text-decoration-color: var(--color-gold-300);
+}
+
+/* Etiquetas epistemicas - cor por nivel */
+.level-evidence {
+  --lvl: #7fb08a;
+}
+
+.level-hypothesis {
+  --lvl: #d0a94e;
+}
+
+.level-interpretation {
+  --lvl: #6f9fb5;
+}
+
+.level-speculation {
+  --lvl: #b07a8a;
+}
+
+.level-tradition {
+  --lvl: #9c8fd0;
+}
+
+.level-opinion {
+  --lvl: #c8c2ae;
+}
+
+.level-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-family: var(--font-display);
+  color: var(--lvl);
+}
+
+.level-tag::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--lvl);
+  box-shadow: 0 0 8px var(--lvl);
+}
+
+.prose-mytos p {
+  margin-bottom: 1.1rem;
+  color: var(--color-parch-200);
+}
+
+.prose-mytos > section:first-of-type p:first-of-type::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  line-height: 0.82;
+  padding: 0.12em 0.14em 0 0;
+  color: var(--color-gold-300);
+}
+
+/* ------------------------------------------------------------------------ *
+ * Figura editorial: imagem historica dentro do artigo.
+ * O `aspect-ratio` vem do componente, então o espaco ja esta reservado
+ * antes do download e nao ha layout shift.
+ * ------------------------------------------------------------------------ */
+.editorial-figure {
+  margin: 2rem 0;
+}
+
+/* O <picture> e o container da imagem e carrega a razao da obra via CSS
+   custom properties, definidas inline no componente.
+
+   O ponto delicado: sem isto, uma pintura VERTICAL (razao ~0,65) receberia
+   a largura inteira da coluna, e o `object-fit: contain` deixaria ~430px
+   vazios de cada lado — a obra pareceria pequena e perdida no meio do texto.
+   Com `--ed-ar-num`, a largura maxima e limitada pela altura desejada
+   (`70vh`), mantendo a proporcao e fazendo a moldura abraçar a imagem.
+
+   O `aspect-ratio` continua reservado antes do download: nao ha layout shift. */
+.editorial-figure picture {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  width: min(100%, calc(70vh * var(--ed-ar-num, 1.5)));
+}
+
+.editorial-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(197 160 89 / 0.18);
+}
+
+.editorial-figure-hero {
+  margin: 0 0 1rem;
+}
+
+.editorial-figure-hero picture {
+  /* A imagem principal tem mais presenca, mas nunca invade a dobra
+     tipografica: o limite em vh garante que o titulo continua visivel. */
+  width: min(100%, calc(58vh * var(--ed-ar-num, 1.5)));
+}
+
+.editorial-figure figcaption {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.editorial-caption {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-parch-200);
+  line-height: 1.5;
+}
+
+.editorial-credit {
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  color: rgb(214 205 187 / 0.75);
+  line-height: 1.5;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-ink-900);
+  color: var(--color-gold-200);
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--color-gold-500);
+  border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid rgba(201, 162, 39, 0.45);
+  color: var(--color-gold-200);
+  background: rgba(201, 162, 39, 0.08);
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    background: rgba(201, 162, 39, 0.18);
+    color: #fff;
+    border-color: var(--color-gold-300);
+  }
+}
+
+/* ---------- Movimento reduzido: caminhos praticamente estaticos ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .paths,
+  .paths-hero {
+    opacity: 0.24;
+  }
+
+  .path-trail {
+    animation: none !important;
+  }
+}
+
+/* ---------- Mobile: menos caminhos, menos presenca ---------- */
+
+@media (max-width: 767px) {
+  .paths,
+  .paths-hero {
+    opacity: 0.2;
+  }
+
+  .path-m {
+    display: none;
+  }
+}
+
+/* ---------- Movimento reduzido: a floresta continua bonita, so sem animacao ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  /* A imagem, o veu e a vinheta permanecem: nada de "site quebrado". */
+  .weave-thread {
+    animation: none !important;
+  }
+
+  /* A trama fica estatica e um pouco mais apagada. */
+  .forest-weave {
+    opacity: 0.12 !important;
+  }
+
+  .forest-hero .forest-weave {
+    opacity: 0.2 !important;
+  }
+
+  .forest-image {
+    transition: none;
+  }
+}
+
+/* ---------- Mobile: efeito mais fraco, estatico e barato ---------- */
+
+@media (max-width: 767px) {
+  /* Prioriza a leitura e o custo zero de animacao no celular. */
+  .weave-thread {
+    animation: none;
+  }
+
+  .weave-thread-m {
+    display: none;
+  }
+
+  .weave svg {
+    filter: blur(8px);
+  }
+
+  .forest-weave {
+    opacity: 0.1 !important;
+  }
+
+  .forest-hero .forest-weave {
+    opacity: 0.16 !important;
+  }
+
+  /* Foto um pouco mais escura: garante contraste do texto no Hero. */
+  .forest-image img {
+    filter: saturate(0.68) contrast(1.04) brightness(0.74);
+  }
+
+  .forest-hero .forest-image img {
+    filter: saturate(0.72) contrast(1.06) brightness(0.66);
+  }
+}

@@ -1,0 +1,4 @@
+# ads.txt - Authorized Digital Sellers (padrao IAB / Google AdSense)
+# Entrada publicada pelo Google AdSense para o publisher abaixo.
+# Nao remover linhas legitimas de terceiros ao atualizar este arquivo.
+google.com, pub-9710418432642580, DIRECT, f08c47fec0942fa0

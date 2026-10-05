@@ -1,0 +1,111 @@
+{
+  "id": "artigo-antikythera",
+  "slug": "a-maquina-grega-que-ninguem-explicava",
+  "title": "A máquina grega de 2.000 anos que ninguém sabia explicar",
+  "question": "Um bloco de bronze ficou mais de meio século esquecido até alguém perceber que era uma máquina.",
+  "excerpt": "Recuperado de um naufrágio em 1901, o mecanismo de Anticítera permaneceu décadas como uma curiosidade sem explicação. Foi a tomografia, nos anos 1970, que revelou um computador astronômico de engrenagens.",
+  "contentType": "artifact",
+  "categorySlug": "artefatos",
+  "tags": [
+    "Anticítera",
+    "tecnologia antiga",
+    "astronomia",
+    "engrenagens"
+  ],
+  "publicationDate": "2026-10-04",
+  "editorial": true,
+  "historicalPeriod": "150–100 a.C.",
+  "location": "Naufrágio perto da ilha de Anticítera, Grécia",
+  "civilization": "Grécia helenística",
+  "culture": "Grega",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "prometeu-e-o-fogo",
+    "o-mapa-de-vinland"
+  ],
+  "relatedBooks": [
+    "livro-antikythera-price"
+  ],
+  "editorialImages": [
+    {
+      "id": "antikythera-nama",
+      "position": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Antikythera mechanism — Wikipedia",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "note": "Panorama do mecanismo que cita a literatura primaria: o artigo de Freeth e colaboradores na Nature, as propostas de reconstruccao de Wright, Evans, Carman e Thorndike, e os trabalhos de Price. Sustenta as datas, o numero de fragmentos e o estado do debate sobre as funcoes que se perderam."
+    },
+    {
+      "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
+      "type": "academic",
+      "author": "T. Freeth, Y. Bitsakis, X. Moussas, J. H. Seiradakis e M. G. Edmunds, entre outros",
+      "publisher": "Nature",
+      "date": "2006",
+      "note": "Nature, vol. 444, paginas 587-591. Artigo que decifrou o mecanismo com tomografia de raios X de alta resolucao. Dobrou o numero de inscricoes lidas e revelou o mecanismo lunar de Hipparco.",
+      "url": "https://doi.org/10.1038/nature05357"
+    },
+    {
+      "title": "Price, Gears from the Greeks (1974)",
+      "type": "academic",
+      "author": "Derek de Solla Price",
+      "publisher": "American Philosophical Society",
+      "date": "1974",
+      "note": "Estudo fundacional que decifrou o mecanismo."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-descoberta",
+      "title": "Um naufrágio e um bronze gasto",
+      "level": "evidence",
+      "body": "Em 1901, pescadores de esponja levantaram do fundo do mar, perto da ilha grega de Anticítera, um amontoado de escultura de bronze que se supunha\r\n\r\nVale acrescentar o que aconteceu a seguir, porque é tão instrutivo como o achado. O objeto passou cerca de cinco décadas sem ser reconhecido: ninguém notou que havia uma engrenagem dentro daquilo. Só em 1902, numa visita ao Museu Nacional de Atenas, é que o político grego Espiridon Stais reparou numa peça dentada. O director do museu, o seu primo Valerios Staís, publicou então o primeiro estudo.\r\n\r\nIsto merece uma pausa. Durante meio século, um computador analógico do século II a.C. esteve exposto numa vitrine e ninguém o viu. Não por incompetência dos gregos nem por obscurantismo dos modernos: porque **um objeto só é visível quando se sabe o que se procura**.\r\n\r\nO que se encontrou foi um bloco, mais tarde separado em três fragmentos principais, que a conservação dividiu em oitenta e dois. Quatro desses fragmentos contêm engrenagens. As inscrições estão espalhadas por muitos outros."
+    },
+    {
+      "id": "o-preco",
+      "title": "O preço de dizer o que era",
+      "level": "evidence",
+      "body": "Em 1971, o físico Derek de Solla Price e o físico grego Charalampos Karakalos fizeram radiografias de raio X e gama dos 82 fragmentos preservados. As imagens revelaram engrenagens dentadas. A partir daí o aparelho deixou de ser um mistério e virou um problema de engenharia."
+    },
+    {
+      "id": "as-engrenagens",
+      "title": "Engrenagens que contam o céu",
+      "level": "evidence",
+      "body": "O mecanismo tem mais de trinta engrenagens de bronze, com dentes de precisão micrométrica. Ele funcionava como um relógio de calendário: um conjunto de rodas dentadas comanda o calendário solar e um ciclo lunar de dezenove anos, chamado ciclo Metônico. O pino na face maior apontava para datas."
+    },
+    {
+      "id": "eclipse",
+      "title": "Prever eclipses",
+      "level": "evidence",
+      "body": "O que mais impressiona é a engrenagem de eclipses: ela simulava o ciclo de Saros, um padrão de dezoito anos e onze dias ao fim dos quais os eclipses se repetem. O aparelho antecipava eclipses solares e lunares. É esta capacidade, documentada na Nature em 2008, que sustenta a comparação com o computador."
+    },
+    {
+      "id": "analogia",
+      "title": "Por que chamam de computador",
+      "level": "interpretation",
+      "body": "A palavra computador aparece na literatura porque o aparelho recebe entradas (uma data), processa engrenagens e produz saídas (posições e previsões). Mas é uma analogia, não um fato: o aparelho é mecânico, contínuo, e não tem programa, memória ou lógica. Ele representa uma ideia abstrata de forma circular, a mais complexa da Antiguidade conhecida."
+    },
+    {
+      "id": "limites",
+      "title": "O que ainda está em debate",
+      "level": "hypothesis",
+      "body": "A autoria permanece incerta: alguns apontam para Hiparco de Samos, outros para Arquimedes. Sobre uma possível esfera planetária que parece faltar, há divergência.\r\n\r\nMas o caso de Hiparco é o mais interessante, porque o artigo de 2006 lhe deu um significado novo. Hiparco tinha explicado as irregularidades observadas na órbita da Lua, que é elíptica, com uma teoria matemática. O artigo mostra que a engrenagem do mecanismo é a **realização mecânica dessa teoria**. Isto é diferente de dizer que Hiparco fez o aparelho: é dizer que o aparelho e o seu raciocínio são a mesma ideia feita de duas maneiras.\r\n\r\nQuanto às funções que faltam, convém distinguir duas coisas. É razoavelmente seguro dizer que o aparelho previa eclipses. É razoavelmente seguro dizer que havia uma representação do Sol e da Lua. Não é seguro dizer que havia uma esfera com os cinco planetas, e a porção da frente do mecanismo — a parte que teria esse papel — é a que está pior conservada.\r\n\r\nVale reter a regra: **ausência de prova não é prova de ausência**. O que a fonte de 2006 sustenta é que o aparelho tinha funções que se perderam, e que as inscrições indicam posições planetárias que não chegaram até nós. A forma exacta dessas funções continua em discussão."
+    },
+    {
+      "id": "inscricoes",
+      "title": "As inscrições e a tomografia",
+      "level": "evidence",
+      "body": "Durante décadas, o problema do mecanismo era um problema de física, não de história. O que se tinha eram fragmentos de bronze corroído, com inscrições ilegíveis e peças que não encaixavam.\r\n\r\nO artigo de Freeth e colaboradores publicado na Nature em 2006 resolveu isso do modo mais simples possível: raio X. Usaram tomografia de alta resolução sobre os fragmentos, e o resultado mudou a leitura de duas maneiras. Primeiro, os dois fragmentos que não encaixavam passaram a encaixar. Segundo, **o número de inscrições decifradas duplicou**.\r\n\r\nIsto merece ser sublinhado, porque é contra-intuitivo. Nenhuma das ferramentas usadas era nova: a radiografia existe desde o fim do século XIX, e Price já tinha radiografado o mecanismo nos anos setenta. O que mudou foi a resolução e o volume de dados tratados.\r\n\r\nA consequência é que em 2006 sabia-se incomparavelmente mais do que antes, e o mecanismo deixou de ser um mistério sem pistas para passar a ser um sistema parcialmente descrito."
+    },
+    {
+      "id": "conclusao",
+      "title": "Por que importa",
+      "level": "opinion",
+      "body": "O mecanismo muda o que se diz sobre a engenharia antiga. Não porque prove que os gregos eram como nós, mas porque mostra que uma ideia técnica específica, se alguém a concebeu, ela existe em algum lugar, mesmo que as peças se percam. O que se perdeu aqui foi o contexto, não a engenhosidade.\r\n\r\nVale acrescentar uma segunda coisa, que é a mais útil do artigo para quem estuda qualquer outra coisa. O mecanismo esteve cinquenta anos numa vitrine sem que ninguém o reconhecesse, e um único estudo feito com a ferramenta certa mudou o que se sabia sobre ele. Nada disto diz que a ciência seja lenta. Diz que ela depende de se saber o que se procura — o que é precisamente a lição que [a cerâmica Moche](/artigos/o-que-as-ceramicas-moche-revelam) dá pelo lado oposto, onde o que faltava era o método e não a ferramenta."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

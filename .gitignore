@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build / generated
+.next/
+out/
+*.tsbuildinfo
+*.log
+
+# Temporary / local history
+tmp/
+backup-*/
+*.bak
+*.tmp
+*.old
+
+# Local/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Coverage
+coverage/
+
+# Vercel local state
+vercel/
+.vercel/
+.vercel
+
+# High-resolution source images
+.image-source/
+
+# Generated RSS
+public/rss.xml

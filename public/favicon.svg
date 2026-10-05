@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MYTOS">
+  <rect width="64" height="64" rx="12" fill="#0b1310"/>
+  <path d="M32 12 46 20v24L32 52 18 44V20z" fill="none" stroke="#c9a227" stroke-width="2"/>
+  <path d="M32 20v24M24 26l8 6 8-6" fill="none" stroke="#dfc268" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
