@@ -1,0 +1,71 @@
+{
+  "id": "artigo-linhas-nazca",
+  "slug": "as-linhas-de-nazca-ritual-e-arqueologia",
+  "title": "As linhas de Nazca: o que a arqueologia provou sobre os geoglifos do deserto",
+  "question": "Figuras de quilômetros visíveis só do céu, no deserto mais seco do planeta. Pistas de pouso alienígena — ou algo que a ciência explica melhor?",
+  "excerpt": "As linhas de Nazca são reais, datadas e estudadas há quase um século: mais de oitocentos traços retos e setenta figuras no deserto peruano. A arqueologia tem respostas — e limites honestos.",
+  "contentType": "investigation",
+  "categorySlug": "lugares-misteriosos",
+  "tags": [
+    "linhas de Nazca",
+    "geoglifos",
+    "Peru",
+    "cultura Nazca",
+    "arqueologia",
+    "UNESCO"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "500 a.C. a 500 d.C.",
+  "location": "Deserto de Nazca, costa sul do Peru",
+  "civilization": "Cultura Nazca",
+  "culture": "Nazca",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-que-as-ceramicas-moche-revelam",
+    "como-os-incas-contavam-sem-escrever",
+    "sardis-a-cidade-que-o-ouro-fez-crescer"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Lines and Geoglyphs of Nasca and Palpa",
+      "type": "institution",
+      "publisher": "UNESCO, Lista do Patrimônio Mundial",
+      "url": "https://whc.unesco.org/en/list/700/",
+      "note": "Ficha oficial do sítio Patrimônio Mundial, com descrição, cronologia e critérios de proteção."
+    },
+    {
+      "title": "Nazca Lines",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Nazca_Lines",
+      "note": "Panorama das figuras, da história da pesquisa e das hipóteses, com bibliografia."
+    },
+    {
+      "title": "The Nasca Lines: A New Perspective on Their Origin and Meanings",
+      "type": "academic",
+      "author": "Anthony Aveni",
+      "note": "Estudo de referência ligando os geoglifos a rituais de água e ao calendário."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-sao",
+      "title": "O que existe no deserto",
+      "level": "evidence",
+      "body": "Os números são consensuais: mais de oitocentas linhas retas, trezentos desenhos geométricos e cerca de setenta figuras de animais e plantas — beija-flor, macaco, aranha, condor — espalhados por oitenta quilômetros de planalto desértico entre Nazca e Palpa, no Peru. A técnica também é conhecida: os Nazca removiam as pedras escuras oxidadas da superfície, expondo o solo claro debaixo, num traço com poucos centímetros de profundidade. O clima hiperárido preservou os desenhos por mais de mil anos.\r\n\r\nA datação por cerâmica associada e por datação de materiais orgânicos situa a maioria das figuras entre 500 antes de Cristo e 500 depois de Cristo, obra da cultura Nazca — com uma fase anterior, Paracas, responsável por figuras em encostas. **O sítio é Patrimônio Mundial da UNESCO desde 1994, e nada nisso é controverso.**"
+    },
+    {
+      "id": "para-que",
+      "title": "Para que serviam: o que a evidência sustenta",
+      "level": "hypothesis",
+      "body": "A hipótese mais sustentada pela pesquisa liga os geoglifos à água. O deserto de Nazca é um dos lugares mais secos da Terra, e a cultura Nazca dependia de aquedutos subterrâneos, os puquios, para irrigar. Estudos de campo mostraram que muitas linhas apontam para fontes de água e que fragmentos de cerâmica cerimonial aparecem nas extremidades dos traços — sinais de procissões e oferendas. O antropólogo Johan Reinhard e o astrônomo Anthony Aveni defenderam, com dados independentes, que as linhas eram caminhos rituais ligados a cultos de fertilidade e de água.\r\n\r\nHá ainda a leitura astronômica parcial: algumas linhas alinham-se com o nascer do sol em solstícios, mas o padrão geral não forma um calendário sistemático. **A resposta honesta é que função ritual é evidência forte, e função astronômica exclusiva é hipótese fraca.**"
+    },
+    {
+      "id": "os-aliens",
+      "title": "E os alienígenas?",
+      "level": "evidence",
+      "body": "A tese de que as linhas seriam pistas de pouso para naves foi popularizada por Erich von Däniken em Eram os Deuses Astronautas, de 1968. Ela colapsa em três pontos verificáveis. Primeiro, a técnica: remover pedras escuras para expor solo claro não exige visão aérea nem tecnologia avançada — exige gente, tempo e cordas, como demonstrou o pesquisador Joe Nickell ao reproduzir figuras com métodos simples. Segundo, a lógica: pistas de pouso precisariam ser planas e resistentes, e os geoglifos têm centímetros de profundidade sobre cascalho solto. Terceiro, o contexto: cerâmica, tecidos e tumbas Nazca cercam as linhas por todos os lados.\r\n\r\nO que MYTOS sustenta: as linhas são obra humana da cultura Nazca, com função ritual ligada à água como explicação mais sustentada. **A hipótese alienígena não é uma interpretação alternativa dos mesmos dados — é a recusa dos dados em favor de um mistério mais vendável.** E o mistério real — procissões no deserto mais seco do mundo, clamando por água — é mais comovente que qualquer nave."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "artigo-epopeia-atrahasis",
+  "slug": "a-epopeia-de-atrahasis-criacao-e-diluvio",
+  "title": "A Epopeia de Atrahasis: quando os deuses criaram o homem para parar de trabalhar",
+  "question": "Antes de Gilgamesh, outro sobrevivente do dilúvio já existia nas tabuletas. Por que os deuses mandaram o dilúvio — e por que se arrependeram?",
+  "excerpt": "A Epopeia de Atrahasis, do século dezoito antes de Cristo, conta a criação da humanidade e um dilúvio anterior ao de Gilgamesh — com um motivo que nenhum outro mito registra.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": [
+    "Atrahasis",
+    "dilúvio",
+    "mitologia mesopotâmica",
+    "Enlil",
+    "Enki",
+    "tabuletas cuneiformes"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Período paleobabilônico, século XVIII a.C.",
+  "location": "Mesopotâmia",
+  "civilization": "Babilônia",
+  "culture": "Acadiana",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-diluvio-de-gilgamesh",
+    "gilgamesh-e-noe",
+    "enuma-elish-marduk-tiamat"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Atra-Hasis",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Atra-Hasis",
+      "note": "Panorama do poema, das tabuletas e da relação com Gilgamesh e o Gênesis, com bibliografia acadêmica."
+    },
+    {
+      "title": "The Atrahasis Epic and its Significance for our Understanding of Genesis",
+      "type": "academic",
+      "author": "Tikva Frymer-Kensky",
+      "note": "Estudo da estrutura do poema e das diferenças teológicas em relação aos relatos bíblicos."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-greve",
+      "title": "A greve dos deuses",
+      "level": "evidence",
+      "body": "O poema abre com uma cena sem paralelo na literatura antiga: os deuses menores, os Igigi, encarregados de cavar canais e sustentar o mundo, entram em greve. Queimam as ferramentas, cercam o templo de Enlil durante a noite e recusam-se a trabalhar. A assembleia divina, em vez de puni-los, decide criar um substituto que carregue o fardo: o homem, moldado de barro misturado com a carne e o sangue de um deus sacrificado, para que traga em si algo de divino e sirva aos deuses para sempre.\r\n\r\n**É a única cosmogonia do mundo antigo em que a humanidade nasce explicitamente como solução para um conflito trabalhista entre deuses.** O texto paleobabilônico mais completo, copiado no século dezessete antes de Cristo, conserva essa abertura quase intacta."
+    },
+    {
+      "id": "o-diluvio",
+      "title": "O dilúvio pelo barulho",
+      "level": "evidence",
+      "body": "Criada a humanidade, ela se multiplica — e o barulho dos homens impede Enlil de dormir. O deus tenta reduzir a população com peste, seca e fome, e em cada calamidade o sábio Atrahasis, avisado por Enki, salva sua cidade com oferendas ao deus responsável. Frustrado, Enlil decreta o extermínio total: o dilúvio. Enki, proibido de avisar, fala com a parede de junco da cabana de Atrahasis — e Atrahasis, do outro lado, escuta. Constrói o barco, embarca a família, os artesãos e os animais, e sobrevive.\r\n\r\nO final é o mais humano dos mitos de dilúvio: **os deuses, famintos sem as oferendas dos homens, arrependem-se e se aglomeram em torno do primeiro sacrifício de Atrahasis como moscas em torno do mel** — a imagem é do próprio texto. Enlil reconcilia-se com o sobrevivente e decreta medidas para controlar a população: mortalidade infantil, mulheres estéreis e uma classe de sacerdotisas celibatárias."
+    },
+    {
+      "id": "antes-de-gilgamesh",
+      "title": "O dilúvio antes de Gilgamesh",
+      "level": "evidence",
+      "body": "A Epopeia de Atrahasis é mais antiga que a versão do dilúvio na Epopeia de Gilgamesh em pelo menos meio milênio: os copistas de Gilgamesh tomaram o episódio do dilúvio quase inteiro de Atrahasis, mudando o nome do herói para Utnapishtim. As tabuletas babilônicas da história de Atrahasis, com a assinatura do escriba, datam do século dezessete antes de Cristo, no reinado de Amisaduca.\r\n\r\nIsso faz do poema o elo perdido entre tradições: ele prova que o relato do dilúvio circulava na Mesopotâmia séculos antes de Gilgamesh e milênios antes do Gênesis. **As semelhanças — o aviso pela parede, o barco, as aves soltas, o sacrifício final — são literais, não coincidência temática.** O que muda entre as versões é o motivo: em Atrahasis o dilúvio nasce do barulho; em Gilgamesh, o motivo se perdeu; no Gênesis, virou castigo moral."
+    },
+    {
+      "id": "o-que-fica",
+      "title": "O que fica de Atrahasis",
+      "level": "opinion",
+      "body": "É fato o enredo, a antiguidade das tabuletas e a prioridade sobre Gilgamesh. É interpretação a leitura teológica: um mundo onde os deuses precisam dos homens tanto quanto os homens deles — e onde o extermínio falha porque os deuses passam fome sem oferendas.\r\n\r\nO poema não tem herói virtuoso nem vilão cósmico. Tem um sábio que escuta atrás da parede, um deus que dorme mal e uma assembleia que resolve criar gente para não ter de trabalhar. Se a mitologia costuma explicar o mundo, Atrahasis explica algo mais raro: **por que os deuses, tendo todo o poder, continuaram precisando de nós.**"
+    }
+  ]
+}

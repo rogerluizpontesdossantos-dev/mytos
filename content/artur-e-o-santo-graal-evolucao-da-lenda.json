@@ -1,0 +1,77 @@
+{
+  "id": "artigo-artur-graal",
+  "slug": "artur-e-o-santo-graal-evolucao-da-lenda",
+  "title": "Artur e o Santo Graal: como uma tigela virou o objeto mais procurado da Idade Média",
+  "question": "O Graal nem sempre foi santo, nem sempre foi taça. Como cinco séculos de poetas transformaram um prato mágico no sangue de Cristo?",
+  "excerpt": "O Santo Graal nasceu como um simples prato num poema inacabado do século doze e virou cálice sagrado, obsessão de cavaleiros e indústria de relíquias — camada por camada, autor por autor.",
+  "contentType": "literature",
+  "categorySlug": "contos-lendas",
+  "tags": [
+    "Rei Artur",
+    "Santo Graal",
+    "literatura medieval",
+    "Chrétien de Troyes",
+    "ciclo arturiano",
+    "lendas"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Século XII ao século XV",
+  "location": "França, Inglaterra e País de Gales",
+  "civilization": "Europa medieval",
+  "culture": "Cortesã medieval",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "contos-de-fadas-grimm",
+    "a-historia-por-tras-dos-contos",
+    "sao-dionisio-o-santo-sem-cabeca"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Holy Grail",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Holy_Grail",
+      "note": "Evolução literária do Graal de Chrétien de Troyes às continuações, com bibliografia."
+    },
+    {
+      "title": "Perceval ou le Conte du Graal (edição e tradução)",
+      "type": "primary",
+      "publisher": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/author/48316",
+      "note": "Texto-base: o poema inacabado de Chrétien de Troyes onde o Graal aparece pela primeira vez."
+    },
+    {
+      "title": "The Grail: From Celtic Myth to Christian Symbol",
+      "type": "book",
+      "author": "Roger Sherman Loomis",
+      "note": "Estudo clássico das raízes célticas do Graal e da sua cristianização."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-prato",
+      "title": "Primeiro, era só um prato",
+      "level": "evidence",
+      "body": "O Graal entra na literatura por volta de 1190, no poema Perceval, de Chrétien de Troyes — e não é taça, não é santo e não contém nada sagrado. É um graal, palavra do francês antigo para uma travessa funda usada em banquetes, que atravessa o salão do Rei Pescador carregada em procissão, brilhando, sem que o poema explique o quê. Chrétien morreu antes de terminar a história, e o objeto ficou sem explicação.\r\n\r\n**Essa ausência de explicação foi o melhor presente que um autor pôde deixar aos sucessores.** Quatro continuadores terminaram o poema, cada um com uma teoria diferente sobre o prato, e poetas rivais — Robert de Boron, Wolfram von Eschenbach, o autor anônimo da Queste — correram para dar a sua própria resposta."
+    },
+    {
+      "id": "a-cristianizacao",
+      "title": "De travessa a sangue de Cristo em vinte anos",
+      "level": "evidence",
+      "body": "Foi Robert de Boron, por volta de 1200, quem fez a jogada decisiva: no seu José de Arimateia, o graal vira o cálice da Última Ceia, no qual José recolheu o sangue de Cristo na cruz. A Queste del Saint Graal, da década de 1220, completou a teologia: só o cavaleiro perfeitamente puro, Galaaz, pode contemplar o Graal, e os grandes nomes da Távola — Lancelote, manchado pelo adultério — falham diante dele.\r\n\r\nWolfram von Eschenbach, no Parzival alemão, discordou de todos: o seu Graal é uma pedra caída do céu, guardada por templários. **Em trinta anos, o mesmo objeto foi prato, cálice e pedra — prova de que a lenda crescia por competição entre autores, não por revelação de uma fonte única.**"
+    },
+    {
+      "id": "artur-antes",
+      "title": "E Artur, existiu?",
+      "level": "evidence",
+      "body": "Antes do Graal houve Artur — e a pergunta sobre sua historicidade é mais antiga que o próprio Graal. Os primeiros textos que citam um líder chamado Artur são galeses e latinos dos séculos nove e dez, como a Historia Brittonum, que o lista como comandante de batalhas contra os saxões, sem coroa, sem Távola e sem Graal. Nenhum documento contemporâneo do século cinco ou seis o menciona.\r\n\r\nO consenso atual dos historiadores é cauteloso: **pode ter existido um chefe militar lembrado na tradição galesa, mas o rei Artur das lendas é construção literária** — montada por Geoffrey de Monmouth na Historia Regum Britanniae, de 1136, e vestida de cavalaria pelos poetas franceses. O Graal, portanto, foi enxertado num herói que já era, ele próprio, meio invenção."
+    },
+    {
+      "id": "o-que-fica",
+      "title": "Por que o Graal nunca morre",
+      "level": "opinion",
+      "body": "É fato a sequência: prato em Chrétien, cálice em Robert de Boron, pedra em Wolfram, relíquia disputada por igrejas que exibiam cálices rivais — de Valência a Gênova. É interpretação a origem céltica: caldeirões mágicos que alimentam e ressuscitam aparecem nos contos galeses, e estudiosos como Roger Loomis viram neles o ancestral do Graal, mas a cadeia de transmissão nunca foi provada.\r\n\r\nO Graal sobrevive porque nasceu inacabado. Cada século preenche a travessa vazia de Chrétien com a sua própria fome — sangue sagrado, pedra caída do céu, código secreto, taça arqueológica. **O objeto mais procurado da Idade Média é, desde a origem, um espaço em branco com procissão em volta.**"
+    }
+  ]
+}

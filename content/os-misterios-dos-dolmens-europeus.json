@@ -1,0 +1,71 @@
+{
+  "id": "artigo-dolmens-europa",
+  "slug": "os-misterios-dos-dolmens-europeus",
+  "title": "Os mistérios dos dólmens europeus: quem ergueu milhares de tumbas de pedra",
+  "question": "Da Irlanda a Portugal, mais de trinta mil monumentos de pedra marcam a paisagem. Quem os construiu, para quê — e por que pararam?",
+  "excerpt": "Dólmens, antas e passage tombs: entre 4500 e 1500 antes de Cristo, comunidades neolíticas ergueram as primeiras arquiteturas monumentais da Europa. A genética antiga revelou quem eram.",
+  "contentType": "historical",
+  "categorySlug": "lugares-misteriosos",
+  "tags": [
+    "dólmens",
+    "megalitismo",
+    "Neolítico",
+    "Newgrange",
+    "antas",
+    "arqueologia europeia"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Neolítico ao início da Idade do Bronze, cerca de 4500 a 1500 a.C.",
+  "location": "Europa atlântica e mediterrânica",
+  "civilization": "Comunidades neolíticas europeias",
+  "culture": "Megalítica",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "gobekli-tepe-templo-antes-da-agricultura",
+    "disco-de-nebra-mapa-do-ceu",
+    "a-maquina-grega-que-ninguem-explicava"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Megalith",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Megalith",
+      "note": "Panorama do megalitismo europeu: tipos, cronologia e distribuição."
+    },
+    {
+      "title": "Brú na Bóinne: Newgrange, Knowth and Dowth",
+      "type": "institution",
+      "publisher": "UNESCO, Lista do Patrimônio Mundial",
+      "url": "https://whc.unesco.org/en/list/659/",
+      "note": "Ficha oficial do complexo de Newgrange, com descrição e cronologia."
+    },
+    {
+      "title": "Ancient genomes indicate population replacement in Early Neolithic Britain",
+      "type": "academic",
+      "author": "Brace e colaboradores, Nature Ecology and Evolution, 2019",
+      "note": "Estudo genômico sobre a substituição populacional no Neolítico britânico, com contexto dos construtores de monumentos."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-sao",
+      "title": "Trinta mil monumentos e um plano comum",
+      "level": "evidence",
+      "body": "Dólmen é a palavra bretã para mesa de pedra, e descreve bem o monumento básico: lajes verticais sustentando uma ou mais lajes de cobertura, muitas vezes recobertas por um monte de terra, formando uma câmara funerária coletiva. Da Irlanda a Portugal, da Bretanha à Dinamarca, contam-se dezenas de milhares dessas estruturas, erguidas entre 4500 e 1500 antes de Cristo por comunidades de agricultores neolíticos.\r\n\r\nO exemplo mais famoso é Newgrange, na Irlanda: um monte de oitenta metros de diâmetro com um corredor de dezenove metros que, no nascer do sol do solstício de inverno, inunda a câmara interna de luz — um alinhamento calculado há cinco mil anos. **Não eram tumbas de reis solitários, mas câmaras coletivas reutilizadas por gerações**, com dezenas de esqueletos e oferendas acumuladas."
+    },
+    {
+      "id": "quem-eram",
+      "title": "A genética revelou os construtores",
+      "level": "evidence",
+      "body": "Até recentemente, não se sabia quem erguera os dólmens: nenhum texto, nenhum nome. A paleogenética mudou o quadro. Estudos de DNA antigo, como o publicado na Nature Ecology and Evolution em 2019 sobre a Bretanha neolítica, mostraram que os construtores descendiam de agricultores vindos da Anatólia via Mediterrâneo, e que foram em grande parte substituídos por populações das estepes no início da Idade do Bronze — justamente quando a construção de dólmens declina.\r\n\r\nIsso explica o fim sem precisar de catástrofe: **os dólmens pararam porque as comunidades que os erguiam foram absorvidas ou deslocadas por recém-chegados com outros ritos funerários**, como os túmulos individuais com campânulas. A pedra ficou; os construtores, não."
+    },
+    {
+      "id": "diversidade",
+      "title": "Nem todo dólmen é igual — e isso importa",
+      "level": "evidence",
+      "body": "Tratar o megalitismo como um bloco único é o erro mais comum. A Bretanha tem alinhamentos de milhares de menires em Carnac; Portugal tem a Anta Grande do Zambujeiro, com sete metros de altura; a Dinamarca tem dolmens de corredor sob montes; Malta tem templos de pedra anteriores às pirâmides. As datas variam em milênios, as plantas variam por região e os ritos — inumação coletiva, cremação, deposição seletiva de ossos — variam por comunidade.\r\n\r\nO que MYTOS sustenta: é fato a arquitetura, a cronologia e a origem genética dos construtores. É hipótese, e regional, cada leitura de função: observatório, templo, marcador territorial, casa dos ancestrais. **O mistério dos dólmens não é quem os ergueu — a ciência respondeu. É por que comunidades tão diferentes, por tanto tempo, concordaram que os mortos mereciam montanhas de pedra.**"
+    }
+  ]
+}

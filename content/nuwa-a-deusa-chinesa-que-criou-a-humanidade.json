@@ -1,0 +1,65 @@
+{
+  "id": "artigo-nuwa-mito-chines",
+  "slug": "nuwa-a-deusa-chinesa-que-criou-a-humanidade",
+  "title": "Nüwa: a deusa chinesa que moldou gente de barro e consertou o céu",
+  "question": "Ela criou os humanos com as mãos, separou o céu da terra e tapou um buraco no firmamento. O que os textos chineses mais antigos realmente dizem sobre Nüwa?",
+  "excerpt": "Nüwa aparece em textos de dois mil anos como criadora da humanidade e reparadora do céu — mas cada dinastia contou a história de um jeito, e os estudiosos rastreiam cada camada.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": [
+    "Nüwa",
+    "mitologia chinesa",
+    "criação",
+    "Huainanzi",
+    "Fuxi",
+    "textos clássicos"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Textos dos Reinos Combatentes à dinastia Han, séculos IV a.C. a II d.C.",
+  "location": "China",
+  "civilization": "China antiga",
+  "culture": "Chinesa",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "a-epopeia-de-atrahasis-criacao-e-diluvio",
+    "enuma-elish-marduk-tiamat",
+    "todas-as-religioes-vieram-de-antes"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Nüwa",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/N%C3%BCwa",
+      "note": "Panorama do mito, das fontes textuais e da iconografia, com bibliografia."
+    },
+    {
+      "title": "Huainanzi, capítulo 6 (tradução inglesa)",
+      "type": "primary",
+      "author": "Liu An e acadêmicos da corte Han",
+      "url": "https://ctext.org/huainanzi",
+      "note": "Texto clássico do século dois antes de Cristo com o episódio do conserto do céu."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quem-e",
+      "title": "A deusa de corpo de serpente",
+      "level": "tradition",
+      "body": "Nüwa é representada com corpo de serpente e cabeça humana, muitas vezes entrelaçada com Fuxi, seu irmão e esposo nas versões tardias. Os textos mais antigos que a citam vêm do período dos Reinos Combatentes e da dinastia Han: o Shanhaijing a menciona, o Huainanzi narra seu grande feito e o Fengsu Tongyi, do século dois depois de Cristo, conta a criação da humanidade.\r\n\r\nSegundo essa tradição, Nüwa moldou os primeiros humanos de barro amarelo com as mãos; cansada, passou a mergulhar uma corda na lama e a sacudi-la, e as gotas viraram gente comum — **origem mítica da distinção entre nobres e plebeus, registrada sem rodeios no próprio texto.**"
+    },
+    {
+      "id": "o-ceu",
+      "title": "Quando o céu rachou",
+      "level": "tradition",
+      "body": "O episódio mais famoso vem do Huainanzi: após uma batalha cósmica entre deuses, um dos pilares que sustentavam o céu ruiu, o firmamento rachou e as águas inundaram a terra. Nüwa derreteu pedras de cinco cores para remendar o céu, cortou as pernas de uma tartaruga gigante para refazer os pilares, matou o dragão negro que causava as cheias e acumulou cinzas de junco para conter as águas.\r\n\r\n**Cada reparo corresponde a um elemento do mundo observável — as cores do céu, os pontos cardeais, os diques contra enchentes — o que sugere um mito etiológico antigo, não alegoria tardia.** O texto data do século dois antes de Cristo, mas a história que ele conta pode ser bem mais velha."
+    },
+    {
+      "id": "camadas",
+      "title": "As camadas do mito",
+      "level": "interpretation",
+      "body": "Os sinólogos distinguem pelo menos três camadas. A mais antiga mostra Nüwa como figura criadora e reparadora, sem par fixo. Numa segunda camada, ela ganha Fuxi como irmão-esposo, e o casal passa a representar a ordem do casamento e da civilização — com réguas e compassos nas mãos, instrumentos de medida e norma. Numa terceira, já imperial, Nüwa vira ancestral exemplar e perde a aspereza arcaica.\r\n\r\nO que MYTOS sustenta: é fato o conteúdo dos textos Han e a iconografia de corpo serpentino. É interpretação a reconstrução das camadas — sólida, mas dependente de datações disputadas. **Nüwa atravessou dois mil anos sem perder o centro da história: uma deusa que trabalha com as mãos, erra o cansaço, e conserta o mundo quebrado com pedras coloridas.**"
+    }
+  ]
+}

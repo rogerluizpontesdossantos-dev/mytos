@@ -1,0 +1,71 @@
+{
+  "id": "artigo-religiao-hititas",
+  "slug": "a-religiao-dos-hititas-mil-deuses",
+  "title": "A religião dos hititas: o império que adorava mil deuses",
+  "question": "Eles saquearam a Babilônia, enfrentaram o Egito em Kadesh e chamavam sua terra de país dos mil deuses. Quem os hititas adoravam — e por que adotavam os deuses dos vencidos?",
+  "excerpt": "Os hititas governaram a Anatólia por cinco séculos e deixaram arquivos com milhares de tabuletas: rituais, mitos, tratados com deuses como testemunhas e um panteão que absorvia vizinhos inteiros.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "hititas",
+    "Hattusa",
+    "religião hitita",
+    "Anatólia",
+    "Teshub",
+    "mitologia"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Século XVII ao século XII a.C.",
+  "location": "Anatólia central, capital Hattusa",
+  "civilization": "Império Hitita",
+  "culture": "Hitita",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "enuma-elish-marduk-tiamat",
+    "a-descida-de-inanna-ao-submundo",
+    "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Hittite religion",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Hittite_religion",
+      "note": "Panorama do panteão, dos rituais e das fontes, com bibliografia acadêmica."
+    },
+    {
+      "title": "Hattusha: the Hittite Capital",
+      "type": "institution",
+      "publisher": "UNESCO, Lista do Patrimônio Mundial",
+      "url": "https://whc.unesco.org/en/list/377/",
+      "note": "Ficha oficial de Hattusa, com descrição dos templos e do santuário de Yazilikaya."
+    },
+    {
+      "title": "The Kingdom of the Hittites",
+      "type": "book",
+      "author": "Trevor Bryce",
+      "note": "História política e cultural do império hitita, com capítulos sobre religião e rituais."
+    }
+  ],
+  "sections": [
+    {
+      "id": "mil-deuses",
+      "title": "O país dos mil deuses",
+      "level": "evidence",
+      "body": "Os próprios hititas chamavam sua terra de país dos mil deuses — e os arquivos de Hattusa, com milhares de tabuletas cuneiformes, mostram que não era exagero retórico. O casal supremo era o deus da tempestade Teshub, que empunha o raio, e a deusa solar de Arinna, mas abaixo deles vinha uma multidão: deuses hattis anteriores à chegada dos hititas, deuses hurritas adotados do sudeste, a deusa Shaushka do amor e da guerra, o deus protetor Kurunta, divindades de montanhas, rios e cidades.\r\n\r\n**A regra hitita era somar, não substituir.** Ao conquistar uma região, o rei incorporava seus deuses ao panteão oficial e lhes prestava culto — uma teologia imperial da absorção, registrada em tratados que listam dezenas de divindades como testemunhas, com maldições detalhadas contra quem quebrasse o juramento."
+    },
+    {
+      "id": "rituais",
+      "title": "Rituais para tudo, inclusive para o mau humor dos deuses",
+      "level": "evidence",
+      "body": "Os arquivos revelam uma religião intensamente prática. Há rituais de purificação com água e fogo, rituais de substituição — transferir o mal para um animal ou um prisioneiro, que era expulso —, oráculos por vôo de aves, por entranhas e por sorteio, e orações reais de arrependimento quando a peste ou a derrota sugeriam que algum deus fora negligenciado. O rei Mursili Segundo deixou uma série de orações à deusa solar implorando o fim de uma epidemia, listando possíveis ofensas cometidas por seu pai.\r\n\r\nO santuário ao ar livre de Yazilikaya, perto de Hattusa, grava o panteão em pedra: procissões de deuses esculpidas na rocha, marchando em duas filas que se encontram no casal supremo. **É o único panteão completo do mundo antigo que se pode percorrer a pé.**"
+    },
+    {
+      "id": "o-fim",
+      "title": "O império caiu, os deuses ficaram",
+      "level": "evidence",
+      "body": "Por volta de 1200 antes de Cristo, Hattusa foi abandonada e incendiada no colapso geral do Bronze Tardio que derrubou micênicos, Assíria e o Egito dos Raméssidas. Mas os deuses hititas sobreviveram aos reis: Teshub reaparece como Hadad na Síria, Shaushka como Ishtar de Nínive, e rituais hititas foram copiados por escribas de reinos vizinhos por séculos.\r\n\r\nO que MYTOS sustenta: é fato o panteão absorvente, os rituais, Yazilikaya e o colapso. É interpretação a leitura política da religião hitita como tecnologia de império — somar deuses para somar povos. **Nenhum outro povo antigo deixou tão claro, em tabuletas assinadas e tratados jurados, que a teologia podia ser estratégia de governo.**"
+    }
+  ]
+}

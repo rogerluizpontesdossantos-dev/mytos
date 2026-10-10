@@ -1,0 +1,70 @@
+{
+  "id": "artigo-yokai-folclore-japones",
+  "slug": "yokai-os-seres-sobrenaturais-do-folclore-japones",
+  "title": "Yōkai: os seres sobrenaturais do folclore japonês e suas fontes históricas",
+  "question": "Raposas de nove caudas, guardas-chuvas com um olho, pepinos que viram monstros. De onde vêm os yōkai — e o que eles revelam sobre o Japão que os criou?",
+  "excerpt": "Yōkai não é sinônimo de monstro: é uma categoria documentada da cultura japonesa, com raízes em textos medievais, enciclopédias ilustradas do século dezoito e lendas regionais ainda contadas.",
+  "contentType": "folklore",
+  "categorySlug": "fadas-folclore",
+  "tags": [
+    "yōkai",
+    "folclore japonês",
+    "Toriyama Sekien",
+    "kitsune",
+    "Hyakumonogatari",
+    "Japão"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Período medieval ao período Edo, séculos XII a XIX",
+  "location": "Japão",
+  "civilization": "Japão pré-moderno",
+  "culture": "Japonesa",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "de-onde-vieram-as-fadas",
+    "criaturas-que-o-mundo-compartilha",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Yōkai",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Y%C5%8Dkai",
+      "note": "Definição, história do termo e principais fontes, com bibliografia."
+    },
+    {
+      "title": "Pandemonium and Parade: Japanese Monsters and the Culture of Yōkai",
+      "type": "book",
+      "author": "Michael Dylan Foster",
+      "note": "Estudo acadêmico de referência sobre a história cultural dos yōkai."
+    },
+    {
+      "title": "The Book of Yōkai",
+      "type": "book",
+      "author": "Michael Dylan Foster",
+      "note": "Guia das fontes históricas e das criaturas mais documentadas."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-sao",
+      "title": "Não são monstros: são uma categoria",
+      "level": "evidence",
+      "body": "A palavra yōkai cobre fenômenos estranhos em geral — aparições, sons inexplicáveis, objetos que ganham vida — e só por extensão as criaturas. Textos medievais como o Konjaku Monogatari, do século doze, já registram contos de raposas que enganam viajantes e de mortos inquietos. No período Edo, entre 1603 e 1868, o tema virou indústria cultural: o jogo de contar histórias de terror, Hyakumonogatari, e as enciclopédias ilustradas de Toriyama Sekien catalogaram centenas de yōkai com nome, aspecto e hábito.\r\n\r\n**O ponto central, documentado pelo folclorista Michael Dylan Foster, é que os yōkai funcionam como explicação e como entretenimento ao mesmo tempo**: o kappa explica afogamentos e impõe etiqueta à beira do rio; a kitsune explica colheitas e desonras; o karakasa, o guarda-chuva de um olho só, diverte crianças em desfiles de verão."
+    },
+    {
+      "id": "tres-famosos",
+      "title": "Três famosos, três funções",
+      "level": "tradition",
+      "body": "A kitsune, a raposa, é a mais antiga: mensageira do santuário de Inari desde o período Heian, protetora das colheitas e, nas histórias, metamorfa que casa com humanos — sempre com o rabo à mostra no final. O tengu, o duende de nariz longo das montanhas, começou como demônio associado a perturbações e virou protetor de templos e mestre de espadachins nas lendas medievais. O kappa, o diabrete aquático com tigela de água na cabeça, mistura perigo real — afogamento — com etiqueta cômica: basta fazer reverência para que ele retribua e derrame a água que lhe dá força.\r\n\r\nCada um tem lastro documental: santuários, gravuras, provérbios e avisos a crianças. **Nenhum deles é invenção moderna — mas quase todos foram remodelados pela cultura pop, do cinema aos videogames, que seleciona o visual e apaga a função.**"
+    },
+    {
+      "id": "sem-generalizar",
+      "title": "Contra as generalizações",
+      "level": "opinion",
+      "body": "Dois erros rondam o tema. O primeiro é tratar yōkai como religião: eles pertencem ao folclore e à cultura popular, não a um credo — o xintoísmo tem seus kami, o budismo seus demônios doutrinários, e os yōkai circulam entre os dois sem pertencer a nenhum. O segundo é lê-los como superstição superada: as pesquisas de campo mostram lendas regionais vivas, festas locais e turismo de yōkai em cidades como Sakaiminato, terra do mangaká Shigeru Mizuki.\r\n\r\nO que MYTOS sustenta: é fato a documentação medieval e Edo, as funções sociais e a remodelagem pop. É interpretação cada leitura de origem — e é erro tratar mil criaturas de mil vilas como um sistema único. **Os yōkai não são um panteão. São o que cada comunidade japonesa, em cada século, achou estranho o bastante para dar um nome.**"
+    }
+  ]
+}

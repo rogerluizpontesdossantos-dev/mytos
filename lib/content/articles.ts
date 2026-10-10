@@ -28,6 +28,21 @@ import gobekliTepe from "../../content/gobekli-tepe-templo-antes-da-agricultura.
 import nephilim from "../../content/nephilim-filhos-dos-deuses.json";
 import voynich from "../../content/manuscrito-voynich-o-livro-indecifravel.json";
 import fogoGrego from "../../content/fogo-grego-arma-secreta-de-bizancio.json";
+import inanna from "../../content/a-descida-de-inanna-ao-submundo.json";
+import mitraismo from "../../content/o-mitraismo-romano-ritos-e-incertezas.json";
+import atrahasis from "../../content/a-epopeia-de-atrahasis-criacao-e-diluvio.json";
+import graal from "../../content/artur-e-o-santo-graal-evolucao-da-lenda.json";
+import ripley from "../../content/o-manuscrito-de-ripley-e-a-alquimia-medieval.json";
+import nazca from "../../content/as-linhas-de-nazca-ritual-e-arqueologia.json";
+import ubar from "../../content/a-cidade-perdida-de-ubar-mito-e-escavacao.json";
+import dolmens from "../../content/os-misterios-dos-dolmens-europeus.json";
+import hititas from "../../content/a-religiao-dos-hititas-mil-deuses.json";
+import assurbanipal from "../../content/a-biblioteca-de-assurbanipal-o-arquivo-de-ninive.json";
+import nuwa from "../../content/nuwa-a-deusa-chinesa-que-criou-a-humanidade.json";
+import yokai from "../../content/yokai-os-seres-sobrenaturais-do-folclore-japones.json";
+import labirinto from "../../content/o-simbolismo-do-labirinto-na-antiguidade.json";
+import dodona from "../../content/o-oraculo-de-dodona-carvalhos-e-sacerdotes.json";
+import piramides from "../../content/os-textos-das-piramides-o-livro-mais-antigo-do-egito.json";
 
 /**
  * Registro de conteúdo do MYTOS.
@@ -70,6 +85,21 @@ export const ARTICLES: Article[] = [
   nephilim as Article,
   voynich as Article,
   fogoGrego as Article,
+  inanna as Article,
+  mitraismo as Article,
+  atrahasis as Article,
+  graal as Article,
+  ripley as Article,
+  nazca as Article,
+  ubar as Article,
+  dolmens as Article,
+  hititas as Article,
+  assurbanipal as Article,
+  nuwa as Article,
+  yokai as Article,
+  labirinto as Article,
+  dodona as Article,
+  piramides as Article,
 ];
 
 

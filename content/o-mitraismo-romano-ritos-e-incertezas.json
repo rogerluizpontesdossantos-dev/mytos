@@ -1,0 +1,76 @@
+{
+  "id": "artigo-mitraismo-romano",
+  "slug": "o-mitraismo-romano-ritos-e-incertezas",
+  "title": "Mitraísmo romano: o culto secreto que disputou o Império com o cristianismo",
+  "question": "Sem escritura, sem pregadores e sem templos visíveis, um deus que mata um touro conquistou soldados de Londres à Síria. O que sabemos — e o que jamais saberemos — sobre ele?",
+  "excerpt": "O mitraísmo foi um dos cultos mais populares de Roma entre os séculos um e quatro, e não deixou uma única linha de doutrina. Tudo o que sabemos vem de cavernas, relevos e inscrições.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": [
+    "Mitraísmo",
+    "Roma antiga",
+    "cultos de mistério",
+    "tauroctonia",
+    "religião romana",
+    "arqueologia"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Século I ao século IV d.C.",
+  "location": "Império Romano",
+  "civilization": "Roma antiga",
+  "culture": "Romana",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "misterios-de-eleusis",
+    "zoroastro-ahura-mazda",
+    "como-funcionava-o-oraculo-de-delfos"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Mithraism",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Mithraism",
+      "note": "Panorama do culto: cronologia, mitreus, graus de iniciação e estado atual do debate acadêmico, com bibliografia."
+    },
+    {
+      "title": "The Roman Cult of Mithras: The God and His Mysteries",
+      "type": "book",
+      "author": "Manfred Clauss",
+      "note": "Síntese de referência sobre o culto a partir da evidência arqueológica e epigráfica, em tradução inglesa de 2000."
+    },
+    {
+      "title": "The Mysteries of Mithra",
+      "type": "book",
+      "author": "Franz Cumont",
+      "note": "Obra clássica de 1903 que formulou a tese da origem persa; hoje lida como documento historiográfico, com as teses revistas pela pesquisa posterior."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-que-se-sabe",
+      "title": "O que as pedras contam",
+      "level": "evidence",
+      "body": "O mitraísmo não deixou evangelhos, cartas nem tratados. Deixou salas. Por todo o Império — do forte de Housesteads, na muralha de Adriano, a Dura-Europos, na Síria, passando por um mitreu sob a basílica de São Clemente, em Roma — os arqueólogos encontraram a mesma planta: uma sala estreita e sem janelas, feita para parecer uma caverna, com bancos corridos nas laterais e, ao fundo, sempre a mesma imagem: Mitras sacrificando um touro, a chamada tauroctonia.\r\n\r\nA repetição é o dado mais sólido do culto. **Centenas de relevos da tauroctonia, do Danúbio à Britânia, mostram a mesma cena com os mesmos acompanhantes**: o cão, a serpente, o corvo, o escorpião, o Sol e a Lua. Havia refeição comunitária — taças e restos de banquetes aparecem nos mitreus —, o culto concentrou-se nos séculos dois e três e teve força especial entre soldados e funcionários da administração imperial. Tudo isso é evidência, gravada em pedra ou escavada do chão."
+    },
+    {
+      "id": "os-graus",
+      "title": "Sete degraus dentro da caverna",
+      "level": "evidence",
+      "body": "Sabemos que havia hierarquia de iniciados porque as inscrições a listam. Um mosaico e uma inscrição do mitreu de Santa Prisca, em Roma, nomeiam sete graus: Corvo, Noivo, Soldado, Leão, Persa, Mensageiro do Sol e Pai. Afrescos de um mitreu em Cápua mostram procissões de iniciados com máscaras e insígnias correspondentes a esses graus, e o grau máximo, o Pai, parece ter dirigido cada comunidade.\r\n\r\nAté aqui, o terreno é firme. O que cada grau fazia, que juramentos prestava e que provas enfrentava já é terreno movediço: **nenhum ritual foi descrito por quem o viveu, e os autores cristãos que atacaram o culto — como Tertuliano — escreviam polêmica, não etnografia.** Reconstituições detalhadas das cerimônias, comuns em livros populares, são montagens modernas sobre poucas pistas antigas."
+    },
+    {
+      "id": "a-questao-persa",
+      "title": "Vem da Pérsia? A pergunta que virou o campo do avesso",
+      "level": "interpretation",
+      "body": "Durante quase um século, a resposta padrão foi sim: o belga Franz Cumont, em 1903, apresentou o mitraísmo como a versão romana do culto persa a Mitra, trazida por soldados vindos do Oriente. A tese dominou os manuais por gerações — e ruiu no congresso de Manchester de 1971, quando arqueólogos e historiadores confrontaram a hipótese com as pedras. Não há continuidade de templos, ritos ou iconografia entre o Mitra persa dos textos zoroastristas e o Mitras da tauroctonia. As datas também não ajudam: o culto romano aparece de repente, no final do século um, sem ancestrais diretos.\r\n\r\nA leitura mais aceita hoje, associada a pesquisadores como David Ulansey e Roger Beck, inverte a seta: **o mitraísmo seria uma criação do mundo romano, que tomou de empréstimo um nome oriental prestigioso para um mistério novo** — possivelmente ligado à astronomia, já que a tauroctonia pode ser lida como mapa do céu. É hipótese forte, mas hipótese: sem textos do culto, nenhuma origem pode ser provada."
+    },
+    {
+      "id": "o-fim",
+      "title": "Por que desapareceu",
+      "level": "evidence",
+      "body": "O mitraísmo não foi proibido num dia nem derrotado num debate. Ele definhou ao longo do século quatro, à medida que o cristianismo ganhava apoio imperial — e há um motivo estrutural para isso que as pedras sugerem: o culto parece ter admitido apenas homens, ligado a quartéis e à administração, sem a rede de famílias e comunidades que sustentava as igrejas. Alguns mitreus foram destruídos ou ocupados por cristãos, outros simplesmente abandonados.\r\n\r\nO que MYTOS sustenta: é fato a planta dos mitreus, a tauroctonia repetida, os sete graus e a cronologia. É interpretação a origem — romana com nome oriental, na leitura atual — e é especulação qualquer descrição detalhada de cerimônias. O culto que mais cresceu sem escrever uma linha continua sendo, dois mil anos depois, um mistério que respeita o próprio nome."
+    }
+  ]
+}

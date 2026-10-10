@@ -1,0 +1,71 @@
+{
+  "id": "artigo-labirinto-antiguidade",
+  "slug": "o-simbolismo-do-labirinto-na-antiguidade",
+  "title": "O simbolismo do labirinto na Antiguidade: de Cnossos às igrejas medievais",
+  "question": "O mesmo desenho aparece em moedas cretenses, mosaicos romanos e no chão de catedrais. O que o labirinto significou em cada época — e o que inventaram sobre ele?",
+  "excerpt": "Do palácio de Cnossos ao labirinto de Chartres, um símbolo de três mil anos atravessou Grécia, Roma e Idade Média — mudando de sentido a cada parada, sem jamais perder a forma.",
+  "contentType": "historical",
+  "categorySlug": "simbolos",
+  "tags": [
+    "labirinto",
+    "Minotauro",
+    "Cnossos",
+    "Chartres",
+    "símbolos",
+    "mosaicos romanos"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Idade do Bronze ao século XIII d.C.",
+  "location": "Mediterrâneo e Europa",
+  "civilization": "Creta, Grécia, Roma e Europa medieval",
+  "culture": "Mediterrânica",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "prometeu-e-o-fogo",
+    "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz",
+    "sao-dionisio-o-santo-sem-cabeca"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Labyrinth",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Labyrinth",
+      "note": "História do símbolo de Cnossos aos labirintos de catedral, com bibliografia."
+    },
+    {
+      "title": "Chartres Cathedral labyrinth (ficha oficial)",
+      "type": "institution",
+      "publisher": "Amis de la Cathédrale de Chartres",
+      "url": "https://www.cathedrale-chartres.org/",
+      "note": "Informações sobre o labirinto da nave de Chartres, do início do século treze."
+    }
+  ],
+  "sections": [
+    {
+      "id": "cnossos",
+      "title": "O palácio que virou labirinto",
+      "level": "evidence",
+      "body": "A palavra labyrinthos aparece pela primeira vez em tabuletas micênicas em Linear B, designando um lugar — e os gregos posteriores a ligaram ao palácio de Cnossos, em Creta, com seus corredores e pátios emaranhados. O mito dá o resto: o rei Minos manda o artesão Dédalo construir um labirinto para prender o Minotauro, meio homem e meio touro; Teseu entra com o fio de Ariadne, mata o monstro e sai. Moedas de Cnossos dos séculos cinco a um antes de Cristo estampam o labirinto como emblema da cidade.\r\n\r\n**A arqueologia confirma o palácio e o emblema, mas nenhum labirinto subterrâneo foi encontrado em Creta.** O labirinto minoico é, no estado da evidência, mito sobre arquitetura real — não arquitetura real."
+    },
+    {
+      "id": "roma",
+      "title": "Mosaicos para pisar",
+      "level": "evidence",
+      "body": "Em Roma, o labirinto vira decoração de chão: dezenas de mosaicos em vilas e termas, da Britânia ao norte da África, trazem o desenho unicursal — um caminho único, sem bifurcações — muitas vezes com Teseu e o Minotauro no centro. Não há culto nem ritual associado nos textos: **o labirinto romano parece ter sido emblema de perícia, proteção e virtuosismo do artesão**, algo para admirar com os pés."
+    },
+    {
+      "id": "chartres",
+      "title": "O caminho de joelhos em Chartres",
+      "level": "evidence",
+      "body": "Por volta de 1200, a catedral de Chartres instalou na nave um labirinto de treze metros de diâmetro, em pedra clara e escura. Fiéis o percorriam de joelhos como peregrinação substituta — uma Jerusalém simbólica para quem não podia viajar. Dezenas de igrejas francesas e italianas copiaram o modelo; a maioria foi destruída nos séculos seguintes por atrapalhar o trânsito das procissões.\r\n\r\n**Nenhum documento medieval explica oficialmente o sentido, e é aí que nascem as leituras modernas**: caminho da salvação, útero, mapa do cosmos, resto de paganismo. Todas são interpretações posteriores — plausíveis, algumas, mas sem lastro em texto medieval."
+    },
+    {
+      "id": "o-que-fica",
+      "title": "Um desenho, três vidas",
+      "level": "opinion",
+      "body": "É fato a sequência: emblema cretense, mosaico romano, devoção medieval — a mesma forma unicursal atravessando dois milênios. É interpretação cada sentido atribuído: prisão do monstro, virtuosismo do artesão, peregrinação de joelhos.\r\n\r\nO labirinto sobrevive porque sua forma é ambígua por construção: caminho único que parece confuso, centro que se alcança sem escolha. **Cada época olhou para o mesmo desenho e viu o seu próprio enigma — e o desenho, paciente, aceitou todos.**"
+    }
+  ]
+}

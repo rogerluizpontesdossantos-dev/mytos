@@ -1,0 +1,66 @@
+{
+  "id": "artigo-textos-piramides",
+  "slug": "os-textos-das-piramides-o-livro-mais-antigo-do-egito",
+  "title": "Os Textos das Pirâmides: o livro religioso mais antigo do mundo",
+  "question": "Trezentos anos antes de qualquer Bíblia, as paredes de uma pirâmide já estavam cobertas de feitiços. O que dizem os textos mais antigos do Egito — incluindo um hino em que o rei come os deuses?",
+  "excerpt": "Gravados nas pirâmides de Saqqara por volta de 2350 antes de Cristo, os Textos das Pirâmides são o corpus religioso mais antigo da humanidade — oitocentas fórmulas para transformar um rei morto em estrela.",
+  "contentType": "religion",
+  "categorySlug": "literatura",
+  "tags": [
+    "Textos das Pirâmides",
+    "Egito",
+    "Unas",
+    "Saqqara",
+    "religião egípcia",
+    "textos funerários"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Reino Antigo, cerca de 2350 a 2150 a.C.",
+  "location": "Saqqara, Egito",
+  "civilization": "Egito do Reino Antigo",
+  "culture": "Egípcia",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "como-funcionava-o-julgamento-dos-mortos",
+    "mortos-e-mundos-paralelos",
+    "todas-as-religioes-vieram-de-antes"
+  ],
+  "relatedBooks": [
+    "livro-egito-budge"
+  ],
+  "sources": [
+    {
+      "title": "Pyramid Texts",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_Texts",
+      "note": "História da descoberta por Maspero, conteúdo e relação com os Textos dos Sarcófagos e o Livro dos Mortos."
+    },
+    {
+      "title": "The Pyramid Texts (tradução, Faulkner)",
+      "type": "book",
+      "author": "R. O. Faulkner",
+      "note": "Tradução de referência das fórmulas, incluindo o Hino Canibal."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-descoberta",
+      "title": "Paredes que falam",
+      "level": "evidence",
+      "body": "Em 1880, o egiptólogo Gaston Maspero entrou na pirâmide do faraó Unas, em Saqqara, e encontrou as paredes cobertas de colunas de hieróglifos pintados de azul. Era a primeira vez que uma pirâmide revelava textos no interior — e os mais antigos escritos religiosos da humanidade então conhecidos: cerca de oitocentas fórmulas destinadas a garantir que o rei morto subisse ao céu, se juntasse aos deuses e escapasse dos perigos do além.\r\n\r\n**Os textos são trezentos anos anteriores a qualquer outro corpus religioso conservado e foram gravados por volta de 2350 antes de Cristo.** Depois de Unas, os sucessores copiaram e ampliaram o repertório em suas próprias pirâmides, até o fim do Reino Antigo."
+    },
+    {
+      "id": "o-hino",
+      "title": "O rei que come os deuses",
+      "level": "evidence",
+      "body": "A fórmula mais famosa — e mais perturbadora — é o chamado Hino Canibal, das pirâmides de Unas e Teti. Nele, o rei morto caça os deuses, os cozinha, come sua carne e bebe seu sangue para absorver-lhes o poder e a vida eterna. Egiptólogos debatem há um século se o texto descreve um rito arcaico real, uma metáfora da supremacia real ou uma fórmula de apropriação mágica de poder.\r\n\r\n**O que não se discute é o texto: ele está lá, gravado na pedra, e é a prova de que a religião egípcia mais antiga era mais áspera — e mais estranha — do que a imagem serena dos templos sugere.**"
+    },
+    {
+      "id": "a-heranca",
+      "title": "O ancestral de todos os livros dos mortos",
+      "level": "evidence",
+      "body": "Os Textos das Pirâmides não morreram com o Reino Antigo: foram copiados e adaptados nos Textos dos Sarcófagos do Reino Médio e, depois, no Livro dos Mortos do Reino Novo — o mesmo que o artigo sobre Hunefer examina. É uma linhagem textual de mil anos, da parede da pirâmide ao papiro do escriba.\r\n\r\nO que MYTOS sustenta: é fato a descoberta, a datação, o conteúdo e a descendência textual. É interpretação cada leitura do Hino Canibal — e é erro tratar os textos como teologia sistemática: são fórmulas práticas, acumuladas por gerações de sacerdotes, para um único passageiro. **O livro religioso mais antigo do mundo não explica o universo. Ensina um rei a não morrer.**"
+    }
+  ]
+}

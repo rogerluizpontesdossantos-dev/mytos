@@ -1,0 +1,77 @@
+{
+  "id": "artigo-inanna-descida",
+  "slug": "a-descida-de-inanna-ao-submundo",
+  "title": "A descida de Inanna ao submundo: o mito sumério mais completo que sobreviveu",
+  "question": "Uma deusa desce ao mundo dos mortos, é despida em sete portões e morre. Como esse texto de quatro mil anos chegou até nós?",
+  "excerpt": "A descida de Inanna ao submundo é o mito sumério mais longo e completo que a arqueologia recuperou: sete portões, uma morte, um resgate negociado e um final que divide os estudiosos até hoje.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": [
+    "Inanna",
+    "mitologia suméria",
+    "Ereshkigal",
+    "Dumuzi",
+    "Mesopotâmia",
+    "textos antigos"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Terceira Dinastia de Ur e período paleobabilônico, cerca de 2100 a 1600 a.C.",
+  "location": "Mesopotâmia",
+  "civilization": "Suméria e Babilônia",
+  "culture": "Suméria",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "enuma-elish-marduk-tiamat",
+    "o-diluvio-de-gilgamesh",
+    "mortos-e-mundos-paralelos"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Inanna's descent to the nether world (tradução do texto sumério, ETCSL t.1.8.1.4)",
+      "type": "primary",
+      "publisher": "Electronic Text Corpus of Sumerian Literature, Universidade de Oxford",
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.8.1.4",
+      "note": "Tradução em inglês do poema sumério a partir das tabuletas cuneiformes."
+    },
+    {
+      "title": "Descent of Inanna into the Underworld",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Descent_of_Inanna_into_the_Underworld",
+      "note": "Panorama das duas versões do mito, da reconstrução epigráfica e das interpretações acadêmicas, com bibliografia."
+    },
+    {
+      "title": "Inanna, Queen of Heaven and Earth",
+      "type": "book",
+      "author": "Diane Wolkstein e Samuel Noah Kramer",
+      "note": "Tradução comentada dos poemas de Inanna, incluindo a descida ao submundo."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-mito",
+      "title": "Do que o poema trata",
+      "level": "evidence",
+      "body": "Inanna, deusa do amor e da guerra, decide descer ao Kur, o mundo dos mortos governado por sua irmã Ereshkigal. Antes de partir, ela instrui sua serva Ninshubur sobre o que fazer caso não retorne: pedir ajuda aos grandes deuses. A descida atravessa sete portões, e em cada um deles o guardião Neti retira uma peça das vestes e dos adornos da deusa, até que ela chega nua diante da irmã.\r\n\r\nEreshkigal recebe Inanna com o chamado olhar da morte, e a deusa morre: seu corpo é pendurado num gancho. Passados três dias, Ninshubur cumpre as instruções e recorre aos deuses. Apenas Enki, deus da sabedoria e das águas, responde: ele cria dois seres, o galatura e o kurgara, e lhes entrega o alimento e a água da vida para ressuscitar Inanna. **O texto é explícito em cada etapa, e é por isso que os estudiosos o tratam como fonte primária da religião suméria, não como resumo tardio.**"
+    },
+    {
+      "id": "o-preco",
+      "title": "Ninguém sai do submundo de graça",
+      "level": "evidence",
+      "body": "Ressuscitada, Inanna pode subir, mas os demônios do submundo exigem um substituto: ninguém deixa o Kur sem entregar alguém em troca. A deusa encontra primeiro Ninshubur, depois outros servidores fiéis, e poupa todos. Ao chegar em casa, porém, encontra Dumuzi, seu esposo, sentado no trono em festa em vez de lamentar sua morte. Inanna o entrega aos demônios com o mesmo olhar da morte que recebera.\r\n\r\nA irmã de Dumuzi, Geshtinanna, intercede, e o desfecho divide o ano entre os dois: Dumuzi passa metade do ano no submundo e Geshtinanna a outra metade. **Essa alternância semestral é o ponto do poema que mais alimentou leituras sobre o ciclo das estações**, embora o texto nunca diga isso diretamente."
+    },
+    {
+      "id": "a-reconstrucao",
+      "title": "Como um texto em pedaços virou um poema inteiro",
+      "level": "evidence",
+      "body": "O poema não chegou até nós num único manuscrito. O que os museus guardam são dezenas de tabuletas fragmentadas, escritas em sumério, copiadas por escribas ao longo de séculos. A versão acadiana, mais curta, onde a deusa se chama Ishtar, foi descoberta e traduzida ainda na década de 1860. A existência da versão suméria, mais longa e mais antiga, só foi estabelecida no início do século vinte, e foram necessários cerca de cinquenta anos de trabalho epigráfico para reconstruir o texto completo a partir dos fragmentos.\r\n\r\nEsse detalhe importa. Quando um artigo popular cita um verso da descida de Inanna, esse verso passou por escribas antigos, por milênios enterrado, por escavação, por catalogação em museu e por décadas de comparação entre fragmentos antes de chegar à tradução. **Nada no mito é achado pronto: cada linha é uma reconstrução documentada.**"
+    },
+    {
+      "id": "o-que-dividem",
+      "title": "O que os estudiosos ainda discutem",
+      "level": "interpretation",
+      "body": "Duas leituras dominam o debate acadêmico. A primeira, associada ao historiador Thorkild Jacobsen, vê no mito uma alegoria do ciclo das estações: a morte e o retorno de Dumuzi espelhariam a seca e a cheia, a dormência e o renascimento da vegetação na Mesopotâmia. A segunda, desenvolvida por pesquisadoras como Dina Katz, lê a segunda metade do poema como a fundação mítica de um rito funerário: a morte glorificada de Dumuzi, causada por uma deusa, daria sentido à morte humana como passagem de uma forma de vida a outra, em vez de apagamento puro.\r\n\r\nHá ainda uma terceira camada de leitura, moderna: no século vinte, teóricos da psicanálise usaram a descida de Inanna como ilustração de processos psíquicos, e artistas a transformaram em música e coreografia. Essas apropriações dizem mais sobre o nosso tempo do que sobre a Suméria, e convém separá-las do que as tabuletas registram.\r\n\r\nO que MYTOS sustenta: é fato o enredo, os sete portões, a morte, o resgate por Enki e o substituto exigido. É interpretação, e em aberto, se o poema explica as estações, funda um rito funerário ou faz as duas coisas ao mesmo tempo."
+    }
+  ]
+}

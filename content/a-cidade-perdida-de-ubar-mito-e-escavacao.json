@@ -1,0 +1,64 @@
+{
+  "id": "artigo-cidade-ubar",
+  "slug": "a-cidade-perdida-de-ubar-mito-e-escavacao",
+  "title": "Ubar, a Atlântida das Areias: como satélites e escavação testaram uma lenda",
+  "question": "Uma cidade rica engolida pelo deserto por castigo divino. Em 1992, manchetes anunciaram que ela fora encontrada. O que a arqueologia realmente achou?",
+  "excerpt": "A lenda de Ubar atravessou o Corão, as Mil e Uma Noites e o explorador Bertram Thomas. Nos anos 1990, imagens de satélite levaram uma expedição ao sítio de Shisr, em Omã — e o debate continua.",
+  "contentType": "investigation",
+  "categorySlug": "lugares-misteriosos",
+  "tags": [
+    "Ubar",
+    "Arábia",
+    "arqueologia",
+    "Shisr",
+    "cidades perdidas",
+    "sensoriamento remoto"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Antiguidade ao século XX",
+  "location": "Sul da Arábia, Omã",
+  "civilization": "Arábia pré-islâmica",
+  "culture": "Árabe",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-mapa-de-vinland",
+    "sardis-a-cidade-que-o-ouro-fez-crescer",
+    "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Ubar",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Ubar",
+      "note": "História da lenda, da expedição de 1992 ao sítio de Shisr e do debate acadêmico sobre a identificação."
+    },
+    {
+      "title": "The Road to Ubar",
+      "type": "book",
+      "author": "Nicholas Clapp",
+      "note": "Relato da expedição que usou imagens de satélite para localizar rotas de caravanas e escavou Shisr."
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-lenda",
+      "title": "A cidade que Deus afundou",
+      "level": "tradition",
+      "body": "Na tradição islâmica, Ubar — ou Iram dos Pilares, citada no Corão — foi uma cidade de riqueza fabulosa, destruída por Deus como castigo pela arrogância de seus habitantes. As Mil e Uma Noites guardam versões da história, e viajantes europeus do século dezenove, como Bertram Thomas ao cruzar o Rub al-Khali, recolheram de beduínos relatos de ruínas engolidas pelas areias. **Como tradição, Ubar é riquíssima; como localização, era até os anos 1980 apenas um nome em histórias.**"
+    },
+    {
+      "id": "a-expedicao",
+      "title": "Satélites, caravanas e Shisr",
+      "level": "evidence",
+      "body": "No início dos anos 1990, o cineasta Nicholas Clapp, o arqueólogo Juris Zarins e o explorador Ranulph Fiennes usaram imagens de radar de satélite para mapear antigas rotas de caravanas de incenso sob as areias do sul de Omã. As rotas convergiam para um ponto: o oásis e forte de Shisr. A escavação revelou uma fortaleza com uma torre de calcário que desabara sobre uma caverna — afundada, literalmente, quando o teto da cavidade cedeu.\r\n\r\nA manchete de 1992 anunciou a Atlântida das Areias encontrada. **O que a escavação provou, de fato, foi mais modesto e mais interessante**: Shisr foi um entreposto real de comércio de incenso, ocupado por séculos, com uma torre que ruiu de forma dramática — matéria-prima plausível para a lenda, mas não prova de que Shisr seja a Ubar dos textos."
+    },
+    {
+      "id": "os-limites",
+      "title": "O que a identificação não prova",
+      "level": "interpretation",
+      "body": "Arqueólogos céticos, incluindo revisões posteriores da própria equipe, levantaram três limites. Primeiro, Shisr é pequeno para a cidade fabulosa das lendas — um forte de caravanas, não uma metrópole. Segundo, a datação da ocupação não ancora uma única destruição catastrófica correspondente ao relato. Terceiro, o nome Ubar não aparece em nenhuma inscrição do sítio: a ligação é por convergência de rotas e pela torre afundada, não por epigrafia.\r\n\r\nO que MYTOS sustenta: é fato a lenda, as rotas mapeadas por satélite e a escavação de Shisr com sua torre ruída. É hipótese, ainda em debate, que Shisr seja a Ubar da tradição. **A história de Ubar mostra a arqueologia funcionando direito: não confirmando lendas, mas encontrando sob elas um lugar real, menor e mais humano — e deixando a pergunta final em aberto.**"
+    }
+  ]
+}

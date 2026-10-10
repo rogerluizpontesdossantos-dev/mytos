@@ -1,0 +1,65 @@
+{
+  "id": "artigo-biblioteca-assurbanipal",
+  "slug": "a-biblioteca-de-assurbanipal-o-arquivo-de-ninive",
+  "title": "A biblioteca de Assurbanípal: o arquivo que salvou a Mesopotâmia do esquecimento",
+  "question": "Trinta mil tabuletas enterradas sob um palácio em chamas. Como a ambição de um rei assírio preservou Gilgamesh, o dilúvio e a criação do mundo?",
+  "excerpt": "Entre 668 e 627 antes de Cristo, o rei Assurbanípal reuniu em Nínive a maior coleção de tabuletas do mundo antigo. Sem ela, a literatura mesopotâmica teria se perdido.",
+  "contentType": "historical",
+  "categorySlug": "civilizacoes",
+  "tags": [
+    "Assurbanípal",
+    "Nínive",
+    "biblioteca",
+    "tabuletas cuneiformes",
+    "Assíria",
+    "arqueologia"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Século VII a.C., descoberta no século XIX",
+  "location": "Nínive, norte do Iraque atual",
+  "civilization": "Assíria",
+  "culture": "Assíria",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-diluvio-de-gilgamesh",
+    "gilgamesh-e-noe",
+    "a-epopeia-de-atrahasis-criacao-e-diluvio"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Library of Ashurbanipal",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+      "note": "História da coleção, da descoberta por Layard e Rassam e do conteúdo, com bibliografia."
+    },
+    {
+      "title": "Ashurbanipal's Library (página do projeto)",
+      "type": "museum",
+      "publisher": "Museu Britânico",
+      "url": "https://www.britishmuseum.org/collection/galleries/mesopotamia-ashurbanipal-library",
+      "note": "Apresentação da coleção guardada no Museu Britânico e da sua importância."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-rei-letrado",
+      "title": "O rei que sabia ler",
+      "level": "evidence",
+      "body": "Assurbanípal, rei da Assíria entre 668 e 627 antes de Cristo, gabava-se numa inscrição de saber ler as tabuletas — feito raro entre reis, que delegavam a escrita aos escribas. Ele enviou emissários a templos e cidades de todo o império com ordens de copiar e enviar textos: presságios, hinos, dicionários, medicina, astronomia, mitos. O resultado, guardado em salas do palácio de Nínive, foi a maior coleção organizada de textos do mundo antigo: cerca de trinta mil tabuletas e fragmentos.\r\n\r\n**A biblioteca não era pública nem universal: era o arquivo de trabalho de um império que lia presságios no fígado de ovelhas antes de cada batalha.** Mas a ambição totalizante do rei — copiar tudo — acabou preservando o que os templos, sozinhos, teriam perdido."
+    },
+    {
+      "id": "o-incendio",
+      "title": "O incêndio que salvou tudo",
+      "level": "evidence",
+      "body": "Em 612 antes de Cristo, uma coalizão de babilônios e medos tomou Nínive e incendiou o palácio. O fogo, que destruiria papiros ou pergaminhos, cozinhou as tabuletas de argila — endurecendo-as e preservando a escrita. Vinte e quatro séculos depois, os escavadores Austen Henry Layard e Hormuzd Rassam, nas décadas de 1840 e 1850, desenterraram as salas do arquivo e enviaram as tabuletas ao Museu Britânico.\r\n\r\nFoi ali, em 1872, que o jovem assiriólogo George Smith, limpando um fragmento, leu a história de um dilúvio assombrosamente parecida com a do Gênesis — a Tabuleta Onze de Gilgamesh. **A descoberta, anunciada diante do primeiro-ministro Gladstone, fundou a assiriologia moderna e provou que as histórias bíblicas tinham ancestrais mesopotâmicos.**"
+    },
+    {
+      "id": "o-que-fica",
+      "title": "O que Nínive guardou para nós",
+      "level": "evidence",
+      "body": "Sem a biblioteca de Assurbanípal, não teríamos a versão mais completa de Gilgamesh, nem o Enuma Elish, nem a descida de Ishtar ao submundo, nem milhares de presságios, cartas e contratos que recompõem a vida assíria. O projeto atual do Museu Britânico de digitalização e reconstituição dos fragmentos continua juntando pedaços — literalmente, como um quebra-cabeça de trinta mil peças.\r\n\r\nO que MYTOS sustenta: é fato a coleção, o incêndio preservador, a descoberta vitoriana e o conteúdo. **A ironia que o artigo registra é documentada, não poética: o império mais temido do Oriente Médio salvou sua memória porque um rei quis ler presságios, e porque os inimigos que o queimaram cozinharam a argila no ponto certo.**"
+    }
+  ]
+}

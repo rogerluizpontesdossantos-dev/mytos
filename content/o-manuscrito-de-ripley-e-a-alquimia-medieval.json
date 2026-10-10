@@ -1,0 +1,65 @@
+{
+  "id": "artigo-ripley-alquimia",
+  "slug": "o-manuscrito-de-ripley-e-a-alquimia-medieval",
+  "title": "O Manuscrito de Ripley: o poema alquímico que virou história em quadrinhos medieval",
+  "question": "Um pergaminho de seis metros, cheio de dragões, sapos e reis nus. O que um alquimista inglês do século quinze realmente escreveu — e o que inventaram sobre ele?",
+  "excerpt": "O Ripley Scroll, copiado por volta de 1700 a partir de um original do século quinze, é o manuscrito alquímico mais visual da Inglaterra — e um dos mais mal interpretados.",
+  "contentType": "artifact",
+  "categorySlug": "idade-media",
+  "tags": [
+    "alquimia",
+    "manuscritos medievais",
+    "George Ripley",
+    "Ripley Scroll",
+    "símbolos",
+    "Inglaterra medieval"
+  ],
+  "publicationDate": "2026-10-11",
+  "editorial": true,
+  "historicalPeriod": "Século XV, com cópias do século XVII",
+  "location": "Inglaterra",
+  "civilization": "Europa medieval",
+  "culture": "Inglesa",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "o-que-um-bestiario-fazia",
+    "manuscrito-voynich-o-livro-indecifravel",
+    "sao-dionisio-o-santo-sem-cabeca"
+  ],
+  "relatedBooks": [],
+  "sources": [
+    {
+      "title": "Ripley Scroll",
+      "type": "specialized",
+      "url": "https://en.wikipedia.org/wiki/Ripley_Scroll",
+      "note": "História do manuscrito, das cópias existentes e do conteúdo do poema alquímico."
+    },
+    {
+      "title": "Ripley Scrolls (coleção digital, Beinecke Library)",
+      "type": "primary",
+      "publisher": "Biblioteca Beinecke, Universidade Yale",
+      "url": "https://collections.library.yale.edu/catalog/?q=ripley+scroll",
+      "note": "Exemplares digitalizados do pergaminho, com imagens das pinturas."
+    }
+  ],
+  "sections": [
+    {
+      "id": "o-objeto",
+      "title": "Um pergaminho que se lê como filme",
+      "level": "evidence",
+      "body": "O exemplar mais famoso do Ripley Scroll tem cerca de seis metros de comprimento: um rolo de pergaminho pintado que se desenrola de cima a baixo como uma narrativa visual. Há um dragão, um sapo inchado, um rei e uma rainha nus, um homem dentro de um vaso de vidro, fontes, torres e o mar. Entre as imagens corre um poema em inglês medieval, atribuído a George Ripley, cônego de Bridlington que viveu no século quinze.\r\n\r\nExistem cerca de vinte e três cópias conhecidas, guardadas em bibliotecas como a Bodleiana, a British Library e a Beinecke de Yale — quase todas produzidas por volta de 1700, duzentos anos depois do suposto original. **Nenhum manuscrito autógrafo de Ripley sobreviveu, e a própria atribuição é tradição, não certeza documental.**"
+    },
+    {
+      "id": "o-que-diz",
+      "title": "O que o poema realmente ensina",
+      "level": "evidence",
+      "body": "Lido com atenção, o poema é um manual de alquimia em verso: descreve a preparação da pedra filosofal em etapas — putrefação, purificação, conjunção — usando a linguagem cifrada típica da arte, onde o dragão é a matéria bruta, o sapo é a putrefação e o casamento do rei com a rainha é a união dos princípios opostos. Não há invocação de demônios, pacto satânico ou receita de ouro instantâneo: há um processo longo, moralizado e religioso, em que o alquimista deve ser puro para que a obra funcione.\r\n\r\n**Esse é o ponto que a cultura popular mais distorce.** A alquimia de Ripley era uma disciplina devota, escrita por um cônego agostiniano, que via na transformação dos metais um espelho da transformação da alma. O ocultismo vitoriano e a internet transformaram o pergaminho em grimório de magia negra — leitura que o texto não sustenta."
+    },
+    {
+      "id": "limites",
+      "title": "Os limites do que se pode afirmar",
+      "level": "interpretation",
+      "body": "Três cautelas se impõem, e as três vêm da pesquisa acadêmica sobre o manuscrito. Primeiro, a data: as cópias ilustradas são de cerca de 1700, e não se sabe quanto das pinturas reproduz um original do século quinze e quanto é invenção dos copistas seiscentistas. Segundo, o autor: o poema circula sob o nome de Ripley, mas a crítica textual nunca confirmou a autoria com documentos. Terceiro, o sentido: cada imagem admite várias leituras — o sapo pode ser putrefação, mas também pode ser apenas o que um copista achou que putrefação parecia.\r\n\r\nO que MYTOS sustenta: é fato a existência das cópias, o conteúdo geral do poema e a linguagem simbólica da alquimia. É interpretação cada decodificação específica de imagem — e é invenção moderna a aura de magia negra. **O pergaminho mais misterioso da alquimia inglesa é, no fundo, um livro de receitas devotas que o tempo transformou em enigma.**"
+    }
+  ]
+}
