@@ -41,6 +41,18 @@ export default function EditorialFigure({
           } as React.CSSProperties
         }
       >
+        {/* Modern first: WebP quando declarado e suportado; o fallback é o
+            JPEG/PNG do registro, sempre presente. */}
+        {image.localSmWebp ? (
+          <source
+            media="(max-width: 767px)"
+            type="image/webp"
+            srcSet={image.localSmWebp}
+          />
+        ) : null}
+        {image.localWebp ? (
+          <source type="image/webp" srcSet={image.localWebp} />
+        ) : null}
         <source media="(max-width: 767px)" srcSet={image.localSm} />
         <img
           src={image.local}

@@ -146,6 +146,14 @@ export interface EditorialImage {
   local: string;
   /** Caminho local da versão mobile. */
   localSm: string;
+  /**
+   * Variantes WebP (opcionais): geradas pelo `optimize-images.mjs` apenas
+   * quando ≥10% menores que o JPEG/PNG equivalente. O `<picture>` do
+   * `EditorialFigure` as oferece primeiro; sem suporte no navegador (ou
+   * sem o arquivo), o fallback JPEG/PNG acima é usado — nada quebra.
+   */
+  localWebp?: string;
+  localSmWebp?: string;
   /** Dimensões da versão web, em pixels. */
   width: number;
   /** Dimensões da versão web, em pixels. */
