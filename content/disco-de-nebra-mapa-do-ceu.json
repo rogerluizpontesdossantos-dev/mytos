@@ -1,0 +1,52 @@
+{
+  "id": "artigo-nebra",
+  "slug": "disco-de-nebra-mapa-do-ceu",
+  "title": "O Disco de Nebra: O Céu de Bronze Mais Antigo Já Encontrado",
+  "question": "O que representa o Disco de Nebra, um objecto de bronze de quase quatro mil anos, e será que ele era mesmo um instrumento para ler o céu?",
+  "excerpt": "Encontrado na Alemanha e datado de cerca de 1600 a.C., o Disco de Nebra mostra o sol, a lua e um aglomerado de estrelas em ouro. O que está documentado, o que é aceite pelos arqueólogos e o que permanece debate aberto.",
+  "contentType": "artifact",
+  "categorySlug": "artefatos",
+  "tags": ["Disco de Nebra", "Idade do Bronze", "arqueologia", "astronomia antiga", "Alemanha", "Pleiades"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Aproximadamente 1600 a.C. (início da Idade do Bronze central na Europa)",
+  "location": "Mittelberg, perto de Nebra, Saxónia-Anhalt, Alemanha",
+  "civilization": "Cultura de Unetice (Europa central)",
+  "culture": "Centro-europeia da Idade do Bronze",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["a-maquina-grega-que-ninguem-explicava", "todas-as-religioes-vieram-de-antes"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Nebra sky disc", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Nebra_sky_disc", "note": "Estado da investigação: contexto de achado, análise metalúrgica, iconografia e o debate sobre a sua função astronómica." },
+    { "title": "Nebra sky disc (verbete)", "type": "academic", "url": "https://www.britannica.com/topic/Nebra-sky-disc", "note": "Apresentação geral da peça e do seu significado como um dos registos de observação celeste mais antigos da Europa." },
+    { "title": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt", "type": "specialized", "url": "https://www.lda.sachsen-anhalt.de/en/nebra-sky-disc/", "note": "Página oficial da autoridade arqueológica responsável pela custódia e estudo do disco." }
+  ],
+  "sections": [
+    {
+      "id": "o-objecto",
+      "title": "Um disco de bronze e ouro",
+      "level": "evidence",
+      "body": "O Disco de Nebra é um objecto de bronze, com cerca de trinta centímetros de diâmetro, ornamentado com aplicações de ouro. Entre as figuras representadas contam-se um disco — interpretado como o sol ou a lua cheia —, um crescente e um conjunto de pontos que os especialistas identificam com as Plêiades, um grupo de estrelas muito visível no céu nocturno.\r\n\r\n**Estas não são suposições: resultam de análises feitas ao objecto.** A datação, obtida pela composição do bronze e pelo contexto do achado, aponta para cerca de 1600 a.C., o que torna o disco um dos retratos do céu mais antigos que se conhecem na Europa."
+    },
+    {
+      "id": "achado",
+      "title": "Tesouro, lápide e mercado clandestino",
+      "level": "evidence",
+      "body": "A história do achado é quase tão notável como o objecto. O disco foi encontrado em 1999 por escavadores clandestinos numa colina perto de Nebra, na região da Saxónia-Anhalt. Levado a circular ilegalmente, só foi recuperado em 2002 numa operação conjunta das autoridades, juntamente com outras peças do mesmo tesouro, entre elas duas espadas e um bracelete.\r\n\r\nPor ter saído do solo sem registo, o seu contexto original nunca pôde ser estudado com rigor. Isso é uma limitação real: **sabe-se o que é, mas não com certeza como era usado**, porque faltou a escavação que documentaria o lugar exacto e o que o acompanhava."
+    },
+    {
+      "id": "funcao",
+      "title": "Um instrumento para o céu?",
+      "level": "interpretation",
+      "body": "A interpretação mais divulgada é a de que o disco combinava o calendário lunar com o solar. A ideia, defendida sobretudo pelo arqueólogo Harald Meller, é que os arcos laterais marcavam o ângulo do sol no horizonte ao longo do ano, permitindo corrigir o desfasamento entre o ano lunar e o solar — um problema prático para quem vive da agricultura.\r\n\r\nA leitura é plausível e foi decisiva para a fama da peça, mas **nem todos os detalhes são consensuais.** Alguns investigadores propõam funções diferentes ou vêem certas marcas como acrescentos posteriores, o que mostra que a interpretação continua viva, e não encerrada."
+    },
+    {
+      "id": "debate",
+      "title": "O que se pode afirmar com segurança",
+      "level": "hypothesis",
+      "body": "Vale separar camadas. É facto que o disco existe, que é antigo e que representa corpos celestes. É bem aceite que reflecte uma atenção ao céu, algo comum a muitas sociedades agrícolas da Idade do Bronze. É já hipótese — ainda que fundamentada — o seu uso preciso como instrumento de cálculo astronómico.\r\n\r\nUm pequeno grupo de vozes chegou a levantar dúvidas sobre a autenticidade da peça, mas os testes científicos e o consenso dominante descartaram-nas. **O disco é considerado genuíno pela esmagadora maioria dos especialistas.** O que permanece em aberto não é se é real, mas o sentido exacto dos seus símbolos — e é aí que a investigação continua."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

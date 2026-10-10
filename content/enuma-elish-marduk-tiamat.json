@@ -1,0 +1,58 @@
+{
+  "id": "artigo-enuma-elish",
+  "slug": "enuma-elish-marduk-tiamat",
+  "title": "Enuma Elish: o combate de Marduk contra Tiamat",
+  "question": "O que conta o grande poema da Babilónia sobre a criação do mundo, e porque é que um deus tem de lutar contra um monstro para que ela aconteça.",
+  "excerpt": "O Enuma Elish é o poema babilónico da criação: Tiamat, o mar primordial, marcha contra os deuses, e Marduk só aceita enfrentá-la em troca da realeza absoluta. O que o texto diz e porque é que a sua estrutura ecoa em mitos de outras terras.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": ["Enuma Elish", "Marduk", "Tiamat", "Babilónia", "mitologia mesopotâmica", "criação"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Segunda metade do segundo milénio a.C.; cópias até ao século II a.C.",
+  "location": "Babilónia, Mesopotâmia (atual Iraque)",
+  "civilization": "Mesopotâmia",
+  "culture": "Babilónica",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Enuma Elish", "type": "specialized", "url": "https://en.wikipedia.org/wiki/En%C3%BBma_Eli%C5%A1", "note": "Ficha que resume o enredo por tabuletas, a composição em sete tabuletas e o papel de Marduk. Reúne as traduções usadas e o debate sobre a data e o uso no ritual de Ano Novo (akitu)." },
+    { "title": "Babylonian Creation Myths", "type": "academic", "author": "W. G. Lambert", "note": "Recolha e tradução anotada dos textos babilónicos da criação. Obra académica de base para o Enuma Elish e para o combate com Tiamat, com variantes e tabuletas recuperadas." },
+    { "title": "A Dictionary of Ancient Near Eastern Mythology (verbete Tiamat)", "type": "academic", "author": "Gwendolyn Leick", "note": "Verbete que trata Tiamat como o mar primordial e discute a sua identificação com as águas salgadas, separando a personagem das leituras posteriores." }
+  ],
+  "sections": [
+    {
+      "id": "o-poema",
+      "title": "O que é o Enuma Elish",
+      "level": "evidence",
+      "body": "O Enuma Elish é o poema da criação da Babilónia, e toma o nome das primeiras palavras do texto, que significam «quando no alto». É uma obra longa em acádio, conservada em tabuletas de argila. A versão mais completa atravessou os milénios em cópias de bibliotecas reais — a mais célebre saiu da de Assurbanípal, em Nínive, e está hoje no Museu Britânico.\r\n\r\nO título não é antigo: chamava-se pelo seu início, como era hábito. A sua importância é difícil de exagerar. No primeiro milénio antes de Cristo era recitado em Babilónia na festa de Ano Novo, o akitu, e funcionava ao mesmo tempo como relato de origem e como afirmação política — a de que Marduk, deus da cidade, era o rei dos deuses."
+    },
+    {
+      "id": "enredo",
+      "title": "Do mar primordial à realeza de Marduk",
+      "level": "evidence",
+      "body": "O poema começa antes de existir mundo, quando só há duas águas: Apsu, a água doce, e Tiamat, a água salgada, o mar. Delas nascem gerações de deuses. O barulho dos mais novos irrita Apsu, que decide destruí-los; o sábio Ea antecipa-se e mata-o. Mas a paz dura pouco. Tiamat, enraivecida pela morte do consorte, junta um exército de monstros e de deuses rebeldes e nomeia Kingu como general, entregando-lhe a tabuleta dos destinos, o símbolo da autoridade suprema.\r\n\r\nOs deuses, um a um, recuam. É então que Marduk se apresenta: aceita combater o monstro, mas impõe uma condição — que o reconheçam como rei absoluto. A assemblea aceita. Marduk enfrenta Tiamat, prende-a, lança os ventos contra a sua boca aberta e mata-a."
+    },
+    {
+      "id": "criacao",
+      "title": "O mundo feito do corpo do monstro",
+      "level": "evidence",
+      "body": "A criação, no Enuma Elish, não é um sopro nem uma palavra. É uma construção sobre restos. Marduk fende o cadáver de Tiamat em duas partes, como se fende um peixe, e com essas metades faz o céu e a terra, fixa o lugar dos astros e prende as águas nos seus lugares. O sangue de Kingu serve para moldar a humanidade — o texto é explícito ao dizer que o homem é feito para servir os deuses.\r\n\r\nÉ um detalhe que perturba quem espera um Génesis. **Aqui a ordem do mundo nasce do desmembramento de um ser derrotado, e a matéria do cosmos é a matéria do monstro.** O poema termina com uma lista dos cinquenta nomes de Marduk, cada um afirmando um dos seus poderes."
+    },
+    {
+      "id": "paralelos",
+      "title": "Um combate que ressoa noutras terras",
+      "level": "interpretation",
+      "body": "Os estudiosos notaram há muito que o tema de um deus jovem que derrota um monstro ligado ao mar para fundar a ordem é comum a várias tradições do antigo Oriente. Na mesma região, o deus Baal combate o deus do mar, Yam, nas tabuletas de Ugarit. Na Anatólia, a «Canção de Ullikummi» hitita fala de um deus da tempestade que enfrenta um rival de pedra. Na Grécia, Zeus combate os Titãs e o monstro Tifão. Na Índia, Indra liberta as águas ao derrotar a serpente Vritra.\r\n\r\nConvém ter cuidado com a conclusão. **A semelhança não prova que uma mitologia tenha copiado a outra.** Pode reflectir um tema muito antigo, contacto entre vizinhos, ou em parte coincidência de imagens. O que é facto é que o tema existe em várias culturas e que o Enuma Elish é a sua versão mais completa entre as conservadas."
+    },
+    {
+      "id": "conclusao",
+      "title": "O que fica do Enuma Elish",
+      "level": "evidence",
+      "body": "O Enuma Elish é, antes de tudo, um documento: um poema que os babilónios recitavam todos os anos como explicação do mundo e da sua cidade. É facto que Tiamat é o mar, que Marduk a enfrenta em troca da realeza e que o mundo é construído a partir do seu corpo.\r\n\r\nÉ interpretação, e em aberto, a leitura dos paralelos: o tema partilhado é claro, mas a direcção da influência é debatida. O que o poema não contém — e que às vezes se lhe atribui — é uma história de bem contra mal. Tiamat não é um demónio e Marduk não é um santo: são forças, e o poema explica como a ordem de hoje nasceu de um conflito de forças de ontem."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

@@ -18,6 +18,16 @@ import origemReligioes from "../../content/todas-as-religioes-vieram-de-antes.js
 import delfos from "../../content/delfos.json";
 import babel from "../../content/babel.json";
 import sardis from "../../content/sardis.json";
+import enumaElish from "../../content/enuma-elish-marduk-tiamat.json";
+import zoroastro from "../../content/zoroastro-ahura-mazda.json";
+import eleusis from "../../content/misterios-de-eleusis.json";
+import asherah from "../../content/asherah-antigo-israel.json";
+import yggdrasil from "../../content/yggdrasil-arvore-do-mundo.json";
+import neburaDisco from "../../content/disco-de-nebra-mapa-do-ceu.json";
+import gobekliTepe from "../../content/gobekli-tepe-templo-antes-da-agricultura.json";
+import nephilim from "../../content/nephilim-filhos-dos-deuses.json";
+import voynich from "../../content/manuscrito-voynich-o-livro-indecifravel.json";
+import fogoGrego from "../../content/fogo-grego-arma-secreta-de-bizancio.json";
 
 /**
  * Registro de conteúdo do MYTOS.
@@ -50,6 +60,16 @@ export const ARTICLES: Article[] = [
   delfos as Article,
   babel as Article,
   sardis as Article,
+  enumaElish as Article,
+  zoroastro as Article,
+  eleusis as Article,
+  asherah as Article,
+  yggdrasil as Article,
+  neburaDisco as Article,
+  gobekliTepe as Article,
+  nephilim as Article,
+  voynich as Article,
+  fogoGrego as Article,
 ];
 
 

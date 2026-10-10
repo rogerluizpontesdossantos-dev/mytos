@@ -1,0 +1,52 @@
+{
+  "id": "artigo-nephilim",
+  "slug": "nephilim-filhos-dos-deuses",
+  "title": "Os Nephilim: Os Gigantes que a Bíblia Menciona de Passagem",
+  "question": "Quem eram os Nephilim, os seres de estatura colossal mencionados num verso do Génesis, e como essa breve referência gerou séculos de interpretação?",
+  "excerpt": "A palavra Nephilim aparece uma única vez na Bíblia hebraica, num versículo enigmático do Génesis. Traduzida como gigantes, anjos caídos ou heróis, deu origem a lendas, ao Livro de Enoque e a especulações modernas. O que o texto diz e o que é tradição posterior.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": ["Nephilim", "Génesis", "Livro de Enoque", "anjos", "Bíblia hebraica", "gigantes"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Texto bíblico composto no primeiro milénio a.C.; interpretações posteriores judaicas e cristãs.",
+  "location": "Tradição do antigo Israel",
+  "civilization": "Israel antigo",
+  "culture": "Judia / cristã primitiva",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "asherah-antigo-israel"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Nephilim", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Nephilim", "note": "Revisão do versículo do Génesis, das traduções possíveis da palavra e das leituras judaicas, cristãs e modernas." },
+    { "title": "Book of Enoch", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Book_of_Enoch", "note": "Descrição do texto apócrifo que desenvolve a narrativa dos Vigilantes e dos gigantes, com nota sobre a sua datação e transmissão." },
+    { "title": "Nephilim (verbete)", "type": "academic", "url": "https://www.britannica.com/topic/Nephilim", "note": "Verbete enciclopédico que situa o termo no seu contexto bíblico e resume as principais linhas de interpretação." }
+  ],
+  "sections": [
+    {
+      "id": "o-verso",
+      "title": "Uma palavra, uma única vez",
+      "level": "evidence",
+      "body": "A palavra Nephilim ocorre uma só vez em toda a Bíblia hebraica, no sexto capítulo do Génesis. O verso é curto e obscuro, e a própria tradução é disputada: pode significar «gigantes», «os que caíram» ou estar ligada à raiz de «cair». A frase que a rodeia fala de «filhos de Deus» que se uniram a «filhas dos homens» e geraram uma descendência de heróis de renome.\r\n\r\n**É exactamente essa brevidade que alimenta o mistério.** Com tão poucas palavras, quase tudo o que se acrescenta — que eram anjos, que eram monstros, que eram uma raça — vem de fontes posteriores, não deste verso."
+    },
+    {
+      "id": "enoch",
+      "title": "O Livro de Enoque e os Vigilantes",
+      "level": "tradition",
+      "body": "Quem dá corpo à história é um texto que não entrou no cânon hebraico nem na Bíblia cristã comum: o Livro de Enoque. Aí, anjos chamados Vigilantes descem à terra, ensinam artes proibidas à humanidade e geram com mulheres uma progenie de gigantes que devoram e aterrorizam o mundo — e cuja violência acaba por desencadear o Dilúvio.\r\n\r\nEste livro, escrito em etapas ao longo dos últimos séculos antes de Cristo, **foi decisivo na imaginação popular.** Dele vêm a ligação dos Nephilim aos anjos caídos e a ideia de uma raça híbrida, ideias que mais tarde reaparecem em correntes cristãs e em boa parte da cultura contemporânea."
+    },
+    {
+      "id": "outras-leituras",
+      "title": "Heróis, reis ou apenas homens altos",
+      "level": "interpretation",
+      "body": "As leituras divergem. Alguns antigos tradutores judeus, como a versão grega dos Setenta, optaram por «gigantes». Outros intérpretes viram nos «filhos de Deus» a linhagem de Sete e nas «filhas dos homens» a de Caim, uma leitura inteiramente humana, sem anjos. Há ainda quem ligue a passagem a relatos de povos altos e temíveis, como os Anakim, citados noutros livros bíblicos.\r\n\r\n**Nenhuma destas leituras é imposta pelo texto original.** Elas competem entre si, e a escolha de uma depende em boa parte de pressupostos teológicos sobre se seres celestes poderiam ou não cruzar-se com humanos."
+    },
+    {
+      "id": "hoje",
+      "title": "Do mito antigo à internet",
+      "level": "opinion",
+      "body": "Nas últimas décadas, os Nephilim escaparam da teologia e tornaram-se tema de best-sellers, documentários e fóruns online, muitas vezes apresentados como uma raça real de híbridos ou até como «astronautas antigos». Nestas versões modernas, provas arqueológicas frágeis e especulação acumulam-se sem base documental sólida.\r\n\r\n**Convém não confundir as camadas.** O texto bíblico é real e antigo, mas lacónico; o Livro de Enoque é uma obra posterior rica e imaginativa; e a maior parte das alegações sensacionais de hoje não tem apoio em nenhuma das duas. Separar o documento da lenda que cresceu à sua volta é o único modo de olhar para o caso com clareza."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "artigo-gobekli",
+  "slug": "gobekli-tepe-templo-antes-da-agricultura",
+  "title": "Göbekli Tepe: O Templo Erguido Antes de Existirem Cidades",
+  "question": "Como explicar um complexo de enormes pilares de pedra, coberto de animais esculpidos, construído por caçadores-colectores milhares de anos antes das primeiras cidades?",
+  "excerpt": "Göbekli Tepe, no sudeste da Turquia, tem mais de onze mil anos e antecede a agricultura em larga escala. As suas colunas em forma de T, lavradas com raposas, abutres e serpentes, desafiam a ideia de que a religião só veio depois da aldeia.",
+  "contentType": "place",
+  "categorySlug": "lugares-misteriosos",
+  "tags": ["Göbekli Tepe", "pré-história", "neolítico", "arqueologia", "Turquia", "templo"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Aproximadamente 9500–8000 a.C. (Neolítico pré-cerâmico)",
+  "location": "Província de Şanlıurfa, sudeste da Turquia",
+  "civilization": "Sociedades de caçadores-colectores do Neolítico pré-cerâmico",
+  "culture": "Alta Mesopotâmia / Anatólia sudeste",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "a-torre-de-babel-e-o-que-a-arqueologia-nao-diz"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Göbekli Tepe", "type": "specialized", "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe", "note": "Síntese das escavações, da cronologia por radiocarbono e da interpretação do complexo como santuário de caçadores-colectores." },
+    { "title": "Göbekli Tepe (verbete)", "type": "academic", "url": "https://www.britannica.com/place/Gobekli-Tepe", "note": "Enquadramento do sítio e do seu impacto na narrativa da passagem da caça-recolecta à sedentarização." },
+    { "title": "German Archaeological Institute — Göbekli Tepe", "type": "specialized", "url": "https://www.dainst.org/en/project/goebekli-tepe", "note": "Página oficial do projecto de escavação coordenado pelo Instituto Arqueológico Alemão, com publicações e relatórios." }
+  ],
+  "sections": [
+    {
+      "id": "o-sitio",
+      "title": "Colunas que pesam toneladas",
+      "level": "evidence",
+      "body": "Göbekli Tepe é uma colina artificial no sudeste da actual Turquia onde, a partir de 1994, uma equipa dirigida pelo arqueólogo Klaus Schmidt pôs a descoberto estruturas que viraram de pernas para o ar a história da pré-história. Trata-se de recintos circulares formados por enormes pilares de pedra em forma de T, alguns com mais de cinco metros de altura e várias toneladas, encaixados em muros baixos.\r\n\r\n**A idade é o que desconcerta.** As datações por radiocarbono situam a fase principal de ocupação por volta de 9500 a.C., talvez antes, no chamado Neolítico pré-cerâmico. Os pilares não foram talhados por camponeses de uma civilização estabelecida, mas por sociedades que ainda viviam sobretudo da caça e da recolha."
+    },
+    {
+      "id": "esculturas",
+      "title": "Animais em relevo",
+      "level": "evidence",
+      "body": "O que torna Göbekli Tepe único não é apenas a escala, mas a decoração. Os pilares estão cobertos de baixos-relevos que representam animais: raposas, javalis, serpentes, gazelas, grous e, com destaque, abutres. Algumas pedras trazem figuras humanas esquemáticas, com braços e mãos esculpidos, mas são raras. O bestiário é coerente de recinto para recinto.\r\n\r\nA escolha repetida destes animais levou os investigadores a ver neles símbolos com sentido, e não mera decoração. O abutre, em especial, reaparece e foi ligado por alguns autores a práticas de exposição dos mortos, mas **essa leitura é uma hipótese interpretativa, não um facto documentado.**"
+    },
+    {
+      "id": "enigma",
+      "title": "Antes das cidades, antes dos campos",
+      "level": "interpretation",
+      "body": "Durante muito tempo, a explicação-padrão era linear: primeiro o homem fixou-se, aprendeu a cultivar, formou aldeias e só depois, com excedentes, ergueu santuários e hierarquias. Göbekli Tepe inverte a ordem. Um monumento religioso de grande porte parece existir antes das grandes transformações que associamos à agricultura e à vida sedentária.\r\n\r\nA proposta mais ousada, do próprio Schmidt, é que o esforço de construir e manter o santuário pode ter ajudado a empurrar essas mudanças — que a religião teria puxado pela agricultura, e não o contrário. **É uma ideia influente, mas controversa**, e o debate sobre a direcção dessa relação está longe de fechado."
+    },
+    {
+      "id": "limites",
+      "title": "O que sabemos e o que não",
+      "level": "hypothesis",
+      "body": "Convém não exagerar. Não há escrita, pelo que o significado exacto dos símbolos escapa. Não se sabe ao certo quem chefiava as obras nem como se organizavam milhares de trabalhadores; a imagem de uma religião centralizada é também uma reconstrução. E o sítio não é uma simples construção de uma só época: **foi deliberadamente enterrado e reconstruído em camadas, ao longo de séculos.**\r\n\r\nO que é seguro resume-se a pouco, mas é muito: ali existe um complexo monumental de uma antiguidade espantosa, erguido antes das cidades. É isso que faz de Göbekli Tepe um dos lugares que mais obrigaram a reescrever o que se supunha sobre os primórdios da religião."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

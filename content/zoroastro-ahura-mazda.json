@@ -1,0 +1,52 @@
+{
+  "id": "artigo-zoroastro",
+  "slug": "zoroastro-ahura-mazda",
+  "title": "Zoroastro e o Dualismo: A Religião que Dividiu o Mundo entre Luz e Trevas",
+  "question": "Quem foi Zoroastro, o que ensinou, e porque é que a sua visão de um mundo dividido entre um deus sábio e um espírito hostil moldou religiões durante milénios.",
+  "excerpt": "O zoroastrismo é uma das mais antigas religiões monoteístas. Ensinado, segundo a tradição, pelo profeta Zoroastro, opõe Ahura Mazda, o senhor sábio, a Angra Mainyu, o espírito destrutivo. O que é facto, o que é tradição e o que é hipótese.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": ["zoroastrismo", "Zoroastro", "Ahura Mazda", "Pérsia", "dualismo", "religião antiga"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Datação debatida: entre o segundo e o primeiro milénio a.C.; textos compilados depois.",
+  "location": "Planalto do Irã e Ásia Central",
+  "civilization": "Pérsia / Irã antigo",
+  "culture": "Iraniana",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "asherah-antigo-israel"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Zoroastrianism", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Zoroastrianism", "note": "Síntese do corpus doutrinal, do papel de Ahura Mazda e de Angra Mainyu, e do estado atual do debate académico sobre a figura de Zoroastro." },
+    { "title": "Zoroaster (verbete)", "type": "academic", "url": "https://www.iranicaonline.org/articles/zoroaster", "note": "Verbete da Encyclopaedia Iranica sobre a datação e a historicidade do profeta, distinguindo fontes textuais de inferências modernas." },
+    { "title": "Avesta", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Avesta", "note": "Descrição do conjunto de textos sagrados, incluindo os Gathas, os hinos atribuídos pela tradição ao próprio Zoroastro." }
+  ],
+  "sections": [
+    {
+      "id": "quem-foi",
+      "title": "Um profeta de nome incerto",
+      "level": "evidence",
+      "body": "Zoroastro é o nome pelo qual a tradição ocidental conhece o profeta; na sua própria língua aparece como Zarathustra. É a figura fundadora do zoroastrismo, religião que nasceu, tanto quanto se sabe, no planalto do Irã ou nas estepes da Ásia Central.\r\n\r\n**Quando viveu é uma das perguntas sem resposta firme.** Os estudiosos dividem-se entre uma datação antiga, por volta do segundo milénio antes de Cristo, e uma tardia, perto do século VI a.C. A própria evidência é indireta: os textos que lhe são atribuídos, os hinos dos Gathas, foram transmitidos oralmente durante séculos antes de serem escritos. O que é seguro é que se tornou um marco identitário do mundo iraniano."
+    },
+    {
+      "id": "dualismo",
+      "title": "Dois espíritos no princípio",
+      "level": "tradition",
+      "body": "O coração do ensino é uma escolha entre duas forças. De um lado, Ahura Mazda, «senhor sábio», fonte de ordem, verdade e luz. Do outro, Angra Mainyu, o espírito destrutivo, irmão inimigo que escolhe o mal e a mentira. Entre os dois, cada ser humano decide com os seus actos, palavras e pensamentos.\r\n\r\nIsto faz do zoroastrismo uma religião fortemente ética: a história do mundo é entendida como um longo conflito em que a opção humana tem peso real. **Não é um simples combate de deuses, é um julgamento em curso.** É esta ênfase na liberdade moral que os estudiosos apontam como uma das suas contribuições mais distintivas."
+    },
+    {
+      "id": "festas-fogo",
+      "title": "O fogo e os textos",
+      "level": "tradition",
+      "body": "Os textos sagrados reúnem-se na Avesta, escrita numa língua antiga, o avestano. No centro do culto está o fogo, mantido como símbolo de pureza e de verdade nos templos. O ritual e a transmissão oral foram durante muito tempo o único suporte da doutrina, o que torna a reconstrução do zoroastrismo antigo um exercício cauteloso.\r\n\r\nMuito do que hoje se conhece foi preservado por comunidades que atravessaram impérios e migrações. Os Parsis, que levaram a fé para a Índia, são os guardiães mais conhecidos desta continuidade viva."
+    },
+    {
+      "id": "legado",
+      "title": "Um eco difícil de medir",
+      "level": "interpretation",
+      "body": "Ao longo da história, estudiosos notaram semelhanças entre ideias zoroástricas — o julgamento final, a ressurreição, um adversário cósmico do bem — e traços de outras tradições. Chegou-se a falar de influência sobre o judaísmo, o cristianismo e o islão, em particular durante o período em que judeus viveram sob domínio persa.\r\n\r\n**A direcção dessa influência é debatida e não provada.** Pode reflectir paralelismo, contacto comum ou simples convergência de temas humanos universais. O que é facto é que o zoroastrismo, com o seu par de forças opostas, deixou uma marca duradoura na forma como o Ocidente imagina a luta entre o bem e o mal."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

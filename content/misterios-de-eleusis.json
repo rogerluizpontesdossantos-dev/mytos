@@ -1,0 +1,52 @@
+{
+  "id": "artigo-eleusis",
+  "slug": "misterios-de-eleusis",
+  "title": "Os Mistérios de Elêusis: O Ritual Secreto que Atravessou Mil Anos",
+  "question": "O que eram os Mistérios de Elêusis, que promessa faziam aos iniciados, e porque é que um culto cercado de segredo durou mais de um milénio no mundo grego.",
+  "excerpt": "Em Elêusis, perto de Atenas, celebraram-se durante mais de mil anos ritos secretos dedicados a Deméter e Perséfone. O que se sabe, o que permaneceu em silêncio e o que os iniciados diziam ter recebido.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": ["Elêusis", "mistérios", "Deméter", "Perséfone", "Grécia antiga", "ritos de iniciação"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Do período micénico ao século IV d.C.; apogeu entre o século VI a.C. e o II d.C.",
+  "location": "Elêusis, Ática (Grécia)",
+  "civilization": "Grécia Antiga",
+  "culture": "Grega",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["como-funcionava-o-oraculo-de-delfos", "como-funcionava-o-julgamento-dos-mortos"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Eleusinian Mysteries", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries", "note": "Panorama do culto, do Hino Homérico a Deméter, do telestérion e do encerramento ordenado no século IV d.C." },
+    { "title": "Eleusis (verbete arqueológico)", "type": "museum", "url": "https://en.wikipedia.org/wiki/Eleusis", "note": "Descrição do sítio arqueológico e das estruturas do santuário escavado na Ática." },
+    { "title": "Homeric Hymn to Demeter", "type": "primary", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0138", "note": "Texto do hino que narra o rapto de Perséfone e a instituição dos ritos, fonte literária central do mito eleusino." }
+  ],
+  "sections": [
+    {
+      "id": "o-santuario",
+      "title": "Uma cidade a caminho de Atenas",
+      "level": "evidence",
+      "body": "Elêusis ficava a poucos quilómetros de Atenas, na costa da Ática, e o seu santuário era um dos mais importantes do mundo grego. Ali se celebravam ritos dedicados a duas deusas: Deméter, ligada ao cereal e à colheita, e sua filha Perséfone.\r\n\r\n**Os «mistérios» não eram um espetáculo, eram uma iniciação.** Quem participava, os mystai, passava por etapas preparatórias ao longo de meses antes de entrar no grande salão, o telestérion, onde decorria a parte secreta. A cidade cresceu à volta desse fluxo de peregrinos, e o culto tornou-se um facto pan-helénico, aberto a gregos de muitas cidades."
+    },
+    {
+      "id": "o-mito",
+      "title": "O rapto de Perséfone",
+      "level": "tradition",
+      "body": "O mito que sustentava os ritos é contado num antigo Hino a Deméter. Perséfone é levada para o submundo; a mãe, desesperada, procura-a e faz a terra esterilizar até recuperar a filha. O acordo final é sazonal: Perséfone passa parte do ano com a mãe e parte no mundo inferior, e dessa alternância nascem as estações.\r\n\r\n**A história explica o ciclo da agricultura, mas no culto adquiria outro sentido.** O tema central deixava de ser o grão que morre e renasce para passar a ser a condição de quem é iniciado. O que exactamente se prometia, porém, ficava selado pelo segredo que os participantes tinham de guardar."
+    },
+    {
+      "id": "experiencia",
+      "title": "O que sentia um iniciado",
+      "level": "interpretation",
+      "body": "As fontes antigas insistem que os Mistérios transformavam quem os vivia. Fala-se de uma visão, de um alimento ritual partilhado e de uma mudança de atitude perante a morte. Autores posteriores, já cristãos, descreveram-nos como a grande esperança de imortalidade do paganismo.\r\n\r\nConvém separar o que é documento do que é leitura piedosa posterior. **O conteúdo exacto das cerimónias nunca foi escrito e permanece desconhecido.** O que se pode afirmar é que a experiência era intensa, envolvia multidões e era tida como o momento decisivo de uma vida religiosa. O silêncio deliberado é, em si mesmo, o dado mais firme que temos."
+    },
+    {
+      "id": "fim",
+      "title": "Mil anos e um encerramento",
+      "level": "evidence",
+      "body": "O culto de Elêusis atravessou a Grécia clássica, o mundo helénico e o Império Romano. Imperadores e gente comum foram iniciados, e romanos como Cícero deixaram elogios escritos ao que ali se aprendia.\r\n\r\nO fim não veio de dentro. **No final do século IV da nossa era, num quadro de leis que favoreciam o cristianismo, os ritos pagãos foram proibidos e o santuário encerrou.** Pouco depois, no século V, o complexo foi em grande parte destruído. O que resta hoje são as fundações escavadas e o eco de um segredo que os próprios antigos guardaram com um rigor notável."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "artigo-yggdrasil",
+  "slug": "yggdrasil-arvore-do-mundo",
+  "title": "Yggdrasil: A Árvore que Sustentava os Nove Mundos Nórdicos",
+  "question": "O que era Yggdrasil, a grande árvore da mitologia nórdica, e porque é que tantas culturas imaginaram uma árvore colossal no centro do cosmos?",
+  "excerpt": "Yggdrasil é um freixo gigantesco que, na mitologia nórdica, liga os nove mundos e abriga deuses, dragões e tecelãs do destino. O que dizem as Eddas, o que é reconstrução moderna e porque a imagem de uma árvore do mundo aparece em tantas culturas.",
+  "contentType": "myth",
+  "categorySlug": "mitologia",
+  "tags": ["Yggdrasil", "mitologia nórdica", "Edda", "árvore do mundo", "axis mundi", "Nornas"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Fontes escritas na Islândia dos séculos XIII; tradição oral anterior, de datação incerta.",
+  "location": "Mundo nórdico-germânico; registada na Islândia medieval",
+  "civilization": "Nórdica / germânica",
+  "culture": "Nórdica antiga",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "zoroastro-ahura-mazda"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Yggdrasil", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Yggdrasil", "note": "Síntese das fontes primárias (Edda em Prosa e Edda Poética) sobre a árvore, os seus habitantes e os poços das suas raízes." },
+    { "title": "Axis mundi", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Axis_mundi", "note": "Enquadramento comparativo do símbolo do eixo do mundo, do centro cósmico e das árvores sagradas em diferentes tradições." },
+    { "title": "Edda", "type": "specialized", "url": "https://www.britannica.com/topic/Edda", "note": "Apresentação das duas Eddas como fontes escritas tardias da mitologia nórdica, com nota sobre o seu contexto de compilação cristã." }
+  ],
+  "sections": [
+    {
+      "id": "o-que-era",
+      "title": "Um freixo no centro de tudo",
+      "level": "evidence",
+      "body": "Yggdrasil é, na mitologia nórdica, uma árvore imensa — descrita como um freixo — que se ergue no centro do cosmos e cujos ramos e raízes alcançam todos os lugares. Em seu torno organizam-se os chamados nove mundos, entre eles Asgard, a morada dos deuses, e Midgard, a morada dos humanos.\r\n\r\n**Estes traços não são invenção moderna: vêm de textos concretos.** A Edda em Prosa, compilada pelo islandês Snorri Sturluson no século XIII, descreve a árvore em detalhe, e a Edda Poética, uma recolha de poemas mais antigos, refere-a em várias passagens. É a partir destas duas obras que se conhece a sua forma."
+    },
+    {
+      "id": "raizes-nornas",
+      "title": "Raízes, poços e tecelãs do destino",
+      "level": "tradition",
+      "body": "Três raízes sustentam Yggdrasil, e cada uma chega a um poço. Uma sobe para junto dos deuses, outra descola até ao gigante de gelo, e a terceira alcança Niflheim, o mundo de névoa e de frio. Sob a raiz mais alta vive o destino encarnado: as Nornas, três mulheres — Urðr, Verðandi e Skuld — que, segundo o relato, regam a árvore e cuidam dela, decidindo a sorte de cada ser.\r\n\r\nA imagem é de fragilidade e de resistência ao mesmo tempo. A árvore sofre: um cervo come os seus rebentos, uma serpente lhe rói as raízes e um esquilo sobe e desce a espalhar insultos entre ambos. Mesmo ferida, continua de pé. **É um cosmos que se mantém apesar da erosão constante, não um paraíso intacto.**"
+    },
+    {
+      "id": "reconstrucao",
+      "title": "O problema das fontes",
+      "level": "evidence",
+      "body": "Convém ser preciso sobre o que sabemos. A religião nórdica antiga não deixou escritos próprios: o que chegou foi registado séculos depois, já num contexto islandês cristão. Snorri, por exemplo, escreve como quem explica um património antigo a leitores do seu tempo, por vezes comparando deuses nórdicos a figuras clássicas.\r\n\r\nPor isso, descrever Yggdrasil como um objeto de culto real do tempo dos vikings é, em parte, uma reconstrução. O que é facto é que a árvore aparece com coerência nas fontes medievais; **como era compreendida séculos antes, e se era objecto de veneração, é matéria de estudo e de cautela.**"
+    },
+    {
+      "id": "paralelos",
+      "title": "Uma árvore em muitas culturas",
+      "level": "interpretation",
+      "body": "A ideia de uma árvore colossal, plantada no centro do mundo e ligando céu, terra e submundo, não é exclusiva do Norte. Surge em muitas tradições: a árvore da vida do Génesis, o eixo cósmico de várias mitologias asiáticas, troncos sagrados como o Irminsul dos saxões, referido por gente do continente. Os estudiosos agrupam estes casos sob a noção de axis mundi, o «eixo do mundo».\r\n\r\n**A semelhança não significa que uma cultura tenha copiado outra.** Pode reflectir temas comuns à experiência humana — a árvore como abrigo, alimento e marca do tempo — ou contactos antigos ainda mal conhecidos. O que Yggdrasil mostra é que a imagem do universo como uma árvore é uma das formas mais duradouras que a humanidade encontrou para imaginar a ordem das coisas."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

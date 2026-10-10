@@ -1,0 +1,52 @@
+{
+  "id": "artigo-asherah",
+  "slug": "asherah-antigo-israel",
+  "title": "Asherah, a Deusa Esquecida: Uma Consorte ao Lado do Deus de Israel",
+  "question": "Quem era Asherah na religião do antigo Israel, o que sugerem as inscrições que a mencionam, e porque é que a sua presença abalou a imagem de um monoteísmo sempre puro.",
+  "excerpt": "Inscrições antigas falam de Yahweh e da sua Asherah. A deusa cananeia, apagada da Bíblia hebraica, reaparece na arqueologia e reabre o debate sobre as crenças do antigo Israel.",
+  "contentType": "religion",
+  "categorySlug": "crencas-religioes",
+  "tags": ["Asherah", "antigo Israel", "monoteísmo", "Kuntillet Ajrud", "religião cananeia", "arqueologia bíblica"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Idade do Ferro, cerca de 1200-586 a.C.; inscrições do século VIII a.C.",
+  "location": "Levante, antigo Israel e Judá",
+  "civilization": "Israel antigo",
+  "culture": "Cananeia e israelita",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["todas-as-religioes-vieram-de-antes", "zoroastro-ahura-mazda"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Asherah", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Asherah", "note": "Síntese sobre a deusa, o seu culto no Levante e o debate em torno das inscrições que a associam a Yahweh." },
+    { "title": "Asherah (verbete acadêmico)", "type": "academic", "url": "https://www.britannica.com/topic/Asherah", "note": "Verbete enciclopédico que situa Asherah no panteão cananeu e discute a sua relação com o deus El." },
+    { "title": "Kuntillet Ajrud inscriptions", "type": "academic", "url": "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions", "note": "Descrição das inscrições do século VIII a.C. que contêm as fórmulas «Yahweh e a sua Asherah», peça central do debate." }
+  ],
+  "sections": [
+    {
+      "id": "a-deusa",
+      "title": "Uma deusa do Levante",
+      "level": "evidence",
+      "body": "Asherah era uma deusa das religiões do Levante, o território que hoje corresponde a Israel, Palestina, Jordânia e zonas vizinhas. Nos textos de Ugarit, cidade antiga da costa, aparece como consorte do deus supremo El e mãe de muitos deuses.\r\n\r\n**Era, pois, uma figura de primeiro plano, não uma divindade menor.** O seu símbolo, um poste de madeira sagrado, é muitas vezes mencionado nas Escrituras hebraicas, sempre em tom de condenação, quando os profetas criticam o culto que se fazia «ao lado» do Deus de Israel."
+    },
+    {
+      "id": "inscricoes",
+      "title": "Yahweh e a sua Asherah",
+      "level": "evidence",
+      "body": "A atenção moderna virou-se para um sítio chamado Kuntillet Ajrud, no deserto do Neguev, onde foram achadas inscrições do século VIII antes de Cristo. Duas deles contêm fórmulas que os estudiosos traduzem como «eu te abençoo por Yahweh de Samaria e pela sua Asherah» e «por Yahweh de Teman e pela sua Asherah».\r\n\r\n**Estas poucas palavras mudaram uma discussão antiga.** Mostram que, num período em que o reino de Israel florescia, havia quem associasse directamente a Asherah ao Deus nacional, e não apenas a um panteão estrangeiro. As inscrições são um documento, não uma interpretação; o que elas significam, porém, é justamente o que se discute."
+    },
+    {
+      "id": "debate",
+      "title": "O que dizem, e o que não dizem",
+      "level": "interpretation",
+      "body": "As leituras dividem-se. Para alguns estudiosos, «a sua Asherah» refere-se a um objecto de culto, o poste sagrado, e não a uma parceira divina. Para outros, trata-se realmente de uma deusa emparelhada com Yahweh, sinal de que o monoteísmo israelita foi mais tardio e mais gradual do que a Bíblia sugere.\r\n\r\n**Nenhuma das leituras está provada sem discussão.** O que é facto é que o texto bíblico conhece e combate o culto da Asherah, o que por si já indica que ele era real e difundido. A arqueologia não apaga as Escrituras; mostra que o mundo que as produziu era mais complexo do que uma narrativa única deixa transparecer."
+    },
+    {
+      "id": "legado",
+      "title": "Uma memória apagada",
+      "level": "interpretation",
+      "body": "A figura de Asherah foi, em grande parte, removida da tradição que sobreviveu. O esforço por definir uma fé num único deus passou por silenciar e condenar o culto que ela representava, e é essa voz vencedora que chegou até nós no texto canónico.\r\n\r\nO caso ilustra um ponto mais largo: **as religiões antigas raramente mudaram de forma súbita.** O caminho para um monoteísmo afirmado no judaísmo foi longo, contestado e cheio de compromissos, e nomes como o de Asherah são o vestígio desse percurso. Estudá-la é recuperar um capítulo que a história oficial preferiu deixar de fora."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}

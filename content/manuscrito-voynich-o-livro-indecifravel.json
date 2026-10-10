@@ -1,0 +1,52 @@
+{
+  "id": "artigo-voynich",
+  "slug": "manuscrito-voynich-o-livro-indecifravel",
+  "title": "O Manuscrito Voynich: O Livro que Ninguém Consegue Ler",
+  "question": "O que é o Manuscrito Voynich, escrito numa língua que ninguém decifrou, e porque resiste a mais de um século de tentativas de leitura?",
+  "excerpt": "Ilustrado com plantas desconhecidas e diagramas celestes, e escrito num alfabeto que ninguém domina, o Manuscrito Voynich desafia criptógrafos há mais de cem anos. O que está documentado, o que se tentou e porque continua indecifrado.",
+  "contentType": "literature",
+  "categorySlug": "livros",
+  "tags": ["Manuscrito Voynich", "código", "criptografia", "manuscrito", "Yale", "indecifrado"],
+  "publicationDate": "2026-10-10",
+  "editorial": true,
+  "historicalPeriod": "Datado por radiocarbono ao início do século XV; história documentada desde o século XVII.",
+  "location": "Actualmente na Biblioteca Beinecke, Universidade de Yale, EUA",
+  "civilization": "Europa medieval ou renascentista",
+  "culture": "Europeia",
+  "author": "Redação MYTOS",
+  "relatedArticles": ["como-os-incas-contavam-sem-escrever", "a-maquina-grega-que-ninguem-explicava"],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    { "title": "Voynich manuscript", "type": "specialized", "url": "https://en.wikipedia.org/wiki/Voynich_manuscript", "note": "História documentada do códice, análise por radiocarbono, natureza do texto e principais tentativas de decifração." },
+    { "title": "Voynich Manuscript — Beinecke Rare Book & Manuscript Library", "type": "specialized", "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript", "note": "Página oficial da biblioteca da Universidade de Yale, detentora do manuscrito, com imagens de alta resolução." },
+    { "title": "Voynich manuscript (verbete)", "type": "academic", "url": "https://www.britannica.com/topic/Voynich-manuscript", "note": "Enquadramento enciclopédico do manuscrito e do estado das tentativas de interpretação do seu conteúdo." }
+  ],
+  "sections": [
+    {
+      "id": "o-que-e",
+      "title": "Um códice estranho",
+      "level": "evidence",
+      "body": "O Manuscrito Voynich é um livro ilustrado escrito numa escrita que ninguém conseguiu identificar. Tem cerca de duzentas páginas de pergaminho, repletas de desenhos de plantas que não correspondem a nenhuma espécie conhecida, diagramas que sugerem astronomia, figuras humanas nuas em banhos e esquemas de laboratório. As suas páginas estão cobertas de um texto de caracteres fluidos, sempre da esquerda para a direita, num alfabeto que se repete mas não se lê.\r\n\r\n**O que é facto, e bem estabelecido, é a antiguidade.** A datação por radiocarbono do pergaminho situa-o no início do século XV, entre 1404 e 1438. O manuscrito é, portanto, genuinamente medieval, e não uma falsificação moderna como já se suspeitou."
+    },
+    {
+      "id": "historia",
+      "title": "De Rodolfo II a Wilfrid Voynich",
+      "level": "evidence",
+      "body": "A história documentada do livro começa, com provas sólidas, no século XVII. Sabe-se que o imperador Rodolfo II dos Habsburgos o terá adquirido, segundo uma carta da época, pela então avultada soma de seiscentos ducados de ouro. A atribuição a Roger Bacon, o frade inglês do século XIII, aparece também numa nota do período.\r\n\r\nO manuscrito ressurge documentado no século XX quando o livreiro Wilfrid Voynich o encontra num colégio jesuíta perto de Roma, em 1912, e é dele que vem o nome actual. Hoje está guardado na Biblioteca Beinecke da Universidade de Yale. **Antes do século XVII, a sua história é conjectural.**"
+    },
+    {
+      "id": "tentativas",
+      "title": "Criptógrafos e falsas soluções",
+      "level": "evidence",
+      "body": "Os melhores cérebros da criptografia tentaram lê-lo, sem sucesso. Nos anos 1920 e 1930, uma equipa liderada por William Friedman, pioneiro da criptografia americana, analisou o texto e não conseguiu extrair dele uma língua coerente. Desde então, propuseram-se dezenas de sistemas de escrita, línguas secretas e métodos de decifração. Nenhum resultou numa tradução que outros possam reproduzir e aceitar.\r\n\r\nAs análises estatísticas mostram algo curioso: o texto tem padrões regulares, como uma língua natural, mas **não bate certo com nenhuma língua conhecida.** Palavras repetem-se, certos caracteres surgem mais que outros, mas nada abre a porta a uma leitura estável."
+    },
+    {
+      "id": "hipoteses",
+      "title": "Códice, fraude ou artefacto vazio",
+      "level": "hypothesis",
+      "body": "As explicações dividem-se em grandes campos. Para alguns, é uma língua natural ou artificial por decifrar. Para outros, é um texto cifrado com uma chave perdida. Uma terceira via, defendida por alguns investigadores, sustenta que o manuscrito não tem conteúdo legível algum: seria um objecto sem sentido, talvez uma fraude elaborada ou uma obra de contemplação, feito para parecer erudito.\r\n\r\n**Nada disto foi provado.** As plantas não identificáveis, o alfabeto sem equivalente e o silêncio de séculos fazem do Voynich um caso raro: um documento autenticamente antigo cujo significado, se algum vez teve um, permanece fora do alcance de quem o estuda."
+    }
+  ],
+  "updatedDate": "2026-10-10"
+}
