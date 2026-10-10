@@ -45,6 +45,21 @@ export async function generateMetadata({
   const article = getArticleBySlug(slug);
   if (!article) return {};
 
+  // Imagem editorial principal no Open Graph/Twitter quando existir.
+  const hero = getArticleImages(article).find(
+    (entry) => entry.position === "hero",
+  )?.image;
+  const ogImages = hero
+    ? [
+        {
+          url: hero.local,
+          width: hero.width,
+          height: hero.height,
+          alt: hero.alt,
+        },
+      ]
+    : undefined;
+
   return {
     title: article.title,
     description: article.excerpt,
@@ -59,11 +74,13 @@ export async function generateMetadata({
       modifiedTime: article.updatedDate ?? article.publicationDate,
       section: categoryName(article.categorySlug),
       tags: article.tags,
+      ...(ogImages ? { images: ogImages } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.excerpt,
+      ...(ogImages ? { images: [ogImages[0].url] } : {}),
     },
   };
 }

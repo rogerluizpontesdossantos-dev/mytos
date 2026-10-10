@@ -24,7 +24,7 @@
   "relatedArticles": [
     "enuma-elish-marduk-tiamat",
     "o-diluvio-de-gilgamesh",
-    "mortos-e-mundos-paralelos"
+    "como-funcionava-o-julgamento-dos-mortos"
   ],
   "relatedBooks": [],
   "sources": [
@@ -72,6 +72,12 @@
       "title": "O que os estudiosos ainda discutem",
       "level": "interpretation",
       "body": "Duas leituras dominam o debate acadêmico. A primeira, associada ao historiador Thorkild Jacobsen, vê no mito uma alegoria do ciclo das estações: a morte e o retorno de Dumuzi espelhariam a seca e a cheia, a dormência e o renascimento da vegetação na Mesopotâmia. A segunda, desenvolvida por pesquisadoras como Dina Katz, lê a segunda metade do poema como a fundação mítica de um rito funerário: a morte glorificada de Dumuzi, causada por uma deusa, daria sentido à morte humana como passagem de uma forma de vida a outra, em vez de apagamento puro.\r\n\r\nHá ainda uma terceira camada de leitura, moderna: no século vinte, teóricos da psicanálise usaram a descida de Inanna como ilustração de processos psíquicos, e artistas a transformaram em música e coreografia. Essas apropriações dizem mais sobre o nosso tempo do que sobre a Suméria, e convém separá-las do que as tabuletas registram.\r\n\r\nO que MYTOS sustenta: é fato o enredo, os sete portões, a morte, o resgate por Enki e o substituto exigido. É interpretação, e em aberto, se o poema explica as estações, funda um rito funerário ou faz as duas coisas ao mesmo tempo."
+    }
+  ],
+  "editorialImages": [
+    {
+      "id": "inanna-vaso-uruk",
+      "position": "hero"
     }
   ]
 }

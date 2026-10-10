@@ -663,6 +663,349 @@ export const EDITORIAL_IMAGES: EditorialImage[] = [
     width: 1116,
     height: 1506,
   },
+  /* ------------- ARTIGO: a-descida-de-inanna-ao-submundo ------------- */
+  {
+    id: "inanna-vaso-uruk",
+    title: "Inanna recebendo oferendas no Vaso de Uruk",
+    author: "Artesao desconhecido de Uruk; fotografia de Osama Shukir Muhammed Amin",
+    date: "Vaso de c. 3200-3000 a.C.; fotografia de 2020",
+    institution: "Museu do Iraque (peca); fotografia via Wikimedia Commons",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Inanna_receiving_offerings_on_the_Uruk_Vase,_circa_3200-3000_BCE.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attributionRequired: true,
+    credit:
+      "Detalhe do Vaso de Uruk com Inanna a receber oferendas (c. 3200-3000 a.C.) - Fotografia de Osama Shukir Muhammed Amin, CC BY-SA 4.0, via Wikimedia Commons.",
+    alt: "Relevo em pedra com a deusa Inanna de pe diante de oferendas trazidas por figuras em procissao",
+    caption:
+      "Inanna no Vaso de Uruk, o mais antigo relevo narrativo da Mesopotamia. A cena nao ilustra a descida ao submundo - mostra a deusa a receber oferendas - e serve aqui como retrato antigo da divindade, nao como cena do mito.",
+    local: "/images/articles/inanna/inanna-vaso-uruk.jpg",
+    localSm: "/images/articles/inanna/inanna-vaso-uruk-sm.jpg",
+    width: 1400,
+    height: 1679,
+  },
+  /* ------------- ARTIGO: o-mitraismo-romano-ritos-e-incertezas ------------- */
+  {
+    id: "mitraismo-tauroctonia-ostia",
+    title: "Tauroctonia do Mitreu das Termas de Mitra, Ostia Antiga",
+    author: "Escultor romano desconhecido; fotografia de Michelle Touton",
+    date: "Relevo romano; fotografia de 2004",
+    institution: "Mitreu das Termas de Mitra, Ostia Antiga",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ostia_Antica_Tauroctony.jpg",
+    license: "Dominio publico (fotografia dedicada ao dominio publico pela autora)",
+    licenseUrl: "https://commons.wikimedia.org/wiki/File:Ostia_Antica_Tauroctony.jpg",
+    attributionRequired: false,
+    credit:
+      "Tauroctonia do Mitreu das Termas de Mitra, Ostia Antiga - Fotografia de Michelle Touton (2004), dedicada ao dominio publico, via Wikimedia Commons.",
+    alt: "Relevo romano de pedra com Mitra a sacrificar um touro, rodeado por figuras menores",
+    caption:
+      "A tauroctonia - Mitra a sacrificar o touro - era a imagem central de cada mitreu. Este exemplar foi fotografado no Mitreu das Termas de Mitra, em Ostia Antiga.",
+    local: "/images/articles/mitraismo/mitraismo-tauroctonia-ostia.jpg",
+    localSm: "/images/articles/mitraismo/mitraismo-tauroctonia-ostia-sm.jpg",
+    width: 1050,
+    height: 1400,
+  },
+  /* ------------- ARTIGO: a-epopeia-de-atrahasis-criacao-e-diluvio ------------- */
+  {
+    id: "atrahasis-fragmento-morgan",
+    title: "Fragmento da Epopeia de Atra-Hasis em acadio",
+    author: "Escriba desconhecido; fotografia de Daderot",
+    date: "Reinado de Ammi-saduqa, c. 1646-1626 a.C.; fotografia de 2020",
+    institution: "Morgan Library and Museum, Nova Iorque (MLC 1889)",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Fragment_of_the_Babylonian_flood_story_Epic_of_Atrahasis,_Akkadian,_Mesopotamia,_First_Dynasty_of_Babylon,_reign_of_King_Ammi-saduqa,_c._1646-1626_BC,_clay-_Morgan_Library_%26_Museum_-_New_York_City_-_DSC06597.jpg",
+    license: "CC0 1.0 (fotografia dedicada ao dominio publico)",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    attributionRequired: false,
+    credit:
+      "Fragmento da Epopeia de Atra-Hasis (acadio, c. 1646-1626 a.C.), Morgan Library and Museum - Fotografia de Daderot, CC0, via Wikimedia Commons.",
+    alt: "Fragmento de tabuleta de argila com escrita cuneiforme densa, exposto em vitrine de museu",
+    caption:
+      "Um dos fragmentos mais antigos da Epopeia de Atra-Hasis, copiado no reinado de Ammi-saduqa. O poema completo so foi reconstruido a partir de dezenas de fragmentos como este.",
+    local: "/images/articles/atrahasis/atrahasis-fragmento-morgan.jpg",
+    localSm: "/images/articles/atrahasis/atrahasis-fragmento-morgan-sm.jpg",
+    width: 1175,
+    height: 1400,
+  },
+  /* ------------- ARTIGO: o-manuscrito-de-ripley ------------- */
+  {
+    id: "ripley-scroll-detalhe",
+    title: "Detalhe do Ripley Scroll da Universidade de Yale",
+    author: "Atribuido a George Ripley; digitalizacao da Beinecke Library",
+    date: "c. 1570",
+    institution: "Beinecke Rare Book and Manuscript Library, Universidade de Yale",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ripley_Scroll.JPG",
+    license: "Dominio publico (Public Domain Mark 1.0)",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    attributionRequired: false,
+    credit:
+      "Detalhe do Ripley Scroll (c. 1570), Beinecke Library, Universidade de Yale - Dominio publico, via Wikimedia Commons.",
+    alt: "Detalhe de pergaminho alquimico com figuras simbolicas, vasos e texto manuscrito emoldurado por arcos",
+    caption:
+      "Detalhe de um dos 21 Ripley Scrolls sobreviventes: o pergaminho combina figuras alegoricas e vasos de destilacao. A imagem mostra uma faixa do rolo, nao o pergaminho inteiro.",
+    local: "/images/articles/ripley/ripley-scroll-detalhe.jpg",
+    localSm: "/images/articles/ripley/ripley-scroll-detalhe-sm.jpg",
+    width: 1280,
+    height: 3734,
+  },
+  /* ------------- ARTIGO: as-linhas-de-nazca ------------- */
+  {
+    id: "nazca-beijaflor",
+    title: "Geoglifo do beija-flor nas Linhas de Nazca",
+    author: "Unukorno",
+    date: "2013",
+    institution: "Planicie de Nazca, Peru (fotografia aerea obliqua)",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird.jpg",
+    license: "CC BY 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/3.0/",
+    attributionRequired: true,
+    credit:
+      "Geoglifo do beija-flor, Linhas de Nazca - Fotografia de Unukorno (2013), CC BY 3.0, via Wikimedia Commons.",
+    alt: "Vista aerea do geoglifo de um beija-flor tracado no solo desertico de Nazca",
+    caption:
+      "O beija-flor de Nazca: as linhas foram feitas removendo as pedras escuras da superficie para expor o solo claro. A funcao ritual segue debatida.",
+    local: "/images/articles/nazca/nazca-beijaflor.jpg",
+    localSm: "/images/articles/nazca/nazca-beijaflor-sm.jpg",
+    width: 1400,
+    height: 933,
+  },
+  /* ------------- ARTIGO: a-cidade-perdida-de-ubar ------------- */
+  {
+    id: "ubar-shisr-oman",
+    title: "Ruinas de Shisr, em Oma, identificadas com Ubar",
+    author: "Armatus1995",
+    date: "2013",
+    institution: "Sitio de Shisr, Oma",
+    source: "Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ubar.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attributionRequired: true,
+    credit:
+      "Ruinas de Shisr, Oma - Fotografia de Armatus1995 (2013), CC BY-SA 4.0, via Wikimedia Commons.",
+    alt: "Ruinas de pedra clara e muros baixos sob ceu azul no sitio de Shisr, em Oma",
+    caption:
+      "Shisr, no sul de Oma: a equipa de 1992 identificou estas ruinas com a Ubar das lendas do incenso. A identificacao segue debatida entre os arqueologos.",
+    local: "/images/articles/ubar/ubar-shisr-oman.jpg",
+    localSm: "/images/articles/ubar/ubar-shisr-oman-sm.jpg",
+    width: 1400,
+    height: 1050,
+  },
+  /* ------------- ARTIGO: os-misterios-dos-dolmens ------------- */
+  {
+    id: "dolmen-axeitos-galiza",
+    title: "Dolmen de Axeitos, na Galiza",
+    author: "N O E L | F E A N S",
+    date: "2018",
+    institution: "Dolmen de Axeitos, Ribeira, Galiza",
+    source: "Wikimedia Commons (via Flickr)",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Dolmen_de_Axeitos_(46405049772).jpg",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    attributionRequired: true,
+    credit:
+      "Dolmen de Axeitos, Galiza - Fotografia de N O E L | F E A N S (2018), CC BY 2.0, via Wikimedia Commons.",
+    alt: "Camara megalitica de grandes lajes de pedra com tampa apoiada sobre esteios, a noite",
+    caption:
+      "O Dolmen de Axeitos, na Galiza: camara de grandes esteios com tampa unica. Monumentos como este espalham-se pela fachada atlantica da Europa desde o Neolitico.",
+    local: "/images/articles/dolmens/dolmen-axeitos-galiza.jpg",
+    localSm: "/images/articles/dolmens/dolmen-axeitos-galiza-sm.jpg",
+    width: 1400,
+    height: 933,
+  },
+  /* ------------- ARTIGO: a-religiao-dos-hititas ------------- */
+  {
+    id: "hititas-disco-solar-alacahoyuk",
+    title: "Disco solar de Alacahoyuk",
+    author: "Noumenon",
+    date: "Fotografia de 2008; peca da Idade do Bronze Antiga",
+    institution: "Museu das Civilizacoes Anatolias (peca de Alacahoyuk)",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Sundisk_Alacahoyuk.jpg",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    attributionRequired: true,
+    credit:
+      "Disco solar de Alacahoyuk - Fotografia de Noumenon (2008), CC BY-SA 3.0, via Wikimedia Commons.",
+    alt: "Disco ritual de bronze com hastes e esferas, procedente das tumbas de Alacahoyuk",
+    caption:
+      "Um dos 13 discos solares das tumbas de Alacahoyuk, da Idade do Bronze Antiga. A funcao ritual exacta permanece incerta - hipotese, nao evidencia.",
+    local: "/images/articles/hititas/hititas-disco-solar-alacahoyuk.jpg",
+    localSm: "/images/articles/hititas/hititas-disco-solar-alacahoyuk-sm.jpg",
+    width: 1400,
+    height: 1289,
+  },
+  /* ------------- ARTIGO: a-biblioteca-de-assurbanipal ------------- */
+  {
+    id: "assurbanipal-caca-leoes",
+    title: "Relevo da Cacada aos Leoes de Assurbanipal",
+    author: "Escultores do palacio de Ninive; fotografia de Sanjar Alimov",
+    date: "645-635 a.C.; fotografia de 2018",
+    institution: "British Museum, Londres",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ashurbanipal_Lion_Hunt.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attributionRequired: true,
+    credit:
+      "Relevo da Cacada aos Leoes de Assurbanipal (645-635 a.C.), British Museum - Fotografia de Sanjar Alimov, CC BY-SA 4.0, via Wikimedia Commons.",
+    alt: "Relevo assirio com o rei Assurbanipal a cacar leoes a cavalo, com lancas e arco",
+    caption:
+      "Assurbanipal cacando leoes: o relevo do seu palacio em Ninive projecta a imagem do rei letrado e guerreiro - o mesmo rei que mandou reunir a biblioteca.",
+    local: "/images/articles/assurbanipal/assurbanipal-caca-leoes.jpg",
+    localSm: "/images/articles/assurbanipal/assurbanipal-caca-leoes-sm.jpg",
+    width: 1400,
+    height: 1091,
+  },
+  /* ------------- ARTIGO: nuwa-a-deusa-chinesa ------------- */
+  {
+    id: "nuwa-fuxi-astana",
+    title: "Fuxi e Nuwa em seda de Astana",
+    author: "Pintor anonimo da dinastia Tang",
+    date: "Meados do seculo VIII",
+    institution: "Museu da Regiao Autonoma Uigur de Xinjiang",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Anonymous-Fuxi_and_N%C3%BCwa.jpg",
+    license: "Dominio publico (Public Domain Mark 1.0)",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    attributionRequired: false,
+    credit:
+      "Fuxi e Nuwa, seda de Astana (meados do seculo VIII), Museu de Xinjiang - Dominio publico, via Wikimedia Commons.",
+    alt: "Pintura chinesa em seda com duas figuras de corpo serpentino entrelacadas, Nuwa a esquerda e Fuxi a direita",
+    caption:
+      "Nuwa (a esquerda) e Fuxi em seda funeraria de Astana, dinastia Tang. Os corpos serpentinos entrelacados sao a forma classica do par criador chines.",
+    local: "/images/articles/nuwa/nuwa-fuxi-astana.jpg",
+    localSm: "/images/articles/nuwa/nuwa-fuxi-astana-sm.jpg",
+    width: 671,
+    height: 1400,
+  },
+  /* ------------- ARTIGO: yokai ------------- */
+  {
+    id: "yokai-kappa-suushi",
+    title: "Kappa no Hyakkai-Zukan de Sawaki Suushi",
+    author: "Sawaki Suushi (1707-1772)",
+    date: "c. 1737",
+    institution: "Hyakkai-Zukan (rolo de yokai)",
+    source: "Wikimedia Commons",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Suushi_Kappa.jpg",
+    license: "Dominio publico",
+    licenseUrl: "https://commons.wikimedia.org/wiki/File:Suushi_Kappa.jpg",
+    attributionRequired: false,
+    credit:
+      "Kappa no Hyakkai-Zukan, Sawaki Suushi (c. 1737) - Dominio publico, via Wikimedia Commons.",
+    alt: "Ilustracao japonesa de um kappa, criatura aquatica com bico, carapaca e placa humida na cabeca",
+    caption:
+      "O kappa no Hyakkai-Zukan (c. 1737): corpo de anfibio, bico e a placa humida na cabeca. E uma ilustracao de epoca do folclore, nao um retrato naturalista.",
+    local: "/images/articles/yokai/yokai-kappa-suushi.jpg",
+    localSm: "/images/articles/yokai/yokai-kappa-suushi-sm.jpg",
+    width: 540,
+    height: 380,
+  },
+  /* ------------- ARTIGO: o-simbolismo-do-labirinto ------------- */
+  {
+    id: "labirinto-chartres",
+    title: "Labirinto da Catedral de Chartres",
+    author: "Daderot",
+    date: "Fotografia de 2005; pavimento do inicio do seculo XIII",
+    institution: "Catedral de Notre-Dame de Chartres",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Labyrinth_at_Chartres_Cathedral.JPG",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    attributionRequired: true,
+    credit:
+      "Labirinto da Catedral de Chartres - Fotografia de Daderot (2005), CC BY-SA 3.0, via Wikimedia Commons.",
+    alt: "Visitantes a percorrer o labirinto circular desenhado no pavimento da Catedral de Chartres",
+    caption:
+      "O labirinto de Chartres (inicio do seculo XIII): os peregrinos percorrem-no a pe. E o exemplo medieval mais famoso do simbolo, nao um exemplar da Antiguidade.",
+    local: "/images/articles/labirinto/labirinto-chartres.jpg",
+    localSm: "/images/articles/labirinto/labirinto-chartres-sm.jpg",
+    width: 1400,
+    height: 1050,
+  },
+  /* ------------- ARTIGO: o-oraculo-de-dodona ------------- */
+  {
+    id: "dodona-placa-chumbo",
+    title: "Placa de chumbo com pergunta ao oraculo de Dodona",
+    author: "Zde (fotografia); escriba grego anonimo (inscricao)",
+    date: "Inscricao do final do seculo VI a.C.; fotografia de 2000",
+    institution: "Museu Arqueologico de Ioannina (M 12, 2941)",
+    source: "Wikimedia Commons",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Lead_plate,_Dodona,_inscription_is_request_for_divination,_late_6th_c_BC,_AM_Ioannina,_Ioam19.jpg",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    attributionRequired: true,
+    credit:
+      "Placa de chumbo com pergunta ao oraculo de Dodona (final do sec. VI a.C.), Museu de Ioannina - Fotografia de Zde, CC BY-SA 4.0, via Wikimedia Commons.",
+    alt: "Placa de chumbo estreita e corroida com inscricao grega gravada, sobre fundo escuro de museu",
+    caption:
+      "Uma pergunta real ao oraculo, gravada em chumbo no final do seculo VI a.C. Milhares destas placas sobreviveram: sao a evidencia mais directa do funcionamento de Dodona.",
+    local: "/images/articles/dodona/dodona-placa-chumbo.jpg",
+    localSm: "/images/articles/dodona/dodona-placa-chumbo-sm.jpg",
+    width: 1400,
+    height: 1052,
+  },
+  /* ------------- ARTIGO: os-textos-das-piramides ------------- */
+  {
+    id: "piramide-unas-textos",
+    title: "Textos das Piramides na piramide de Unas",
+    author: "Aidan McRae Thomson",
+    date: "2017; inscricoes do seculo XXIV a.C.",
+    institution: "Piramide de Unas, Saqqara",
+    source: "Wikimedia Commons (via Flickr)",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Pyramid_Texts_in_Unas%E2%80%99_Pyramid_2017.jpg",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    attributionRequired: true,
+    credit:
+      "Textos das Piramides na piramide de Unas, Saqqara - Fotografia de Aidan McRae Thomson (2017), CC BY-SA 2.0, via Wikimedia Commons.",
+    alt: "Camara funeraria com paredes e tecto cobertos de hieroglifos azuis dos Textos das Piramides",
+    caption:
+      "A camara de Unas em Saqqara: 283 formulas gravadas nas paredes, o mais antigo corpus funerario do Egipto. Cada piramide posterior adaptou o repertorio.",
+    local: "/images/articles/piramides/piramide-unas-textos.jpg",
+    localSm: "/images/articles/piramides/piramide-unas-textos-sm.jpg",
+    width: 1400,
+    height: 1050,
+  },
+  /* ------------- ARTIGO: artur-e-o-santo-graal ------------- */
+  {
+    id: "graal-mesa-redonda-bnf",
+    title: "Visao do Graal na Tavola Redonda (BnF Fr. 116, f. 610v)",
+    author: "Evrard d'Espinques",
+    date: "c. 1475",
+    institution: "Bibliotheque nationale de France (Fr. 116)",
+    source: "Wikimedia Commons (via Gallica)",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Holy-grail-round-table-bnf-ms_fr-116F-f610v-15th.jpg",
+    license: "Dominio publico (Public Domain Mark 1.0)",
+    licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
+    attributionRequired: false,
+    credit:
+      "Visao do Graal na Tavola Redonda, Evrard d'Espinques (c. 1475), BnF Fr. 116 - Dominio publico, via Wikimedia Commons.",
+    alt: "Miniatura medieval com os cavaleiros da Tavola Redonda ajoelhados diante do Graal velado, sustido por anjos",
+    caption:
+      "A visao do Graal no Pentecostes: o Graal aparece como ciborio velado, sustido por anjos. Miniatura de c. 1475 para o manuscrito de Jacques d'Armagnac.",
+    local: "/images/articles/graal/graal-mesa-redonda-bnf.jpg",
+    localSm: "/images/articles/graal/graal-mesa-redonda-bnf-sm.jpg",
+    width: 991,
+    height: 1400,
+  },
   /* --------------- ARTIGO: todas-as-religioes-vieram-de-antes --------------- */
   {
     id: "gobekli-pilares-t",
