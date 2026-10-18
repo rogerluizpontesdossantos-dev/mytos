@@ -43,6 +43,13 @@ import yokai from "../../content/yokai-os-seres-sobrenaturais-do-folclore-japone
 import labirinto from "../../content/o-simbolismo-do-labirinto-na-antiguidade.json";
 import dodona from "../../content/o-oraculo-de-dodona-carvalhos-e-sacerdotes.json";
 import piramides from "../../content/os-textos-das-piramides-o-livro-mais-antigo-do-egito.json";
+import ankh from "../../content/ankh-o-simbolo-da-vida-egipcia.json";
+import astecas from "../../content/astecas-calendario-rituais-e-previsoes.json";
+import ajanta from "../../content/cavernas-de-ajanta-arte-budista-esculpida-em-rocha.json";
+import leonardo from "../../content/leonardo-manuscrito-diluvio-arte-caos-natural.json";
+import rosanelli from "../../content/o-codice-de-rosanelli-manuscrito-de-um-santo-sem-cabeca.json";
+import arqueologiaDatacao from "../../content/como-a-arqueologia-revela-o-passado.json";
+import escrita from "../../content/antes-do-alfabeto-primeiros-sistemas-de-registro.json";
 
 /**
  * Registro de conteúdo do MYTOS.
@@ -100,6 +107,14 @@ export const ARTICLES: Article[] = [
   labirinto as Article,
   dodona as Article,
   piramides as Article,
+  // Novos artigos editoriais (fase 4): registrados após auditoria.
+  ankh as Article,
+  astecas as Article,
+  ajanta as Article,
+  leonardo as Article,
+  rosanelli as Article,
+  arqueologiaDatacao as Article,
+  escrita as Article,
 ];
 
 

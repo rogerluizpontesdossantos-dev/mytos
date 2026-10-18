@@ -1,0 +1,76 @@
+{
+  "id": "artigo-astecas-calendario",
+  "slug": "astecas-calendario-rituais-e-previsoes",
+  "title": "O calendário asteca: 365 dias, 260 dias e a roda do tempo que organizava tudo",
+  "question": "Como duas contagens de dias simultâneas estruturavam a vida inteira da sociedade mexicana",
+  "excerpt": "O povo mexica (asteca) usava dois calendários concorrentes: um solar de 365 dias e um sacro de 260 dias. Entenda como eles funcionavam, o que determinavam e o que a arqueologia confirma sobre seu uso.",
+  "contentType": "historical",
+  "categorySlug": "civilizacoes",
+  "tags": [
+    "astecas",
+    "mexica",
+    "calendário asteca",
+    "Piedra del Sol",
+    "Mesoamérica"
+  ],
+  "publicationDate": "2026-10-16",
+  "editorial": true,
+  "historicalPeriod": "1325–1521 d.C.",
+  "location": "Vale do México, Mesoamérica",
+  "civilization": "Mexica (asteca)",
+  "culture": "Mesoamericana",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "como-os-incas-contavam-sem-escrever",
+    "o-que-as-ceramicas-moche-revelam"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [
+    { "id": "aztecas-piedra-del-sol", "position": "hero" }
+  ],
+  "sources": [
+    {
+      "title": "Aztec Calendar Stone",
+      "type": "academic",
+      "publisher": "Smithsonian National Museum of the American Indian",
+      "url": "https://americanindian.si.edu/collections-search/object/4044",
+      "note": "Ficha do objeto conhecido como Piedra del Sol, com contexto arqueológico e interpretação atualizada."
+    },
+    {
+      "title": "The Aztecs: A Very Short Introduction",
+      "type": "academic",
+      "author": "M. Smith",
+      "publisher": "Oxford University Press",
+      "date": "2003",
+      "url": "https://global.oup.com/",
+      "note": "Referência acadámica sobre organização social mexica, incluindo sistema calendrático."
+    }
+  ],
+  "sections": [
+    {
+      "id": "dois-calendarios",
+      "title": "Duas rodas que giram juntas",
+      "level": "evidence",
+      "body": "A sociedade mexica usava dois calendários simultaneamente, e a complexidade começa aí.\r\n\r\nO primeiro era o *xiuhpohualli*, o calendário solar de 365 dias, dividido em 18 \"meses\" de 20 dias cada (360 dias) mais 5 dias infaustos ao final. Os mexicas chamavam esses cinco dias de *nemontemi*: dias perigosos, em que se evitava trabalho e viagens. O calendário solar organizava a agricultura, as festas anuais e o ciclo agrícola do vale do México.\r\n\r\nO segundo era o *tonalpohualli*, o calendário sacro de 260 dias. Este dividia-se em 20 sinais (como *cipactli*, *ehecatl*, *calli*) repetidos em 13 números, formando 260 combinações únicas. Cada dia tinha um nome, um significado e associações com deuses, sorte ou azar. O tonalpohualli determinava o destino das pessoas: o dia de nascimento definia a personalidade e o futuro.\r\n\r\nOs dois calendários não se sincronizam naturalmente. 260 e 365 têm mínimo múltiplo comum de 18.980 dias e cerca de 52 anos. Após esse ciclo completo, os calendários voltam ao ponto de partida. Esse período de 52 anos era chamado de \"roda dos anos\" e marcava ciclos de renovação cerimonial. Outras civilizações da América desenvolvem sistemas próprios de registro do tempo, como mostra o artigo sobre [como os incas contavam sem escrever](/artigos/como-os-incas-contavam-sem-escrever).\r\n\r\nO sistema não é exclusivo mexica. Versões do mesmo par calendrático aparecem em culturas mesoamericanas anteriores, dos olmecas aos maias, o que indica um conhecimento astronômico compartilhado."
+    },
+    {
+      "id": "piedra-del-sol",
+      "title": "A pedra que é um calendário esculpido",
+      "level": "evidence",
+      "body": "A chamada Piedra do Sol (*Cuauhxicalli* em náhuatl) é o artefato mexica mais conhecido do mundo. Descoberta em 1790 na Praça Central do México, é um disco de basalto com 3,6 metros de diâmetro e cerca de 24 toneladas.\r\n\r\nNo centro, o rosto de Tonatiuh, o deus do Sol, com a língua de faca saindo da boca. Ao redor, quatro quadrados representando as quatro eras cósmicas anteriores que os mexicas acreditavam ter sido destruídas. Anéis externos contém os 20 sinais do calendário sacro e feixes de raios.\r\n\r\nUma interpretação comum é que a pedra é \"o calendário asteca\". Isso é impreciso. A pedra representa conceitos cosmológicos e o próprio Sol, não é um instrumento prático de contagem de dias. Os calendários funcionais eram pintados em papel amate ou registrados em códices.\r\n\r\nO Museu Nacional de Antropologia do México, onde a pedra está hoje, a apresenta como um monumento ritual e não como ferramenta calendrática. Essa distinção importa para evitar leituras simplistas da cultura mexica."
+    },
+    {
+      "id": "o-que-a-arqueologia-confirma",
+      "title": "O que os códices e a escavação mostram",
+      "level": "evidence",
+      "body": "Sobre o uso dos calendários mexicas, temos três tipos de evidáncia.\r\n\r\nPrimeiro, os códices sobreviventes. Os códices maias e mexicas, preservados em maior parte na Europa, documentam o sistema calendrático em detalhes. O Códice Borbônica, por exemplo, mostra o ritmo das festas anuais. O Códice Fejérváry-Mayer representa os 260 dias do tonalpohualli em arranjo circular.\r\n\r\nSegundo, a arquitetura. Templos como o Templo Mayor, escavado desde 1978 no centro da Cidade do México, mostram alinhamentos astronômicos consistentes com o calendário solar.\r\n\r\nTerceiro, relatos coloniais. Os informantes náhuatl de Bernardino de Sahagún, no século XVI, descreveram o funcionamento do calendário em detalhes, incluindo os nomes dos dias e as cerimônias associadas. Embora escritos após a conquista, são considerados confiáveis por serem baseados em tradição oral mexica pré-colombiana.\r\n\r\nO que não temos é registro escrito da matemática exata por três da escolha de 260 e 365. Diferentes hipóteses existem (relação com gestação humana, ciclo de milho, posição de Vênus), mas nenhuma é universalmente aceita."
+    },
+    {
+      "id": "profecias-e-mitos",
+      "title": "O mito do Quinto Sol",
+      "level": "hypothesis",
+      "body": "Os mexicas acreditavam que já tinham vivido quatro eras anteriores, cada uma governada por um sol (deus) e destruída por um cataclismo diferente. A era atual era o Quinto Sol, *Nahui-Ollin*, que terminaria com terremotos.\r\n\r\nÉ tentador apresentar isso como \"profecia\" ou \"previsão\", mas é mais do que isso: é uma cosmologia. Os mexicas não previam o fim do mundo com o calendário; usavam o calendário para contextualizar sua posição dentro de um mito de origem.\r\n\r\nA narrativa do Quinto Sol aparece no Códice Florentino e em tradições orais compiladas no período colonial. Ela funcionava como justificativa ritual: se os deuses deram sua vida para criar o mundo atual, os humanos deviam sustentá-lo com oferendas.\r\n\r\nA conquista espanhola em 1521 foi interpretada por alguns comentaristas posteriores (europeus e mexicas) como cumprimento do mito. Essa leitura é retrospectiva e não contemporânea dos eventos.\r\n\r\nA distição importante aqui é entre mito de origem (a criação das eras) e calendário (mediação do tempo). Os dois se sobrepêm na cultura mexica, mas não são a mesma coisa. Confundir os dois leva a interpretações que o material não sustenta."
+    }
+  ],
+  "updatedDate": "2026-10-16"
+}

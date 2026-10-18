@@ -1,0 +1,79 @@
+{
+  "id": "artigo-codice-rosanelli",
+  "slug": "o-codice-de-rosanelli-manuscrito-de-um-santo-sem-cabeca",
+  "title": "São Dionísio, o santo sem cabeça: tradição, lenda e o problema do Códice de Rosanelli",
+  "question": "O que se pode afirmar com certeza sobre São Dionísio, o que é lenda e por que o suposto Códice de Rosanelli não aparece em catálogos bibliográficos",
+  "excerpt": "São Dionísio é uma figura da tradição cristã situada entre o documentado, a lenda e a crítica histórica. Este artigo separa o que é atestado do que é narrativa simbólica e explica por que não há evidência de um Códice de Rosanelli nos acervos identificados.",
+  "contentType": "historical",
+  "categorySlug": "livros",
+  "tags": [
+    "São Dionísio",
+    "hagiografia",
+    "manuscritos medievais",
+    "crítica histórica",
+    "lenda"
+  ],
+  "publicationDate": "2026-10-16",
+  "editorial": true,
+  "historicalPeriod": "Indeterminado",
+  "location": "Indeterminado",
+  "civilization": "Cristandade medieval",
+  "culture": "Cristã latina",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "sao-dionisio-o-santo-sem-cabeca",
+    "o-manuscrito-de-ripley-e-a-alquimia-medieval"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    {
+      "title": "Acta Sanctorum: Dionysii Areopagitae",
+      "type": "academic",
+      "publisher": "Bollandist (Atos dos Santos)",
+      "url": "https://www.iohannesbollandus.be/",
+      "note": "Compilação hagiográfica dos Bollandistas, referência primária para a tradição de São Dionísio."
+    },
+    {
+      "title": "St. Denis (Dionysius)",
+      "type": "specialized",
+      "publisher": "Catholic Encyclopedia",
+      "url": "https://www.catholic.org/saints/saint.php?saint_id=188",
+      "note": "Visão geral da tradição sobre São Dionísio, identificando a tradição grega da primeira centúria e a lenda posterior."
+    },
+    {
+      "title": "Codex Purpureus Rossanensis - Memory of the World",
+      "type": "institution",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://www.unesco.org/en/memory-world/codex-purpureus-rossanensis",
+      "note": "Manuscrito grego dos Evangelhos do século VI (Rossano, Itália), inscrito na Memória do Mundo da UNESCO em 2015. Citado aqui apenas como possível fonte de confusão nominal com o inexistente 'Códice de Rosanelli'; não há relação com São Dionísio."
+    }
+  ],
+  "sections": [
+    {
+      "id": "sobre-o-codice",
+      "title": "Sobre o suposto Códice de Rosanelli",
+      "level": "evidence",
+      "body": "Não há registro bibliográfico ou arquivístico que identifique um manuscrito denominado \"Códice de Rosanelli\". Buscas em catálogos de manuscritos, acervos institucionais e estudos de hagiografia não localizam uma obra com esse nome, nem uma família \"Rosanelli\" associada à sua propriedade, nem uma datação paleográfica que o situe no século XIII.\n\nO nome pode evocar o Codex Purpureus Rossanensis (século VI, Rossano, Itália), um manuscrito grego dos Evangelhos inscrito na Memória do Mundo da UNESCO em 2015 — contudo, é um códice evangélico, sem relação com São Dionísio, e a semelhança nominal não prova qualquer conexão.\n\nDessa forma, as afirmações sobre um manuscrito específico do século XIII, de propriedade da família Rosanelli e conservado em coleções italianas, não possuem sustentação documental identificada. São tratadas aqui como não verificadas."
+    },
+    {
+      "id": "sao-dionisio",
+      "title": "A tradição de São Dionísio",
+      "level": "evidence",
+      "body": "São Dionísio (em grego, Dionísio o Areopagita) é uma figura complexa, com tradições distintas que se fundiram ao longo dos séculos. O artigo sobre [São Dionísio, o santo sem cabeça](/artigos/sao-dionisio-o-santo-sem-cabeca) detalha a tradição hagiográfica dessa figura.\n\nO Dionísio histórico é mencionado em Atos 17:34, como um ateniense convertido ao cristianismo pelo apóstolo Paulo. Isso é o mínimo documentável.\n\nA tradição grega do primeiro ao terceiro século identifica Dionísio com o primeiro bispo de Paris, morto durante perseguições romanas. A tradição latina medieval o identifica com o escritor conhecido como Pseudo-Dionísio o Areopagita, autor de textos teológicos influentes do século V-VI.\n\nEssas identificações são problemas clássicos da crítica histórica cristã: figuras históricas distintas fundidas em uma única biografia por tradição posterior. Os estudiosos modernos tratam cada tradição separadamente."
+    },
+    {
+      "id": "o-que-e-lenda",
+      "title": "A lenda do santo que caminha",
+      "level": "hypothesis",
+      "body": "A imagem mais famosa de São Dionísio é o santo que se decapitou e carregou a própria cabeça — é lenda, não fato histórico. Isso é aceito unanimemente pela historiografia.\n\nA lenda aparece em versões desenvolvidas a partir do século VI e é parte de um gênero hagiográfico comum: o \"cephalophore\" (portador de cabeça), do qual existem outros exemplos, como São Galgano e Santa Valburga.\n\nO relato conta que Dionísio, após ser decapitado no monte Mars, levantou-se, pegou a cabeça e caminhou cerca de seis milhas, pregando durante o trajeto. Não há manuscrito identificado que registre essa versão de forma autenticada.\n\nA função da lenda é simbólica: o santo que vence a morte é testemunha da ressurreição. Esse padrão é recorrente na hagiografia medieval e não deve ser lido como relato factual.\n\nA separação entre a tradição histórica (Dionísio como convertido ateniense) e a lenda (o cephalophore) é essencial para entender a figura."
+    },
+    {
+      "id": "metodo-critico",
+      "title": "Crítica metodológica: o manuscrito como fonte de crença",
+      "level": "opinion",
+      "body": "Independentemente da existência de um códice específico, a lição metodológica permanece válida: manuscritos medievais são fontes primárias para entender o que as pessoas acreditavam, não necessariamente para confirmar os eventos que descrevem.\n\nNo caso de São Dionísio, distinguir entre \"isso foi escrito\" e \"isso aconteceu\" é essencial. A tradição histórica (um ateniense convertido por Paulo, Atos 17:34) é o mínimo documentável. A identificação com o primeiro bispo de Paris e com Pseudo-Dionísio são fusões posteriores da crítica histórica cristã. A lenda do cephalophore (o santo que carrega a própria cabeça) aparece a partir do século VI e é narrativa simbólica, não fato histórico.\n\nO que um eventual manuscrito hagiográfico poderia preservar é justamente essa camada de crença e recepção — não a prova da decapitação ou da caminhada com a cabeça na mão."
+    }
+  ],
+  "updatedDate": "2026-10-16"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "artigo-antes-do-alfabeto",
+  "slug": "antes-do-alfabeto-primeiros-sistemas-de-registro",
+  "title": "Antes do alfabeto: como as primeiras sociedades registravam informações",
+  "question": "Como as primeiras sociedades registravam quantidades, nomes e acontecimentos antes da escrita alfabética — e o que separa um sistema de registro de um sistema de escrita?",
+  "excerpt": "Antes do alfabeto, sociedades da Mesopotâmia, do Egito e da China desenvolveram formas próprias de registrar informações: fichas de contagem, escrita cuneiforme, hieróglifos e inscrições oraculares. Nem todo símbolo é escrita, e nem todo sistema de registro é alfabeto.",
+  "contentType": "historical",
+  "categorySlug": "historia",
+  "tags": [
+    "escrita",
+    "escrita cuneiforme",
+    "hieróglifos",
+    "protoescrita",
+    "oracle bone script",
+    "quipu",
+    "sistemas de registro",
+    "história da escrita"
+  ],
+  "publicationDate": "2026-10-17",
+  "editorial": true,
+  "historicalPeriod": "Pré-história ao primeiro milênio a.C.",
+  "location": "Mesopotâmia, Egito, China, Andes",
+  "civilization": "Várias civilizações antigas",
+  "culture": "Mesopotâmia, Egito, China, Inca",
+  "author": "Redação MYTOS",
+  "relatedArticles": [
+    "como-os-incas-contavam-sem-escrever",
+    "como-a-arqueologia-revela-o-passado",
+    "os-textos-das-piramides-o-livro-mais-antigo-do-egito",
+    "gilgamesh-e-noe",
+    "a-biblioteca-de-assurbanipal-o-arquivo-de-ninive",
+    "o-que-as-ceramicas-moche-revelam",
+    "manuscrito-voynich-o-livro-indecifravel",
+    "todas-as-religioes-vieram-de-antes"
+  ],
+  "relatedBooks": [],
+  "editorialImages": [],
+  "sources": [
+    {
+      "title": "How to write cuneiform",
+      "type": "institution",
+      "author": "Irving Finkel",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/blog/how-write-cuneiform",
+      "date": "2021-01-21",
+      "note": "Cuneiform originated in what is now Iraq before 3,200 BC, as far as we know the oldest form of writing. First developed as a bookkeeping tool for bread and beer rations in cities like Uruk."
+    },
+    {
+      "title": "The Origins of Writing",
+      "type": "academic",
+      "author": "Ira Spar",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-origins-of-writing",
+      "date": "2004-10-01",
+      "note": "Temple estates in Uruk needed accounting and disbursing of revenues, leading to recording economic data on clay tablets. About 6,000 proto-cuneiform tablets known from Uruk culture."
+    },
+    {
+      "title": "The Origins and Early Development of Writing in Egypt",
+      "type": "academic",
+      "author": "Ilona Regulski",
+      "publisher": "Oxford Academic (Oxford Handbook of Topics in Archaeology)",
+      "url": "https://academic.oup.com/edited-volume/43506/chapter/364131674",
+      "date": "2014-10-02",
+      "note": "Earliest evidence of phonetic writing in Egypt dates to about 3250 BC; tomb U-j at Abydos discovered by Günter Dreyer; 51 identifiable signs in tomb U-j."
+    },
+    {
+      "title": "The Origins of Writing and Number Notation",
+      "type": "book",
+      "author": "Annette Imhausen",
+      "publisher": "Princeton University Press",
+      "url": "https://doi.org/10.23943/princeton/9780691117133.003.0002",
+      "date": "2016-02-16",
+      "note": "Tomb U-j (around 3200 BCE) holds the earliest evidence of hieroglyphic writing from ancient Egypt; earliest writing linked to administrative needs and quantity notation."
+    },
+    {
+      "title": "Hieroglyphs timeline",
+      "type": "institution",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/exhibitions/hieroglyphs-unlocking-ancient-egypt/egyptian-hieroglyphs-decipherment-timeline",
+      "note": "Writing in Egypt was 'invented' around 3250 BC to organise the distribution and storage of goods. Writing emerged independently in at least four places: Mesopotamia, Egypt, China, and Mesoamerica."
+    },
+    {
+      "title": "How to Read the Bones Like a Scapulimancer",
+      "type": "specialized",
+      "author": "Jacob Mikanowski",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-to-read-bones-like-a-scapulimancer/",
+      "date": "2016-09-28",
+      "note": "Oracle bones date back more than 3,000 years to the Shang Dynasty. Discovered in 1899 by Wang Yirong. Divination on behalf of the Late Shang royal family; cracks created by fire were interpreted and inscribed."
+    },
+    {
+      "title": "Manifold and splendid: 120 Years of research on the oracle bone inscriptions and Shang history",
+      "type": "academic",
+      "author": "Sun Yabing",
+      "publisher": "Taylor & Francis",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00094633.2020.1834816",
+      "date": "2020-10-01",
+      "note": "120 years of oracle bone research since discovery in 1899; oracle bones confirmed the existence of the Shang dynasty and provided first-hand materials for Shang history."
+    },
+    {
+      "title": "Cuneiform Digital Library Initiative",
+      "type": "institution",
+      "publisher": "University of Oxford, Faculty of Asian and Middle Eastern Studies",
+      "url": "https://www.ames.ox.ac.uk/cuneiform-digital-library-initiative-cdli",
+      "note": "Documents cuneiform inscriptions from the beginning of writing, ca. 3350 BC, until the end of the pre-Christian era; more than 320,000 texts catalogued."
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-registrar",
+      "title": "Por que as sociedades começaram a registrar",
+      "level": "evidence",
+      "body": "As primeiras sociedades não registravam informações por capricho intelectual. Registravam porque precisavam: acompanhar quantidades de grãos, controlar o gado, saber quem devia o quê, lembrar quem havia morrido, marcar quem pertencia a quê. O registro é uma resposta a necessidades materiais — administrar armazéns, distribuir trabalhadores, tributar colheitas, registrar alianças.\n\nNão há uma única \"hora\" em que a humanidade decidiu inventar o registro. Diferentes sociedades, em diferentes lugares, criaram soluções próprias para problemas semelhantes. Algumas usaram marcas em pau ou osso; outras, nós em cordas; outras, símbolos pressionados em argila. O ponto em comum é a necessidade de guardar informação fora da memória individual."
+    },
+    {
+      "id": "antes-da-escrita",
+      "title": "Antes da escrita: fichas de contagem e marcas",
+      "level": "evidence",
+      "body": "Muito antes de qualquer alfabeto, sociedades já usavam objetos para registrar quantidades. No Próximo Oriente, arqueólogos documentaram fichas de argila — pequenos objetos de formas geométricas (cones, esferas, cilindros) — usados há milhares de anos antes da escrita propriamente dita. Essas fichas podiam representar unidades de grãos, cabeças de gado ou vasilhames de óleo.\n\nOutras sociedades usavam marcas diretas: riscos em pau ou osso, nós em cordas, pedras empilhadas. Cada marca representava uma unidade, e o acúmulo de marcas representava uma quantidade maior. Esses são sistemas de registro, mas não escrita: não representam linguagem falada, apenas quantidades ou itens.\n\nA diferença é importante. Um risco em um osso pode dizer \"cinco ovelhas\", mas não diz \"as cinco ovelhas fugiram na chuva\". Para registrar acontecimentos, nomes e ações, é preciso algo mais: um sistema que represente a linguagem, não apenas contagens."
+    },
+    {
+      "id": "escrita-cuneiforme",
+      "title": "A escrita cuneiforme na Mesopotâmia",
+      "level": "evidence",
+      "body": "A escrita cuneiforme surgiu na Mesopotâmia (atual Iraque) antes de 3.200 a.C., desenvolvida por escribas como ferramenta de contabilidade para acompanhar racionais de pão e cerveja em cidades como Uruk. É, na avaliação do British Museum, a mais antiga forma de escrita conhecida.\n\nOs primeiros textos cuneiformes — chamados proto-cuneiforme — tratavam principalmente da distribuição de grãos, processamento de frutas e cereais, matérias-primas, animais domesticados, pescarias e gestão de terra e trabalho. Eram registros administrativos, não literatura.\n\nO material era a argila, abundante e barata. Um estilete de cana era pressionado na argila úmida, criando traços em forma de cunha — daí o nome cuneiforme (do latim cuneus, cunha). Com o tempo, pictogramas reconhecíveis deram lugar a sinais abstratos. O princípio da rebus (usar o som de uma palavra para representar outra palavra com som semelhante) apareceu entre 3.200 e 3.000 a.C., e o uso consistente da escrita fonética só se tornou evidente depois de 2.600 a.C.\n\nPor volta do meio do terceiro milênio a.C., o inventário de sinais cuneiformes incluía quatro tipos: logogramas, morfogramas, silabogramas fonéticos e classificadores semânticos chamados determinativos. Isso permitia expressar ideias complexas, não apenas contar ovelhas."
+    },
+    {
+      "id": "hieroglifos",
+      "title": "Os hieróglifos egípcios",
+      "level": "evidence",
+      "body": "No Egito, a escrita hieroglífica surgiu por volta de 3.250 a.C., de acordo com evidências da tumba U-j em Abydos, descoberta pelo arqueólogo Günter Dreyer. Os primeiros textos egípcios — etiquetas de osso, marfim e pedra, e vasos de cerâmica — documentavam a origem geográfica de mercadorias como grãos e tecidos, servindo a necessidades administrativas.\n\nA tumba U-j contém 51 sinais identificáveis. Mais da metade sobreviveu ao registro clássico posterior. Ao longo dos 200 anos seguintes, o número de sinais usados aumentou continuamente, atingindo cerca de 1.000 no meio da Primeira Dinastia (cerca de 2.900 a.C.). O conjunto completo de monoconsonantal fonogramas estava atestado sob o rei Den (cerca de 2.900 a.C.).\n\nAssim como na Mesopotâmia, a escrita egípcia não nasceu para registrar literatura ou discurso cotidiano. Nasceu para administrar: registrar quantidades, origens, proprietários e instituições. O contexto é, novamente, o da emergência de estados centralizados que precisavam controlar recursos."
+    },
+    {
+      "id": "escrita-vs-simbolo",
+      "title": "Escrita, protoescrita e símbolos",
+      "level": "evidence",
+      "body": "Nem todo símbolo antigo é escrita, e nem todo sistema de registro é escrita em sentido estrito. Aqui estão as diferenças que o MYTOS considera relevantes:\n\n**Símbolos e marcas** são imagens ou riscos que representam algo concreto (um sol, um animal, uma quantidade), mas não representam a linguagem falada. Um risco em um osso pode contar ovelhas; não pode narrar um mito.\n\n**Protoescrita** é um sistema intermediário: usa símbolos com certo grau de convencionamento, mas ainda não representa a fala de forma sistemática. Alguns sinais proto-cuneiformes da Mesopotâmia se encaixam aqui.\n\n**Escrita** é um sistema de sinais que representa a linguagem — sons, sílabas, palavras — permitindo que alguém que conheça o sistema leia em voz alta o que outra pessoa escreveu. A cuneiforme mesopotâmica, os hieróglifos egípcios e os caracteres oraculares chineses são exemplos de escrita.\n\n**Métodos de contagem** (como nós em cordas ou fichas de argila) registram quantidades, não linguagem. São tecnologia da informação, mas não escrita.\n\nEssa distinção importa porque evita classificar automaticamente todo símbolo antigo como \"escrita\", o que distorceria a história."
+    },
+    {
+      "id": "oracle-bone",
+      "title": "Os caracteres chineses e as inscrições oraculares",
+      "level": "evidence",
+      "body": "Na China, a mais antiga forma atestada de escrita chinesa é a escrita em ossos oraculares, da dinastia Shang (final do segundo milênio a.C.). Inscrições eram feitas entalhando caracteres em omoplatas de bois ou plastrões de tartarugas. Os escritos registram principalmente os resultados de adivinhações oficiais realizadas em nome da família real Shang.\n\nO processo funcionava assim: a pergunta era inscrita no osso, o osso era exposto ao fogo, criando padrões de rachaduras, e essas rachaduras eram interpretadas como resposta. Tanto a pergunta quanto a interpretação eram inscritas na mesma peça usada na adivinhação.\n\nEstimam-se cerca de 150.000 inscrições encontradas, a grande maioria em Yinxu, o site da última capital Shang (atual Anyang, província de Henan). Cada um dos últimos nove reis Shang é nomeado nas inscrições, começando com Wu Ding, cujo acesso ao trono é datado entre 1.250 e 1.200 a.C. Inscrições do reinado de Wu Ding foram datadas por radiocarbono a 1.254–1.197 a.C. (±10 anos).\n\nAs inscrições oraculares — juntamente com inscrições em bronze aproximadamente contemporâneas — constituem o primeiro corpus de escrita chinesa e são o ancestral direto da família de escrituras chinesas desenvolvida nos três milênios seguintes.\n\nA descoberta das inscrições oraculares em 1899, pelo estudioso chinês Wang Yirong, confirmou a existência histórica da dinastia Shang, que antes era considerada, por alguns, lendária."
+    },
+    {
+      "id": "materiais-instituicoes",
+      "title": "Materiais, instrumentos e instituições",
+      "level": "evidence",
+      "body": "O material disponível moldou como cada sistema de escrita se desenvolveu. Na Mesopotâmia, a argila era abundante, barata e durável — e preservava as marcas de cunha por milênios. No Egito, a pedra e o papiro serviam a propósitos diferentes: monumentos e tumbas versus registros administrativos cotidianos. Na China, os ossos e carapaças de tartaruga eram o suporte para adivinhação real.\n\nO instrumento também importava. O estilete de cana pressionado na argila cria cunhas; o pincel ou caneta sobre papiro cria traços diferentes; o buril que entalha osso cria linhas distintas.\n\nInstituições foram centrais. Templos e palácios na Mesopotâmia precisavam registrar distribuições de grãos, gado e trabalho. O estado egípcio precisava controlar recursos e registrar oferendas. A corte real chinesa precisava registrar adivinhações. A escrita não surgiu para contar histórias ao redor de uma fogueira: surgiu para que estados recém-formados pudessem administrar-se.\n\nSem a instituição que precisa do registro, o sistema de escrita dificilmente se sustenta. Quando a instituição desaparece, o sistema de escrita pode desaparecer com ela — como aconteceu com muitos sistemas antigos."
+    },
+    {
+      "id": "arqueologia-e-interpretacao",
+      "title": "O que a arqueologia demonstra e o que é interpretação",
+      "level": "hypothesis",
+      "body": "O que a arqueologia demonstra com certeza: que sistemas de registro existiram na Mesopotâmia antes de 3.200 a.C., no Egito por volta de 3.250 a.C., e na China Shang a partir do final do segundo milênio a.C. Que esses sistemas serviam, inicialmente, a propósitos administrativos e institucionais. Que materiais (argila, osso, pedra, papel) influenciaram a forma e a duração dos registros.\n\nO que permanece em debate: se a escrita surgiu independentemente em cada região ou se houve influência entre elas. A hipótese de que a ideia de escrita viajou da Mesopotâmia para o Egito tem defensores, mas não consenso. A datação exata dos primeiros sinais é discutida — algumas evidências sugerem datas anteriores a 3.200 a.C., mas o registro arqueológico é incompleto.\n\nTambém não sabemos se os primeiros sistemas de registro representavam apenas quantidades ou já incluíam elementos de linguagem falada. A linha entre protoescrita e escrita é, em muitos casos, difusa.\n\nO que MYTOS sustenta: é fato que diferentes sociedades desenvolveram sistemas próprios de registro e escrita. É interpretação afirmar que um sistema influenciou outro sem evidência documental direta. É erro apresentar a história da escrita como uma marcha linear em direção ao alfabeto."
+    },
+    {
+      "id": "escrita-ao-alfabeto",
+      "title": "Da escrita ao alfabeto",
+      "level": "opinion",
+      "body": "Os alfabetos vieram muito depois dos primeiros sistemas de escrita, e não representam um \"aperfeiçoamento\" inevitável deles. Um alfabeto representa sons individuais de forma sistemática, enquanto a cuneiforme e os hieróglifos usam combinações de logogramas, silabogramas e determinativos. Cada sistema resolveu o problema de representar a linguagem de sua própria maneira.\n\nNão há razão para tratar o alfabeto como o destino natural de todos os sistemas de escrita. A cuneiforme foi usada continuamente por mais de 3.000 anos. Os hieróglifos egípcios duraram cerca de 3.000 anos. A escrita chinesa, derivada dos ossos oraculares, continua em uso hoje, em formas evoluídas.\n\nO que liga esses sistemas não é uma evolução linear, mas o fato de que sociedades diferentes, enfrentando problemas semelhantes de administração e memória, criaram soluções gráficas próprias. Algumas persistiram por milênios. Outras desapareceram quando as instituições que as sustentavam colapsaram."
+    },
+    {
+      "id": "conclusao",
+      "title": "O que MYTOS destaca",
+      "level": "opinion",
+      "body": "O valor dos primeiros sistemas de registro não está em provar que uma sociedade foi \"a primeira\" a escrever. Está em mostrar que a necessidade de guardar informações — quantidades, nomes, transações, acontecimentos — é antiga e universal, e que diferentes sociedades a resolveram de maneiras diferentes.\n\nQuando lemos que a escrita começou na Mesopotâmia antes de 3.200 a.C., no Egito por volta de 3.250 a.C., ou na China Shang a partir de cerca de 1.200 a.C., estamos diante de estimativas baseadas em evidência física — tabuletas de argila, etiquetas de osso, inscrições oraculares — não de opiniões. Cada datação tem margem de erro, e novas escavações podem mover essas datas.\n\nEntender a diferença entre registro, protoescrita e escrita é fundamental para ler qualquer notícia sobre descobertas arqueológicas com senso crítico. Perguntar: isso representa linguagem, ou apenas conta ovelhas? Quem produziu isso e para quê? Qual material foi usado, e por quanto tempo durou? Sem essas perguntas, qualquer símbolo antigo vira mitologia."
+    }
+  ],
+  "updatedDate": "2026-10-17"
+}
