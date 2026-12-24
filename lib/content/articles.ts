@@ -49,11 +49,7 @@ import ajanta from "../../content/cavernas-de-ajanta-arte-budista-esculpida-em-r
 import leonardo from "../../content/leonardo-manuscrito-diluvio-arte-caos-natural.json";
 import rosanelli from "../../content/o-codice-de-rosanelli-manuscrito-de-um-santo-sem-cabeca.json";
 import arqueologiaDatacao from "../../content/como-a-arqueologia-revela-o-passado.json";
-import grandeZimbabwe from "../../content/grande-zimbabwe.json";
-import timbutu from "../../content/timbutu-mali.json";
-import dreamtime from "../../content/dreamtime-aborigen.json";
 import pueblos from "../../content/pueblos-ancestrais-do-sudoeste-norte-americano.json";
-import tradicoesIoruba from "../../content/tradicoes-ioruba.json";
 import escrita from "../../content/antes-do-alfabeto-primeiros-sistemas-de-registro.json";
 
 /**
@@ -102,11 +98,7 @@ export const ARTICLES: Article[] = [
   atrahasis as Article,
   graal as Article,
   ripley as Article,
-  nazca as Article,
-  grandeZimbabwe as Article,
-  timbutu as Article,
-  dreamtime as Article,
-  pueblos as Article,
+  nazca as Article,  pueblos as Article,
   ubar as Article,
   dolmens as Article,
   hititas as Article,
@@ -119,9 +111,7 @@ export const ARTICLES: Article[] = [
   // Novos artigos editoriais (fase 4): registrados após auditoria.
   ankh as Article,
   astecas as Article,
-  ajanta as Article,
-  tradicoesIoruba as Article,
-  leonardo as Article,
+  ajanta as Article,  leonardo as Article,
   rosanelli as Article,
   arqueologiaDatacao as Article,
   escrita as Article,
